@@ -1,0 +1,1077 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at_utc": "2026-12-13T09:58:39.600452+00:00",
+  "phase": "Phase 6: Experimental Audit",
+  "dataset_hash_verification": {
+    "all_5_files_match_phase2_manifest": true,
+    "files": {
+      "raw_full_book": {
+        "path": "data/raw/the_brothers_karamazov_full_book.txt",
+        "actual_sha256": "2e75c187cb750df3f7c910fa90970b264b9a4fee212be2a73c6bb507d9ad22fe",
+        "bytes": 2039141
+      },
+      "clean_full_book": {
+        "path": "data/documents/the_brothers_karamazov_clean.txt",
+        "actual_sha256": "048b6378a9bc099d87329a10b38b1066c3d211188ebb62821b647f045a04aac5",
+        "bytes": 2014225
+      },
+      "book1": {
+        "path": "data/documents/the_brothers_karamazov_book1.txt",
+        "actual_sha256": "132ddd42d7414d619f433483ded4b31f26d6409a204dd92c99a6c33b0a2776d2",
+        "bytes": 71131
+      },
+      "ref_full_book": {
+        "path": "data/references/the_brothers_karamazov_summary.txt",
+        "actual_sha256": "b74560146af0c0f5f0973c2432134919f25886a45a851f4bef3b04b8098b26f6",
+        "bytes": 9455
+      },
+      "ref_book1": {
+        "path": "data/references/the_brothers_karamazov_book1_summary.txt",
+        "actual_sha256": "054d4818aea75e637e335ce48daa6d8f9b430898fec9858fff4f4adc42ad6dfa",
+        "bytes": 6861
+      }
+    }
+  },
+  "frozen_summary_hash_verification": {
+    "all_match": true,
+    "summaries": [
+      {
+        "method": "A_full_book_baseline",
+        "experiment_id": "exp_baseline_full_book_ctx4096_20261211T223130Z_6295f70f",
+        "frozen_sha256": "96deba4635b3cf091dad3b82c0afae64766b8e4735dec7d386dc553bc574c0a3",
+        "actual_sha256": "96deba4635b3cf091dad3b82c0afae64766b8e4735dec7d386dc553bc574c0a3",
+        "comparison_sha256": "96deba4635b3cf091dad3b82c0afae64766b8e4735dec7d386dc553bc574c0a3",
+        "all_match": true,
+        "word_count": 912,
+        "token_count": 1214
+      },
+      {
+        "method": "B_full_book_1024_balanced",
+        "experiment_id": "exp_full_book_c1024_o0_20261212T164157Z_2c19c3ed",
+        "frozen_sha256": "6630b32d030f63a2d2c411727b2eeed73e2923220ed40780f620f2ea1e950004",
+        "actual_sha256": "6630b32d030f63a2d2c411727b2eeed73e2923220ed40780f620f2ea1e950004",
+        "comparison_sha256": "6630b32d030f63a2d2c411727b2eeed73e2923220ed40780f620f2ea1e950004",
+        "all_match": true,
+        "word_count": 806,
+        "token_count": 1120
+      },
+      {
+        "method": "C_full_book_2560_balanced",
+        "experiment_id": "exp_full_book_c2560_o0_20261212T152141Z_5c6c83fe",
+        "frozen_sha256": "e013f9f8b53983629bec3261b4c6e7dbf69d7e0fea7f86a21609531ee82c966f",
+        "actual_sha256": "e013f9f8b53983629bec3261b4c6e7dbf69d7e0fea7f86a21609531ee82c966f",
+        "comparison_sha256": "e013f9f8b53983629bec3261b4c6e7dbf69d7e0fea7f86a21609531ee82c966f",
+        "all_match": true,
+        "word_count": 782,
+        "token_count": 1100
+      }
+    ]
+  },
+  "model_and_prompt_consistency": {
+    "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+    "model_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+    "prompts_fingerprint": "d54068dcf8aab41b77b965bce856738e7b12a238fe45f54cd328be8db6b70449",
+    "all_runs_same_model_digest": true,
+    "all_mr_runs_same_prompts_fingerprint": true,
+    "implementation_fingerprints_by_run": {
+      "failed_2560_76bef362": "10a273307b6d6b8b1386444bf7372d7e1c939b9de35ad883adbd57023b131b6e",
+      "C_full_book_2560_balanced_5c6c83fe": "007644b828eb1f114d5e90b2d326392efb9effd1c319fd6877e09d8d61b92035",
+      "B_full_book_1024_balanced_2c19c3ed": "31e8f61391f358289309dd9de4c0d41f13e0dab8bd4e7202a8066265ea2ade46",
+      "current_codebase": "31e8f61391f358289309dd9de4c0d41f13e0dab8bd4e7202a8066265ea2ade46"
+    }
+  },
+  "zero_output_truncations_explanation": {
+    "finding": "reports/phase5_full_book_comparison.json reports output_truncation_count=0 for all three methods because src/metrics.py (_extract_experiment_record) inspects ONLY final accepted stage responses (map_results.completed, reduce_results.levels[*].groups, and final_result.final_reduce_request), ignoring failed_attempts logged during adaptive retries and ignoring separate failed experiment directories (76bef362).",
+    "reported_totals_include_failed_attempts_and_retries": false,
+    "exact_code_locations": [
+      "src/metrics.py:226-233 (output_truncation_count and generation_duration_seconds sum accepted responses only)",
+      "src/map_reduce.py:1378-1390 (totals aggregate accepted responses only; failed_attempts excluded)"
+    ]
+  },
+  "audit_anomalies_and_checkpoint_migrations": [
+    {
+      "id": "ANOM-001",
+      "experiment_id": "exp_full_book_c2560_o0_20261212T152141Z_5c6c83fe",
+      "type": "duplicate_failed_attempt_log_on_resume",
+      "detail": "reduce_results.json records 4 failed_attempts, but chunk_0116 (recorded_at_utc=2026-12-12T15:46:29.939930+00:00) is duplicated because src/map_reduce.py loads map_results.json failed_attempts and then extends with prior reduce_results.json failed_attempts (which already carried chunk_0116). Actual unique failed attempts = 3."
+    },
+    {
+      "id": "ANOM-002",
+      "experiment_id": "exp_full_book_c2560_o0_20261212T152141Z_5c6c83fe & exp_full_book_c1024_o0_20261212T164157Z_2c19c3ed",
+      "type": "manifest_created_at_overwritten_on_resume",
+      "detail": "Resuming after D-018/D-019 migration overwrote experiment_manifest.json created_at_utc to the resume timestamp (16:33:11Z for 5c6c83fe; 09:39:12Z for 2c19c3ed) and updated implementation_fingerprint without preserving prior migration history inside experiment_manifest.json."
+    },
+    {
+      "id": "ANOM-003",
+      "experiment_id": "exp_full_book_c1024_o0_20261212T164157Z_2c19c3ed",
+      "type": "bpe_chunk_boundary_token_delta",
+      "detail": "Exact character coverage is 100% (1,930,329 / 1,930,329 chars, zero gaps/overlaps), while sum of per-chunk token counts is 487,771 vs whole-document 487,754 (+17 tokens, +0.0035%) due to BPE merges split across 566 chunk boundaries."
+    },
+    {
+      "id": "ANOM-004",
+      "experiment_id": "exp_full_book_c1024_o0_20261212T164157Z_2c19c3ed",
+      "type": "single_node_level3_bottleneck",
+      "detail": "After D-019 repacked Level 2 into 5 groups (2,468 output tokens), Final Reduce required 2,717 + 1,536 = 4,253 > 4,096 tokens, triggering Level 3 which compressed all 5 summaries into a single 548-token summary (reduce_L3_0001) that Final Reduce then expanded ~2x to 1,120 tokens."
+    }
+  ],
+  "checkpoint_reuse_vs_regeneration": {
+    "failed_2560_76bef362": {
+      "completed_map_chunks": 115,
+      "failed_attempts": 1,
+      "reused_by_later_runs": 0,
+      "total_cost_of_abandoned_run": {
+        "llm_requests": 116,
+        "prompt_eval_tokens": 251808,
+        "generated_tokens": 20879,
+        "generation_duration_seconds": 1194.608,
+        "total_duration_seconds": 1639.576
+      }
+    },
+    "C_full_book_2560_balanced_5c6c83fe": {
+      "session_1_generated": "246 Map chunks (chunk_0116 retried 256->384) + 7 L1 groups (reduce_L1_0001..0007, pre-D-018 schema); halted at reduce_L1_0008",
+      "session_2_reused_checkpoints": "246/246 Map chunks + 7/16 L1 groups (reduce_L1_0001..0007)",
+      "session_2_newly_generated": "9 L1 groups (reduce_L1_0008 retried 512->768, reduce_L1_0009..0016) + 3 L2 groups + 1 Final Reduce"
+    },
+    "B_full_book_1024_balanced_2c19c3ed": {
+      "session_1_generated": "54 Map chunks (chunk_0001..chunk_0054); interrupted during chunk_0055",
+      "session_2_reused_checkpoints": "54/566 Map chunks (chunk_0001..chunk_0054)",
+      "session_2_newly_generated": "512 Map chunks (chunk_0055..chunk_0566) + 33 L1 groups (reduce_L1_0001..0033); halted at L2 group 1 (4-group packing, retry capped at 562 truncated)",
+      "session_3_reused_checkpoints": "566/566 Map chunks + 33/33 L1 groups (after D-019 migration)",
+      "session_3_newly_generated": "5 L2 groups (repacked; reduce_L2_0005 retried 512->768) + 1 L3 group (reduce_L3_0001 retried 512->768) + 1 Final Reduce"
+    }
+  },
+  "runtime_and_token_accounting": {
+    "A_full_book_baseline": {
+      "reported_accepted_only": {
+        "llm_requests": 1,
+        "prompt_eval_tokens": 2512,
+        "generated_tokens": 1215,
+        "generation_duration_seconds": 92.046,
+        "total_duration_seconds": 114.121,
+        "output_truncation_count": 0
+      },
+      "unique_failed_attempts_excluded_from_totals": {
+        "count": 0,
+        "prompt_eval_tokens": 0,
+        "generated_tokens": 0,
+        "generation_duration_seconds": 0.0,
+        "total_duration_seconds": 0.0
+      },
+      "true_all_attempts_within_run": {
+        "llm_requests": 1,
+        "prompt_eval_tokens": 2512,
+        "generated_tokens": 1215,
+        "generation_duration_seconds": 92.046,
+        "total_duration_seconds": 114.121
+      }
+    },
+    "B_full_book_1024_balanced": {
+      "reported_accepted_only": {
+        "llm_requests": 606,
+        "prompt_eval_tokens": 716401,
+        "generated_tokens": 112337,
+        "generation_duration_seconds": 5569.638,
+        "total_duration_seconds": 6392.495,
+        "output_truncation_count": 0
+      },
+      "unique_failed_attempts_excluded_from_totals": {
+        "count": 4,
+        "prompt_eval_tokens": 12562,
+        "generated_tokens": 2098,
+        "generation_duration_seconds": 140.819,
+        "total_duration_seconds": 149.684
+      },
+      "true_all_attempts_within_run": {
+        "llm_requests": 610,
+        "prompt_eval_tokens": 728963,
+        "generated_tokens": 114435,
+        "generation_duration_seconds": 5710.457,
+        "total_duration_seconds": 6542.179
+      }
+    },
+    "C_full_book_2560_balanced": {
+      "reported_accepted_only": {
+        "llm_requests": 266,
+        "prompt_eval_tokens": 592171,
+        "generated_tokens": 54097,
+        "generation_duration_seconds": 3098.906,
+        "total_duration_seconds": 3770.936,
+        "output_truncation_count": 0
+      },
+      "unique_failed_attempts_excluded_from_totals": {
+        "count": 3,
+        "prompt_eval_tokens": 8877,
+        "generated_tokens": 1280,
+        "generation_duration_seconds": 86.48,
+        "total_duration_seconds": 101.58
+      },
+      "true_all_attempts_within_run": {
+        "llm_requests": 269,
+        "prompt_eval_tokens": 601048,
+        "generated_tokens": 55377,
+        "generation_duration_seconds": 3185.386,
+        "total_duration_seconds": 3872.516
+      }
+    }
+  },
+  "detailed_runs": {
+    "A_full_book_baseline": {
+      "experiment_id": "exp_baseline_full_book_ctx4096_20261211T223130Z_6295f70f",
+      "status": "completed",
+      "source_sha256": "048b6378a9bc099d87329a10b38b1066c3d211188ebb62821b647f045a04aac5",
+      "model_metadata": null,
+      "config": {
+        "dataset_name": "full_book",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "ollama_endpoint": "http://localhost:11434",
+        "num_ctx": 4096,
+        "temperature": 0.1,
+        "seed": 42,
+        "think": false,
+        "final_max_tokens": 1536
+      },
+      "truncation": {
+        "start_char": 0,
+        "end_char": 9517,
+        "end_line": 164,
+        "total_source_chars": 1930329,
+        "total_source_tokens": 487754,
+        "supplied_prefix_tokens": 2335,
+        "omitted_source_tokens": 485419,
+        "token_coverage_percent": 0.4787,
+        "char_coverage_percent": 0.493,
+        "formatted_prompt_tokens": 2512,
+        "reserved_output_tokens": 1536,
+        "configured_num_ctx": 4096,
+        "remaining_headroom_tokens": 48,
+        "ended_on_sentence_boundary": true,
+        "intentional_truncation": true,
+        "prefix_sha256": "04f3c7e5f40654c038630b43b7d2aa1cdb56d5bb63405f5955b7c4deae458907"
+      },
+      "context_budget_check": null,
+      "prompt_token_breakdown": null,
+      "response_meta": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 2512,
+        "prompt_eval_duration_ns": 2144500000,
+        "eval_count": 1215,
+        "eval_duration_ns": 92046056000,
+        "load_duration_ns": 19873116734,
+        "total_duration_ns": 114121301692,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 1171.3686,
+        "eval_tokens_per_sec": 13.1999,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-11T22:33:29.671345244Z",
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 114121301692,
+          "load_duration": 19873116734,
+          "prompt_eval_count": 2512,
+          "prompt_eval_cached_count": 0,
+          "prompt_eval_duration": 2144500000,
+          "eval_count": 1215,
+          "eval_duration": 92046056000
+        }
+      },
+      "totals": {
+        "total_llm_requests": 1,
+        "total_prompt_eval_tokens": 2512,
+        "total_generated_tokens": 1215,
+        "total_duration_seconds": 114.121
+      }
+    },
+    "failed_2560_76bef362": {
+      "label": "failed_2560_76bef362",
+      "experiment_id": "exp_full_book_c2560_o0_20261211T223330Z_76bef362",
+      "status": "failed",
+      "created_at_utc": "2026-12-11T22:33:48.307754+00:00",
+      "completed_at_utc": null,
+      "failure_reason": "Map generation incomplete for chunk_0116: status=truncated_by_num_predict, done_reason=length, error=None",
+      "manifest_keys": [
+        "schema_version",
+        "experiment_id",
+        "created_at_utc",
+        "status",
+        "dataset_name",
+        "source_path",
+        "fingerprints",
+        "tokenizer_provenance",
+        "chunking_statistics",
+        "map_request_budget_validation",
+        "failure_reason"
+      ],
+      "migrations": {},
+      "fingerprints": {
+        "source_sha256": "048b6378a9bc099d87329a10b38b1066c3d211188ebb62821b647f045a04aac5",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "model_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+        "config": {
+          "dataset_name": "full_book",
+          "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+          "ollama_endpoint": "http://localhost:11434",
+          "num_ctx": 4096,
+          "temperature": 0.1,
+          "seed": 42,
+          "think": false,
+          "chunk_token_budget": 2560,
+          "overlap_tokens": 0,
+          "map_max_tokens": 256,
+          "intermediate_reduce_max_tokens": 512,
+          "final_reduce_max_tokens": 1536,
+          "reduce_grouping_strategy": "balanced",
+          "max_reduction_depth": 10,
+          "timeout_seconds": 600.0
+        },
+        "prompts_fingerprint": "d54068dcf8aab41b77b965bce856738e7b12a238fe45f54cd328be8db6b70449",
+        "implementation_fingerprint": "10a273307b6d6b8b1386444bf7372d7e1c939b9de35ad883adbd57023b131b6e"
+      },
+      "chunk_count": 246,
+      "total_chunk_tokens": 487754,
+      "full_char_coverage": true,
+      "map_audit": {
+        "completed_count": 115,
+        "ordered_complete": false,
+        "failed_attempts_in_map_file": 1,
+        "retries_succeeded": [],
+        "effective_budgets": {
+          "null": 115
+        },
+        "max_prompt_tokens": 2738,
+        "max_reserved_total_ctx": 2994,
+        "all_fit_num_ctx": true,
+        "max_actual_used_ctx": 2945,
+        "done_reasons": {
+          "stop": 115
+        },
+        "summary_tokens_min_mean_max": [
+          117,
+          178.33,
+          222
+        ],
+        "timestamps_first_last": [
+          "2026-12-11T22:34:05.243877+00:00",
+          "2026-12-11T23:02:25.370645+00:00"
+        ],
+        "completed_only_totals": {
+          "prompt_eval_tokens": 249121,
+          "generated_tokens": 20623,
+          "total_duration_s": 1620.391,
+          "eval_duration_s": 1179.611
+        },
+        "failed_attempts_detail": [
+          {
+            "stage": "map",
+            "chunk_id": "chunk_0116",
+            "retry_triggered": null,
+            "effective_num_predict": null,
+            "retry_num_predict": null,
+            "prompt_tokens": 2687,
+            "prompt_eval_count": 2687,
+            "eval_count": 256,
+            "done_reason": "length",
+            "status": "truncated_by_num_predict",
+            "total_duration_s": 19.185,
+            "eval_duration_s": 14.997,
+            "recorded_at_utc": "2026-12-11T23:02:46.255988+00:00"
+          }
+        ]
+      },
+      "reduce_audit": {
+        "levels": [],
+        "failed_attempts_count": 0,
+        "failed_attempts": []
+      },
+      "final_audit": null,
+      "unique_failed_attempts_count": 1,
+      "unique_failed_attempts_cost": {
+        "prompt_eval_tokens": 2687,
+        "generated_tokens": 256,
+        "total_duration_s": 19.185,
+        "eval_duration_s": 14.997
+      }
+    },
+    "C_full_book_2560_balanced": {
+      "label": "C_full_book_2560_balanced",
+      "experiment_id": "exp_full_book_c2560_o0_20261212T152141Z_5c6c83fe",
+      "status": "completed",
+      "created_at_utc": "2026-12-12T16:33:11.720882+00:00",
+      "completed_at_utc": "2026-12-12T16:41:55.748790+00:00",
+      "failure_reason": null,
+      "manifest_keys": [
+        "schema_version",
+        "experiment_id",
+        "created_at_utc",
+        "status",
+        "dataset_name",
+        "source_path",
+        "fingerprints",
+        "tokenizer_provenance",
+        "chunking_statistics",
+        "map_request_budget_validation",
+        "completed_at_utc",
+        "totals"
+      ],
+      "migrations": {},
+      "fingerprints": {
+        "source_sha256": "048b6378a9bc099d87329a10b38b1066c3d211188ebb62821b647f045a04aac5",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "model_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+        "config": {
+          "dataset_name": "full_book",
+          "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+          "ollama_endpoint": "http://localhost:11434",
+          "num_ctx": 4096,
+          "temperature": 0.1,
+          "seed": 42,
+          "think": false,
+          "chunk_token_budget": 2560,
+          "overlap_tokens": 0,
+          "map_max_tokens": 256,
+          "map_retry_max_tokens": 384,
+          "intermediate_reduce_max_tokens": 512,
+          "intermediate_reduce_retry_max_tokens": 768,
+          "final_reduce_max_tokens": 1536,
+          "final_reduce_retry_max_tokens": 2048,
+          "reduce_grouping_strategy": "balanced",
+          "max_reduction_depth": 10,
+          "timeout_seconds": 600.0
+        },
+        "prompts_fingerprint": "d54068dcf8aab41b77b965bce856738e7b12a238fe45f54cd328be8db6b70449",
+        "implementation_fingerprint": "007644b828eb1f114d5e90b2d326392efb9effd1c319fd6877e09d8d61b92035"
+      },
+      "chunk_count": 246,
+      "total_chunk_tokens": 487754,
+      "full_char_coverage": true,
+      "map_audit": {
+        "completed_count": 246,
+        "ordered_complete": true,
+        "failed_attempts_in_map_file": 1,
+        "retries_succeeded": [
+          "chunk_0116"
+        ],
+        "effective_budgets": {
+          "256": 245,
+          "384": 1
+        },
+        "max_prompt_tokens": 2744,
+        "max_reserved_total_ctx": 3071,
+        "all_fit_num_ctx": true,
+        "max_actual_used_ctx": 2958,
+        "done_reasons": {
+          "stop": 246
+        },
+        "summary_tokens_min_mean_max": [
+          117,
+          181.62,
+          262
+        ],
+        "timestamps_first_last": [
+          "2026-12-12T15:22:16.079603+00:00",
+          "2026-12-12T16:14:21.133831+00:00"
+        ],
+        "completed_only_totals": {
+          "prompt_eval_tokens": 532158,
+          "generated_tokens": 44925,
+          "total_duration_s": 3083.867,
+          "eval_duration_s": 2471.899
+        },
+        "failed_attempts_detail": [
+          {
+            "stage": "map",
+            "chunk_id": "chunk_0116",
+            "retry_triggered": true,
+            "effective_num_predict": 256,
+            "retry_num_predict": 384,
+            "prompt_tokens": 2687,
+            "prompt_eval_count": 2687,
+            "eval_count": 256,
+            "done_reason": "length",
+            "status": "truncated_by_num_predict",
+            "total_duration_s": 18.186,
+            "eval_duration_s": 15.718,
+            "recorded_at_utc": "2026-12-12T15:46:29.939930+00:00"
+          }
+        ]
+      },
+      "reduce_audit": {
+        "levels": [
+          {
+            "level": 1,
+            "input_node_count": 246,
+            "output_node_count": 16,
+            "input_total_tokens": 44678,
+            "output_total_tokens": 6670,
+            "completed_all_groups": true,
+            "ordered_source_coverage_exact": true,
+            "retries": [
+              "reduce_L1_0008"
+            ],
+            "effective_budgets": {
+              "null": 7,
+              "768": 1,
+              "512": 8
+            },
+            "max_prompt_tokens": 3546,
+            "max_reserved_total_ctx": 4058,
+            "all_fit_num_ctx": true,
+            "max_actual_used_ctx": 3980,
+            "group_parent_counts": [
+              16,
+              16,
+              15,
+              16,
+              16,
+              15,
+              14,
+              14,
+              13,
+              16,
+              16,
+              15,
+              16,
+              16,
+              17,
+              15
+            ],
+            "group_source_weights": [
+              30922,
+              30145,
+              30096,
+              31241,
+              30450,
+              31575,
+              30125,
+              29103,
+              29498,
+              31326,
+              31063,
+              30749,
+              30637,
+              30424,
+              31034,
+              29366
+            ],
+            "min_weight": 29103,
+            "max_weight": 31575,
+            "weight_ratio_max_min": 1.085,
+            "timestamps_range": [
+              "2026-12-12T16:14:56.374201+00:00",
+              "2026-12-12T16:39:02.490989+00:00"
+            ]
+          },
+          {
+            "level": 2,
+            "input_node_count": 16,
+            "output_node_count": 3,
+            "input_total_tokens": 6670,
+            "output_total_tokens": 1382,
+            "completed_all_groups": true,
+            "ordered_source_coverage_exact": true,
+            "retries": [],
+            "effective_budgets": {
+              "512": 3
+            },
+            "max_prompt_tokens": 2673,
+            "max_reserved_total_ctx": 3185,
+            "all_fit_num_ctx": true,
+            "max_actual_used_ctx": 3093,
+            "group_parent_counts": [
+              5,
+              6,
+              5
+            ],
+            "group_source_weights": [
+              152854,
+              182690,
+              152210
+            ],
+            "min_weight": 152210,
+            "max_weight": 182690,
+            "weight_ratio_max_min": 1.2,
+            "timestamps_range": [
+              "2026-12-12T16:39:35.976339+00:00",
+              "2026-12-12T16:40:40.574271+00:00"
+            ]
+          }
+        ],
+        "failed_attempts_count": 4,
+        "failed_attempts": [
+          {
+            "stage": "map",
+            "node_id": "chunk_0116",
+            "retry_triggered": true,
+            "effective_num_predict": 256,
+            "retry_num_predict": 384,
+            "prompt_tokens": 2687,
+            "prompt_eval_count": 2687,
+            "eval_count": 256,
+            "done_reason": "length",
+            "status": "truncated_by_num_predict",
+            "total_duration_s": 18.186,
+            "eval_duration_s": 15.718,
+            "recorded_at_utc": "2026-12-12T15:46:29.939930+00:00"
+          },
+          {
+            "stage": "map",
+            "node_id": "chunk_0116",
+            "retry_triggered": true,
+            "effective_num_predict": 256,
+            "retry_num_predict": 384,
+            "prompt_tokens": 2687,
+            "prompt_eval_count": 2687,
+            "eval_count": 256,
+            "done_reason": "length",
+            "status": "truncated_by_num_predict",
+            "total_duration_s": 18.186,
+            "eval_duration_s": 15.718,
+            "recorded_at_utc": "2026-12-12T15:46:29.939930+00:00"
+          },
+          {
+            "stage": "reduce_L1",
+            "node_id": "reduce_L1_0008",
+            "retry_triggered": null,
+            "effective_num_predict": null,
+            "retry_num_predict": null,
+            "prompt_tokens": 3095,
+            "prompt_eval_count": 3095,
+            "eval_count": 512,
+            "done_reason": "length",
+            "status": "truncated_by_num_predict",
+            "total_duration_s": 38.055,
+            "eval_duration_s": 34.951,
+            "recorded_at_utc": "2026-12-12T16:18:51.203426+00:00"
+          },
+          {
+            "stage": "reduce_L1",
+            "node_id": "reduce_L1_0008",
+            "retry_triggered": true,
+            "effective_num_predict": 512,
+            "retry_num_predict": 768,
+            "prompt_tokens": 3095,
+            "prompt_eval_count": 3095,
+            "eval_count": 512,
+            "done_reason": "length",
+            "status": "truncated_by_num_predict",
+            "total_duration_s": 45.339,
+            "eval_duration_s": 35.811,
+            "recorded_at_utc": "2026-12-12T16:34:03.118462+00:00"
+          }
+        ]
+      },
+      "final_audit": {
+        "completed_at_utc": "2026-12-12T16:41:55.748790+00:00",
+        "all_source_chunks_represented": true,
+        "contributing_matches_expected": true,
+        "parent_node_ids": [
+          "reduce_L2_0001",
+          "reduce_L2_0002",
+          "reduce_L2_0003"
+        ],
+        "prompt_tokens": 1613,
+        "context_budget_check": {
+          "fits": true,
+          "formatted_prompt_tokens": 1613,
+          "reserved_output_tokens": 1536,
+          "total_required_tokens": 3149,
+          "configured_num_ctx": 4096,
+          "model_max_context_length": 262144,
+          "remaining_headroom_tokens": 947,
+          "utilization_ratio": 0.7688
+        },
+        "effective_num_predict": 1536,
+        "used_adaptive_budget_retry": false,
+        "prompt_eval_count": 1613,
+        "eval_count": 1101,
+        "done_reason": "stop",
+        "total_duration_s": 73.931,
+        "eval_duration_s": 72.014,
+        "reported_totals": {
+          "total_llm_requests": 266,
+          "map_requests": 246,
+          "intermediate_reduce_requests": 19,
+          "final_reduce_requests": 1,
+          "total_prompt_eval_tokens": 592171,
+          "total_generated_tokens": 54097,
+          "total_duration_seconds": 3770.936
+        }
+      },
+      "unique_failed_attempts_count": 3,
+      "unique_failed_attempts_cost": {
+        "prompt_eval_tokens": 8877,
+        "generated_tokens": 1280,
+        "total_duration_s": 101.58,
+        "eval_duration_s": 86.48
+      }
+    },
+    "B_full_book_1024_balanced": {
+      "label": "B_full_book_1024_balanced",
+      "experiment_id": "exp_full_book_c1024_o0_20261212T164157Z_2c19c3ed",
+      "status": "completed",
+      "created_at_utc": "2026-12-13T09:39:12.718209+00:00",
+      "completed_at_utc": "2026-12-13T09:45:13.809736+00:00",
+      "failure_reason": null,
+      "manifest_keys": [
+        "schema_version",
+        "experiment_id",
+        "created_at_utc",
+        "status",
+        "dataset_name",
+        "source_path",
+        "fingerprints",
+        "tokenizer_provenance",
+        "chunking_statistics",
+        "map_request_budget_validation",
+        "completed_at_utc",
+        "totals"
+      ],
+      "migrations": {},
+      "fingerprints": {
+        "source_sha256": "048b6378a9bc099d87329a10b38b1066c3d211188ebb62821b647f045a04aac5",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "model_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+        "config": {
+          "dataset_name": "full_book",
+          "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+          "ollama_endpoint": "http://localhost:11434",
+          "num_ctx": 4096,
+          "temperature": 0.1,
+          "seed": 42,
+          "think": false,
+          "chunk_token_budget": 1024,
+          "overlap_tokens": 0,
+          "map_max_tokens": 256,
+          "map_retry_max_tokens": 384,
+          "intermediate_reduce_max_tokens": 512,
+          "intermediate_reduce_retry_max_tokens": 768,
+          "final_reduce_max_tokens": 1536,
+          "final_reduce_retry_max_tokens": 2048,
+          "reduce_grouping_strategy": "balanced",
+          "max_reduction_depth": 10,
+          "timeout_seconds": 600.0
+        },
+        "prompts_fingerprint": "d54068dcf8aab41b77b965bce856738e7b12a238fe45f54cd328be8db6b70449",
+        "implementation_fingerprint": "31e8f61391f358289309dd9de4c0d41f13e0dab8bd4e7202a8066265ea2ade46"
+      },
+      "chunk_count": 566,
+      "total_chunk_tokens": 487771,
+      "full_char_coverage": true,
+      "map_audit": {
+        "completed_count": 566,
+        "ordered_complete": true,
+        "failed_attempts_in_map_file": 0,
+        "retries_succeeded": [],
+        "effective_budgets": {
+          "256": 566
+        },
+        "max_prompt_tokens": 1212,
+        "max_reserved_total_ctx": 1468,
+        "all_fit_num_ctx": true,
+        "max_actual_used_ctx": 1412,
+        "done_reasons": {
+          "stop": 566
+        },
+        "summary_tokens_min_mean_max": [
+          116,
+          167.71,
+          222
+        ],
+        "timestamps_first_last": [
+          "2026-12-12T16:42:24.927306+00:00",
+          "2026-12-13T01:09:15.186312+00:00"
+        ],
+        "completed_only_totals": {
+          "prompt_eval_tokens": 590118,
+          "generated_tokens": 95500,
+          "total_duration_s": 5175.401,
+          "eval_duration_s": 4471.732
+        },
+        "failed_attempts_detail": []
+      },
+      "reduce_audit": {
+        "levels": [
+          {
+            "level": 1,
+            "input_node_count": 566,
+            "output_node_count": 33,
+            "input_total_tokens": 94925,
+            "output_total_tokens": 12661,
+            "completed_all_groups": true,
+            "ordered_source_coverage_exact": true,
+            "retries": [],
+            "effective_budgets": {
+              "512": 33
+            },
+            "max_prompt_tokens": 3572,
+            "max_reserved_total_ctx": 4084,
+            "all_fit_num_ctx": true,
+            "max_actual_used_ctx": 3963,
+            "group_parent_counts": [
+              17,
+              18,
+              16,
+              17,
+              18,
+              18,
+              17,
+              18,
+              18,
+              17,
+              17,
+              19,
+              17,
+              17,
+              17,
+              16,
+              17,
+              16,
+              16,
+              16,
+              17,
+              18,
+              17,
+              17,
+              18,
+              16,
+              16,
+              18,
+              18,
+              17,
+              17,
+              18,
+              17
+            ],
+            "group_source_weights": [
+              14352,
+              15227,
+              14574,
+              14049,
+              14435,
+              14402,
+              14808,
+              15200,
+              14843,
+              14887,
+              15194,
+              14429,
+              14834,
+              14398,
+              15083,
+              14595,
+              14849,
+              14732,
+              14751,
+              14791,
+              15004,
+              14444,
+              14671,
+              15320,
+              15198,
+              14833,
+              14855,
+              15077,
+              15177,
+              14493,
+              14900,
+              14380,
+              14986
+            ],
+            "min_weight": 14049,
+            "max_weight": 15320,
+            "weight_ratio_max_min": 1.09,
+            "timestamps_range": [
+              "2026-12-13T01:09:57.403442+00:00",
+              "2026-12-13T01:25:28.301516+00:00"
+            ]
+          },
+          {
+            "level": 2,
+            "input_node_count": 33,
+            "output_node_count": 5,
+            "input_total_tokens": 12661,
+            "output_total_tokens": 2468,
+            "completed_all_groups": true,
+            "ordered_source_coverage_exact": true,
+            "retries": [
+              "reduce_L2_0005"
+            ],
+            "effective_budgets": {
+              "512": 4,
+              "768": 1
+            },
+            "max_prompt_tokens": 3177,
+            "max_reserved_total_ctx": 3689,
+            "all_fit_num_ctx": true,
+            "max_actual_used_ctx": 3662,
+            "group_parent_counts": [
+              7,
+              6,
+              7,
+              6,
+              7
+            ],
+            "group_source_weights": [
+              101847,
+              89387,
+              103199,
+              89470,
+              103868
+            ],
+            "min_weight": 89387,
+            "max_weight": 103868,
+            "weight_ratio_max_min": 1.162,
+            "timestamps_range": [
+              "2026-12-13T09:39:56.636224+00:00",
+              "2026-12-13T09:42:56.916167+00:00"
+            ]
+          },
+          {
+            "level": 3,
+            "input_node_count": 5,
+            "output_node_count": 1,
+            "input_total_tokens": 2468,
+            "output_total_tokens": 548,
+            "completed_all_groups": true,
+            "ordered_source_coverage_exact": true,
+            "retries": [
+              "reduce_L3_0001"
+            ],
+            "effective_budgets": {
+              "768": 1
+            },
+            "max_prompt_tokens": 2717,
+            "max_reserved_total_ctx": 3485,
+            "all_fit_num_ctx": true,
+            "max_actual_used_ctx": 3266,
+            "group_parent_counts": [
+              5
+            ],
+            "group_source_weights": [
+              487771
+            ],
+            "min_weight": 487771,
+            "max_weight": 487771,
+            "weight_ratio_max_min": 1.0,
+            "timestamps_range": [
+              "2026-12-13T09:44:11.996294+00:00",
+              "2026-12-13T09:44:11.996294+00:00"
+            ]
+          }
+        ],
+        "failed_attempts_count": 4,
+        "failed_attempts": [
+          {
+            "stage": "reduce_L2",
+            "node_id": "reduce_L2_0001",
+            "retry_triggered": true,
+            "effective_num_predict": 512,
+            "retry_num_predict": 562,
+            "prompt_tokens": 3534,
+            "prompt_eval_count": 3534,
+            "eval_count": 512,
+            "done_reason": "length",
+            "status": "truncated_by_num_predict",
+            "total_duration_s": 38.742,
+            "eval_duration_s": 35.441,
+            "recorded_at_utc": "2026-12-13T01:26:08.125972+00:00"
+          },
+          {
+            "stage": "reduce_L2",
+            "node_id": "reduce_L2_0001",
+            "retry_triggered": null,
+            "effective_num_predict": 562,
+            "retry_num_predict": null,
+            "prompt_tokens": 3534,
+            "prompt_eval_count": 3534,
+            "eval_count": 562,
+            "done_reason": "length",
+            "status": "truncated_by_num_predict",
+            "total_duration_s": 40.673,
+            "eval_duration_s": 40.554,
+            "recorded_at_utc": "2026-12-13T01:26:49.413130+00:00"
+          },
+          {
+            "stage": "reduce_L2",
+            "node_id": "reduce_L2_0005",
+            "retry_triggered": true,
+            "effective_num_predict": 512,
+            "retry_num_predict": 768,
+            "prompt_tokens": 2777,
+            "prompt_eval_count": 2777,
+            "eval_count": 512,
+            "done_reason": "length",
+            "status": "truncated_by_num_predict",
+            "total_duration_s": 35.044,
+            "eval_duration_s": 32.276,
+            "recorded_at_utc": "2026-12-13T09:42:09.730610+00:00"
+          },
+          {
+            "stage": "reduce_L3",
+            "node_id": "reduce_L3_0001",
+            "retry_triggered": true,
+            "effective_num_predict": 512,
+            "retry_num_predict": 768,
+            "prompt_tokens": 2717,
+            "prompt_eval_count": 2717,
+            "eval_count": 512,
+            "done_reason": "length",
+            "status": "truncated_by_num_predict",
+            "total_duration_s": 35.226,
+            "eval_duration_s": 32.547,
+            "recorded_at_utc": "2026-12-13T09:43:33.811721+00:00"
+          }
+        ]
+      },
+      "final_audit": {
+        "completed_at_utc": "2026-12-13T09:45:13.809736+00:00",
+        "all_source_chunks_represented": true,
+        "contributing_matches_expected": true,
+        "parent_node_ids": [
+          "reduce_L3_0001"
+        ],
+        "prompt_tokens": 747,
+        "context_budget_check": {
+          "fits": true,
+          "formatted_prompt_tokens": 747,
+          "reserved_output_tokens": 1536,
+          "total_required_tokens": 2283,
+          "configured_num_ctx": 4096,
+          "model_max_context_length": 262144,
+          "remaining_headroom_tokens": 1813,
+          "utilization_ratio": 0.5574
+        },
+        "effective_num_predict": 1536,
+        "used_adaptive_budget_retry": false,
+        "prompt_eval_count": 747,
+        "eval_count": 1121,
+        "done_reason": "stop",
+        "total_duration_s": 58.49,
+        "eval_duration_s": 57.143,
+        "reported_totals": {
+          "total_llm_requests": 606,
+          "map_requests": 566,
+          "intermediate_reduce_requests": 39,
+          "final_reduce_requests": 1,
+          "total_prompt_eval_tokens": 716401,
+          "total_generated_tokens": 112337,
+          "total_duration_seconds": 6392.495
+        }
+      },
+      "unique_failed_attempts_count": 4,
+      "unique_failed_attempts_cost": {
+        "prompt_eval_tokens": 12562,
+        "generated_tokens": 2098,
+        "total_duration_s": 149.684,
+        "eval_duration_s": 140.819
+      }
+    }
+  }
+}

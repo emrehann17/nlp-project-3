@@ -1,0 +1,2142 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at_utc": "2026-12-11T11:37:03.223907+00:00",
+  "benchmark_settings": {
+    "num_ctx": 4096,
+    "temperature": 0.1,
+    "seed": 42,
+    "num_predict": 384,
+    "think": false,
+    "repetitions_per_excerpt": 2,
+    "system_prompt": "You are a careful literary summarization assistant. Summarize only the provided excerpt in clear, coherent English. Preserve important events, character relationships, relevant motivations, and causal relationships. Do not include unsupported information, outside knowledge, or events not present in the provided excerpt. Write a coherent summary of approximately 120 to 160 words."
+  },
+  "repeatability_notice": "Two repetitions per excerpt use identical seed=42 to measure runtime and repeatability, NOT independent statistical samples.",
+  "excerpts": [
+    {
+      "excerpt_id": "excerpt_512",
+      "target_tokens": 512,
+      "start_anchor": "Chapter I.",
+      "start_char": 36,
+      "end_char": 1292,
+      "start_line": 6,
+      "end_line": 27,
+      "sha256": "d8b65d201cfa197d1e717326ef1c8beca7dcff5cfb598fe63250f19fc0d47857",
+      "char_count": 1256,
+      "whitespace_word_count": 220,
+      "paragraph_count": 2,
+      "token_counts_by_model": {
+        "qwen3:8b-q4_K_M": 318,
+        "qwen3:4b-instruct-2507-q4_K_M": 318,
+        "granite4.2:8b-q4_K_M": 323
+      }
+    },
+    {
+      "excerpt_id": "excerpt_1536",
+      "target_tokens": 1536,
+      "start_anchor": "Chapter II.",
+      "start_char": 7732,
+      "end_char": 15009,
+      "start_line": 130,
+      "end_line": 242,
+      "sha256": "684735fc8be184043fe84b55af2252c2def1167ea20a934d19573dd3b7cd5333",
+      "char_count": 7277,
+      "whitespace_word_count": 1306,
+      "paragraph_count": 5,
+      "token_counts_by_model": {
+        "qwen3:8b-q4_K_M": 1771,
+        "qwen3:4b-instruct-2507-q4_K_M": 1771,
+        "granite4.2:8b-q4_K_M": 1810
+      }
+    },
+    {
+      "excerpt_id": "excerpt_2560",
+      "target_tokens": 2560,
+      "start_anchor": "Chapter IV.",
+      "start_char": 29654,
+      "end_char": 40165,
+      "start_line": 482,
+      "end_line": 644,
+      "sha256": "7e27f84f3f840142b049a6888817eee2711d7a9fa168ce70b2a82261d174dd74",
+      "char_count": 10511,
+      "whitespace_word_count": 1900,
+      "paragraph_count": 7,
+      "token_counts_by_model": {
+        "qwen3:8b-q4_K_M": 2467,
+        "qwen3:4b-instruct-2507-q4_K_M": 2467,
+        "granite4.2:8b-q4_K_M": 2505
+      }
+    }
+  ],
+  "warmup_runs": [
+    {
+      "model_tag": "qwen3:8b-q4_K_M",
+      "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "is_warmup": true,
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:8b-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 34,
+        "prompt_eval_duration_ns": 1073259000,
+        "eval_count": 2,
+        "eval_duration_ns": 155266000,
+        "load_duration_ns": 8921994729,
+        "total_duration_ns": 10153323432,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 31.6792,
+        "eval_tokens_per_sec": 12.8811,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:8b-q4_K_M",
+          "created_at": "2026-12-11T09:06:50.123219323Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 10153323432,
+          "load_duration": 8921994729,
+          "prompt_eval_count": 34,
+          "prompt_eval_cached_count": 0,
+          "prompt_eval_duration": 1073259000,
+          "eval_count": 2,
+          "eval_duration": 155266000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:8b-q4_K_M",
+          "size_bytes": 5961395730,
+          "size_vram_bytes": 2307150314,
+          "gpu_percent": 38.7,
+          "cpu_percent": 61.3,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2313,
+              "memory_free_mib": 1653
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 8.32,
+          "swap_total_gib": 4.0,
+          "swap_used_gib": 0.0
+        }
+      }
+    },
+    {
+      "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+      "model_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "is_warmup": true,
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 26,
+        "prompt_eval_duration_ns": 357125000,
+        "eval_count": 2,
+        "eval_duration_ns": 47631000,
+        "load_duration_ns": 18615068286,
+        "total_duration_ns": 19036368478,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 72.8036,
+        "eval_tokens_per_sec": 41.9895,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-11T09:10:37.871328972Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 19036368478,
+          "load_duration": 18615068286,
+          "prompt_eval_count": 26,
+          "prompt_eval_cached_count": 0,
+          "prompt_eval_duration": 357125000,
+          "eval_count": 2,
+          "eval_duration": 47631000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:4b-instruct-2507-q4_K_M",
+          "size_bytes": 3211968909,
+          "size_vram_bytes": 2345297510,
+          "gpu_percent": 73.02,
+          "cpu_percent": 26.98,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2335,
+              "memory_free_mib": 1631
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 8.67,
+          "swap_total_gib": 4.0,
+          "swap_used_gib": 0.0
+        }
+      }
+    },
+    {
+      "model_tag": "granite4.2:8b-q4_K_M",
+      "model_digest": "f586c02fdecdf151b656207c339aa003997345774a41768bac1fd6d2fb85913b",
+      "is_warmup": true,
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "granite4.2:8b-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 28,
+        "prompt_eval_duration_ns": 933803000,
+        "eval_count": 2,
+        "eval_duration_ns": 111680000,
+        "load_duration_ns": 2293080,
+        "total_duration_ns": 1096213764,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 29.9849,
+        "eval_tokens_per_sec": 17.9083,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "granite4.2:8b-q4_K_M",
+          "created_at": "2026-12-11T11:29:51.168307046Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 1096213764,
+          "load_duration": 2293080,
+          "prompt_eval_count": 28,
+          "prompt_eval_cached_count": 6,
+          "prompt_eval_duration": 933803000,
+          "eval_count": 2,
+          "eval_duration": 111680000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "granite4.2:8b-q4_K_M",
+          "size_bytes": 6157531870,
+          "size_vram_bytes": 2250097294,
+          "gpu_percent": 36.54,
+          "cpu_percent": 63.46,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2245,
+              "memory_free_mib": 1721
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 8.49,
+          "swap_total_gib": 4.0,
+          "swap_used_gib": 0.0
+        }
+      }
+    }
+  ],
+  "measured_runs": [
+    {
+      "model_tag": "qwen3:8b-q4_K_M",
+      "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "excerpt_id": "excerpt_512",
+      "target_tokens": 512,
+      "repetition": 1,
+      "is_warmup": false,
+      "request_parameters": {
+        "num_ctx": 4096,
+        "temperature": 0.1,
+        "seed": 42,
+        "num_predict": 384,
+        "think": false
+      },
+      "document_tokens": 318,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 435,
+        "system_raw_tokens": 71,
+        "user_raw_tokens": 343,
+        "template_and_special_overhead_tokens": 21,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 435,
+        "reserved_output_tokens": 384,
+        "total_required_tokens": 819,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 40960,
+        "remaining_headroom_tokens": 3277,
+        "utilization_ratio": 0.2
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:8b-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 435,
+        "prompt_eval_duration_ns": 867717000,
+        "eval_count": 150,
+        "eval_duration_ns": 21947048000,
+        "load_duration_ns": 2888955,
+        "total_duration_ns": 22826813238,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 501.3155,
+        "eval_tokens_per_sec": 6.8346,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:8b-q4_K_M",
+          "created_at": "2026-12-11T09:07:14.710941571Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 22826813238,
+          "load_duration": 2888955,
+          "prompt_eval_count": 435,
+          "prompt_eval_cached_count": 6,
+          "prompt_eval_duration": 867717000,
+          "eval_count": 150,
+          "eval_duration": 21947048000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:8b-q4_K_M",
+          "size_bytes": 5961395730,
+          "size_vram_bytes": 2307150314,
+          "gpu_percent": 38.7,
+          "cpu_percent": 61.3,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2317,
+              "memory_free_mib": 1649
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 8.31,
+          "swap_total_gib": 4.0,
+          "swap_used_gib": 0.0
+        }
+      }
+    },
+    {
+      "model_tag": "qwen3:8b-q4_K_M",
+      "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "excerpt_id": "excerpt_512",
+      "target_tokens": 512,
+      "repetition": 2,
+      "is_warmup": false,
+      "request_parameters": {
+        "num_ctx": 4096,
+        "temperature": 0.1,
+        "seed": 42,
+        "num_predict": 384,
+        "think": false
+      },
+      "document_tokens": 318,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 435,
+        "system_raw_tokens": 71,
+        "user_raw_tokens": 343,
+        "template_and_special_overhead_tokens": 21,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 435,
+        "reserved_output_tokens": 384,
+        "total_required_tokens": 819,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 40960,
+        "remaining_headroom_tokens": 3277,
+        "utilization_ratio": 0.2
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:8b-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 435,
+        "prompt_eval_duration_ns": 147580000,
+        "eval_count": 152,
+        "eval_duration_ns": 23245322000,
+        "load_duration_ns": 3033145,
+        "total_duration_ns": 23401680566,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 2947.5539,
+        "eval_tokens_per_sec": 6.539,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:8b-q4_K_M",
+          "created_at": "2026-12-11T09:07:39.803659896Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 23401680566,
+          "load_duration": 3033145,
+          "prompt_eval_count": 435,
+          "prompt_eval_cached_count": 434,
+          "prompt_eval_duration": 147580000,
+          "eval_count": 152,
+          "eval_duration": 23245322000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:8b-q4_K_M",
+          "size_bytes": 5961395730,
+          "size_vram_bytes": 2307150314,
+          "gpu_percent": 38.7,
+          "cpu_percent": 61.3,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2317,
+              "memory_free_mib": 1649
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 8.34,
+          "swap_total_gib": 4.0,
+          "swap_used_gib": 0.0
+        }
+      }
+    },
+    {
+      "model_tag": "qwen3:8b-q4_K_M",
+      "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "excerpt_id": "excerpt_1536",
+      "target_tokens": 1536,
+      "repetition": 1,
+      "is_warmup": false,
+      "request_parameters": {
+        "num_ctx": 4096,
+        "temperature": 0.1,
+        "seed": 42,
+        "num_predict": 384,
+        "think": false
+      },
+      "document_tokens": 1771,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 1888,
+        "system_raw_tokens": 71,
+        "user_raw_tokens": 1796,
+        "template_and_special_overhead_tokens": 21,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 1888,
+        "reserved_output_tokens": 384,
+        "total_required_tokens": 2272,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 40960,
+        "remaining_headroom_tokens": 1824,
+        "utilization_ratio": 0.5547
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:8b-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 1888,
+        "prompt_eval_duration_ns": 3416894000,
+        "eval_count": 213,
+        "eval_duration_ns": 36532476000,
+        "load_duration_ns": 3489175,
+        "total_duration_ns": 40083328392,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 552.5486,
+        "eval_tokens_per_sec": 5.8304,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:8b-q4_K_M",
+          "created_at": "2026-12-11T09:08:21.760829052Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 40083328392,
+          "load_duration": 3489175,
+          "prompt_eval_count": 1888,
+          "prompt_eval_cached_count": 105,
+          "prompt_eval_duration": 3416894000,
+          "eval_count": 213,
+          "eval_duration": 36532476000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:8b-q4_K_M",
+          "size_bytes": 5961395730,
+          "size_vram_bytes": 2307150314,
+          "gpu_percent": 38.7,
+          "cpu_percent": 61.3,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2327,
+              "memory_free_mib": 1639
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 8.23,
+          "swap_total_gib": 4.0,
+          "swap_used_gib": 0.0
+        }
+      }
+    },
+    {
+      "model_tag": "qwen3:8b-q4_K_M",
+      "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "excerpt_id": "excerpt_1536",
+      "target_tokens": 1536,
+      "repetition": 2,
+      "is_warmup": false,
+      "request_parameters": {
+        "num_ctx": 4096,
+        "temperature": 0.1,
+        "seed": 42,
+        "num_predict": 384,
+        "think": false
+      },
+      "document_tokens": 1771,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 1888,
+        "system_raw_tokens": 71,
+        "user_raw_tokens": 1796,
+        "template_and_special_overhead_tokens": 21,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 1888,
+        "reserved_output_tokens": 384,
+        "total_required_tokens": 2272,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 40960,
+        "remaining_headroom_tokens": 1824,
+        "utilization_ratio": 0.5547
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:8b-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 1888,
+        "prompt_eval_duration_ns": 178975000,
+        "eval_count": 212,
+        "eval_duration_ns": 37698896000,
+        "load_duration_ns": 3475372,
+        "total_duration_ns": 37899955036,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 10548.9594,
+        "eval_tokens_per_sec": 5.6235,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:8b-q4_K_M",
+          "created_at": "2026-12-11T09:09:01.51703287Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 37899955036,
+          "load_duration": 3475372,
+          "prompt_eval_count": 1888,
+          "prompt_eval_cached_count": 1887,
+          "prompt_eval_duration": 178975000,
+          "eval_count": 212,
+          "eval_duration": 37698896000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:8b-q4_K_M",
+          "size_bytes": 5961395730,
+          "size_vram_bytes": 2307150314,
+          "gpu_percent": 38.7,
+          "cpu_percent": 61.3,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2327,
+              "memory_free_mib": 1639
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 8.23,
+          "swap_total_gib": 4.0,
+          "swap_used_gib": 0.0
+        }
+      }
+    },
+    {
+      "model_tag": "qwen3:8b-q4_K_M",
+      "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "excerpt_id": "excerpt_2560",
+      "target_tokens": 2560,
+      "repetition": 1,
+      "is_warmup": false,
+      "request_parameters": {
+        "num_ctx": 4096,
+        "temperature": 0.1,
+        "seed": 42,
+        "num_predict": 384,
+        "think": false
+      },
+      "document_tokens": 2467,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 2584,
+        "system_raw_tokens": 71,
+        "user_raw_tokens": 2492,
+        "template_and_special_overhead_tokens": 21,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 2584,
+        "reserved_output_tokens": 384,
+        "total_required_tokens": 2968,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 40960,
+        "remaining_headroom_tokens": 1128,
+        "utilization_ratio": 0.7246
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:8b-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 2584,
+        "prompt_eval_duration_ns": 4714206000,
+        "eval_count": 178,
+        "eval_duration_ns": 31729994000,
+        "load_duration_ns": 3916639,
+        "total_duration_ns": 36812087787,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 548.1305,
+        "eval_tokens_per_sec": 5.6098,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:8b-q4_K_M",
+          "created_at": "2026-12-11T09:09:40.221324026Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 36812087787,
+          "load_duration": 3916639,
+          "prompt_eval_count": 2584,
+          "prompt_eval_cached_count": 105,
+          "prompt_eval_duration": 4714206000,
+          "eval_count": 178,
+          "eval_duration": 31729994000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:8b-q4_K_M",
+          "size_bytes": 5961395730,
+          "size_vram_bytes": 2307150314,
+          "gpu_percent": 38.7,
+          "cpu_percent": 61.3,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2331,
+              "memory_free_mib": 1635
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 7.97,
+          "swap_total_gib": 4.0,
+          "swap_used_gib": 0.0
+        }
+      }
+    },
+    {
+      "model_tag": "qwen3:8b-q4_K_M",
+      "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "excerpt_id": "excerpt_2560",
+      "target_tokens": 2560,
+      "repetition": 2,
+      "is_warmup": false,
+      "request_parameters": {
+        "num_ctx": 4096,
+        "temperature": 0.1,
+        "seed": 42,
+        "num_predict": 384,
+        "think": false
+      },
+      "document_tokens": 2467,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 2584,
+        "system_raw_tokens": 71,
+        "user_raw_tokens": 2492,
+        "template_and_special_overhead_tokens": 21,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 2584,
+        "reserved_output_tokens": 384,
+        "total_required_tokens": 2968,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 40960,
+        "remaining_headroom_tokens": 1128,
+        "utilization_ratio": 0.7246
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:8b-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 2584,
+        "prompt_eval_duration_ns": 214549000,
+        "eval_count": 179,
+        "eval_duration_ns": 34727696000,
+        "load_duration_ns": 2991672,
+        "total_duration_ns": 34978333986,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 12043.8688,
+        "eval_tokens_per_sec": 5.1544,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:8b-q4_K_M",
+          "created_at": "2026-12-11T09:10:18.744097487Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 34978333986,
+          "load_duration": 2991672,
+          "prompt_eval_count": 2584,
+          "prompt_eval_cached_count": 2583,
+          "prompt_eval_duration": 214549000,
+          "eval_count": 179,
+          "eval_duration": 34727696000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:8b-q4_K_M",
+          "size_bytes": 5961395730,
+          "size_vram_bytes": 2307150314,
+          "gpu_percent": 38.7,
+          "cpu_percent": 61.3,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2331,
+              "memory_free_mib": 1635
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 7.98,
+          "swap_total_gib": 4.0,
+          "swap_used_gib": 0.0
+        }
+      }
+    },
+    {
+      "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+      "model_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "excerpt_id": "excerpt_512",
+      "target_tokens": 512,
+      "repetition": 1,
+      "is_warmup": false,
+      "request_parameters": {
+        "num_ctx": 4096,
+        "temperature": 0.1,
+        "seed": 42,
+        "num_predict": 384,
+        "think": false
+      },
+      "document_tokens": 318,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 427,
+        "system_raw_tokens": 71,
+        "user_raw_tokens": 343,
+        "template_and_special_overhead_tokens": 13,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 427,
+        "reserved_output_tokens": 384,
+        "total_required_tokens": 811,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 262144,
+        "remaining_headroom_tokens": 3285,
+        "utilization_ratio": 0.198
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 427,
+        "prompt_eval_duration_ns": 337549000,
+        "eval_count": 138,
+        "eval_duration_ns": 5248494000,
+        "load_duration_ns": 3158259,
+        "total_duration_ns": 5613847498,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 1265.0015,
+        "eval_tokens_per_sec": 26.2933,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-11T09:10:43.565220735Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 5613847498,
+          "load_duration": 3158259,
+          "prompt_eval_count": 427,
+          "prompt_eval_cached_count": 6,
+          "prompt_eval_duration": 337549000,
+          "eval_count": 138,
+          "eval_duration": 5248494000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:4b-instruct-2507-q4_K_M",
+          "size_bytes": 3211968909,
+          "size_vram_bytes": 2345297510,
+          "gpu_percent": 73.02,
+          "cpu_percent": 26.98,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2339,
+              "memory_free_mib": 1627
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 8.65,
+          "swap_total_gib": 4.0,
+          "swap_used_gib": 0.0
+        }
+      }
+    },
+    {
+      "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+      "model_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "excerpt_id": "excerpt_512",
+      "target_tokens": 512,
+      "repetition": 2,
+      "is_warmup": false,
+      "request_parameters": {
+        "num_ctx": 4096,
+        "temperature": 0.1,
+        "seed": 42,
+        "num_predict": 384,
+        "think": false
+      },
+      "document_tokens": 318,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 427,
+        "system_raw_tokens": 71,
+        "user_raw_tokens": 343,
+        "template_and_special_overhead_tokens": 13,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 427,
+        "reserved_output_tokens": 384,
+        "total_required_tokens": 811,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 262144,
+        "remaining_headroom_tokens": 3285,
+        "utilization_ratio": 0.198
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 427,
+        "prompt_eval_duration_ns": 45599000,
+        "eval_count": 139,
+        "eval_duration_ns": 6186483000,
+        "load_duration_ns": 2391545,
+        "total_duration_ns": 6255875771,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 9364.2404,
+        "eval_tokens_per_sec": 22.4683,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-11T09:10:51.563495552Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 6255875771,
+          "load_duration": 2391545,
+          "prompt_eval_count": 427,
+          "prompt_eval_cached_count": 426,
+          "prompt_eval_duration": 45599000,
+          "eval_count": 139,
+          "eval_duration": 6186483000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:4b-instruct-2507-q4_K_M",
+          "size_bytes": 3211968909,
+          "size_vram_bytes": 2345297510,
+          "gpu_percent": 73.02,
+          "cpu_percent": 26.98,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2339,
+              "memory_free_mib": 1627
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 8.63,
+          "swap_total_gib": 4.0,
+          "swap_used_gib": 0.0
+        }
+      }
+    },
+    {
+      "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+      "model_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "excerpt_id": "excerpt_1536",
+      "target_tokens": 1536,
+      "repetition": 1,
+      "is_warmup": false,
+      "request_parameters": {
+        "num_ctx": 4096,
+        "temperature": 0.1,
+        "seed": 42,
+        "num_predict": 384,
+        "think": false
+      },
+      "document_tokens": 1771,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 1880,
+        "system_raw_tokens": 71,
+        "user_raw_tokens": 1796,
+        "template_and_special_overhead_tokens": 13,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 1880,
+        "reserved_output_tokens": 384,
+        "total_required_tokens": 2264,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 262144,
+        "remaining_headroom_tokens": 1832,
+        "utilization_ratio": 0.5527
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 1880,
+        "prompt_eval_duration_ns": 1394060000,
+        "eval_count": 202,
+        "eval_duration_ns": 14005852000,
+        "load_duration_ns": 2721328,
+        "total_duration_ns": 15666891703,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 1348.579,
+        "eval_tokens_per_sec": 14.4225,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-11T09:11:07.301809983Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 15666891703,
+          "load_duration": 2721328,
+          "prompt_eval_count": 1880,
+          "prompt_eval_cached_count": 105,
+          "prompt_eval_duration": 1394060000,
+          "eval_count": 202,
+          "eval_duration": 14005852000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:4b-instruct-2507-q4_K_M",
+          "size_bytes": 3211968909,
+          "size_vram_bytes": 2345297510,
+          "gpu_percent": 73.02,
+          "cpu_percent": 26.98,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2339,
+              "memory_free_mib": 1627
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 8.6,
+          "swap_total_gib": 4.0,
+          "swap_used_gib": 0.0
+        }
+      }
+    },
+    {
+      "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+      "model_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "excerpt_id": "excerpt_1536",
+      "target_tokens": 1536,
+      "repetition": 2,
+      "is_warmup": false,
+      "request_parameters": {
+        "num_ctx": 4096,
+        "temperature": 0.1,
+        "seed": 42,
+        "num_predict": 384,
+        "think": false
+      },
+      "document_tokens": 1771,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 1880,
+        "system_raw_tokens": 71,
+        "user_raw_tokens": 1796,
+        "template_and_special_overhead_tokens": 13,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 1880,
+        "reserved_output_tokens": 384,
+        "total_required_tokens": 2264,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 262144,
+        "remaining_headroom_tokens": 1832,
+        "utilization_ratio": 0.5527
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 1880,
+        "prompt_eval_duration_ns": 81284000,
+        "eval_count": 192,
+        "eval_duration_ns": 13488894000,
+        "load_duration_ns": 3193731,
+        "total_duration_ns": 13607130824,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 23128.783,
+        "eval_tokens_per_sec": 14.2339,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-11T09:11:20.977576806Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 13607130824,
+          "load_duration": 3193731,
+          "prompt_eval_count": 1880,
+          "prompt_eval_cached_count": 1879,
+          "prompt_eval_duration": 81284000,
+          "eval_count": 192,
+          "eval_duration": 13488894000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:4b-instruct-2507-q4_K_M",
+          "size_bytes": 3211968909,
+          "size_vram_bytes": 2345297510,
+          "gpu_percent": 73.02,
+          "cpu_percent": 26.98,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2339,
+              "memory_free_mib": 1627
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 8.59,
+          "swap_total_gib": 4.0,
+          "swap_used_gib": 0.0
+        }
+      }
+    },
+    {
+      "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+      "model_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "excerpt_id": "excerpt_2560",
+      "target_tokens": 2560,
+      "repetition": 1,
+      "is_warmup": false,
+      "request_parameters": {
+        "num_ctx": 4096,
+        "temperature": 0.1,
+        "seed": 42,
+        "num_predict": 384,
+        "think": false
+      },
+      "document_tokens": 2467,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 2576,
+        "system_raw_tokens": 71,
+        "user_raw_tokens": 2492,
+        "template_and_special_overhead_tokens": 13,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 2576,
+        "reserved_output_tokens": 384,
+        "total_required_tokens": 2960,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 262144,
+        "remaining_headroom_tokens": 1136,
+        "utilization_ratio": 0.7227
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 2576,
+        "prompt_eval_duration_ns": 2237367000,
+        "eval_count": 179,
+        "eval_duration_ns": 10689876000,
+        "load_duration_ns": 3776795,
+        "total_duration_ns": 15722812627,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 1151.3534,
+        "eval_tokens_per_sec": 16.7448,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-11T09:11:38.562026614Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 15722812627,
+          "load_duration": 3776795,
+          "prompt_eval_count": 2576,
+          "prompt_eval_cached_count": 105,
+          "prompt_eval_duration": 2237367000,
+          "eval_count": 179,
+          "eval_duration": 10689876000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:4b-instruct-2507-q4_K_M",
+          "size_bytes": 3211968909,
+          "size_vram_bytes": 2345297510,
+          "gpu_percent": 73.02,
+          "cpu_percent": 26.98,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2341,
+              "memory_free_mib": 1625
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 8.3,
+          "swap_total_gib": 4.0,
+          "swap_used_gib": 0.0
+        }
+      }
+    },
+    {
+      "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+      "model_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "excerpt_id": "excerpt_2560",
+      "target_tokens": 2560,
+      "repetition": 2,
+      "is_warmup": false,
+      "request_parameters": {
+        "num_ctx": 4096,
+        "temperature": 0.1,
+        "seed": 42,
+        "num_predict": 384,
+        "think": false
+      },
+      "document_tokens": 2467,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 2576,
+        "system_raw_tokens": 71,
+        "user_raw_tokens": 2492,
+        "template_and_special_overhead_tokens": 13,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 2576,
+        "reserved_output_tokens": 384,
+        "total_required_tokens": 2960,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 262144,
+        "remaining_headroom_tokens": 1136,
+        "utilization_ratio": 0.7227
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 2576,
+        "prompt_eval_duration_ns": 68072000,
+        "eval_count": 179,
+        "eval_duration_ns": 12616935000,
+        "load_duration_ns": 3258855,
+        "total_duration_ns": 12720666736,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 37842.2846,
+        "eval_tokens_per_sec": 14.1873,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-11T09:11:51.357441156Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 12720666736,
+          "load_duration": 3258855,
+          "prompt_eval_count": 2576,
+          "prompt_eval_cached_count": 2575,
+          "prompt_eval_duration": 68072000,
+          "eval_count": 179,
+          "eval_duration": 12616935000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:4b-instruct-2507-q4_K_M",
+          "size_bytes": 3211968909,
+          "size_vram_bytes": 2345297510,
+          "gpu_percent": 73.02,
+          "cpu_percent": 26.98,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2341,
+              "memory_free_mib": 1625
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 8.3,
+          "swap_total_gib": 4.0,
+          "swap_used_gib": 0.0
+        }
+      }
+    },
+    {
+      "model_tag": "granite4.2:8b-q4_K_M",
+      "model_digest": "f586c02fdecdf151b656207c339aa003997345774a41768bac1fd6d2fb85913b",
+      "excerpt_id": "excerpt_512",
+      "target_tokens": 512,
+      "repetition": 1,
+      "is_warmup": false,
+      "request_parameters": {
+        "num_ctx": 4096,
+        "temperature": 0.1,
+        "seed": 42,
+        "num_predict": 384,
+        "think": false
+      },
+      "document_tokens": 323,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 428,
+        "system_raw_tokens": 67,
+        "user_raw_tokens": 346,
+        "template_and_special_overhead_tokens": 15,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 428,
+        "reserved_output_tokens": 384,
+        "total_required_tokens": 812,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 131072,
+        "remaining_headroom_tokens": 3284,
+        "utilization_ratio": 0.1982
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "granite4.2:8b-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 428,
+        "prompt_eval_duration_ns": 897739000,
+        "eval_count": 220,
+        "eval_duration_ns": 36542159000,
+        "load_duration_ns": 2345635,
+        "total_duration_ns": 37496205820,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 476.7533,
+        "eval_tokens_per_sec": 6.0204,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "granite4.2:8b-q4_K_M",
+          "created_at": "2026-12-11T11:30:30.091454614Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 37496205820,
+          "load_duration": 2345635,
+          "prompt_eval_count": 428,
+          "prompt_eval_cached_count": 98,
+          "prompt_eval_duration": 897739000,
+          "eval_count": 220,
+          "eval_duration": 36542159000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "granite4.2:8b-q4_K_M",
+          "size_bytes": 6157531870,
+          "size_vram_bytes": 2250097294,
+          "gpu_percent": 36.54,
+          "cpu_percent": 63.46,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2249,
+              "memory_free_mib": 1717
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 8.54,
+          "swap_total_gib": 4.0,
+          "swap_used_gib": 0.0
+        }
+      }
+    },
+    {
+      "model_tag": "granite4.2:8b-q4_K_M",
+      "model_digest": "f586c02fdecdf151b656207c339aa003997345774a41768bac1fd6d2fb85913b",
+      "excerpt_id": "excerpt_512",
+      "target_tokens": 512,
+      "repetition": 2,
+      "is_warmup": false,
+      "request_parameters": {
+        "num_ctx": 4096,
+        "temperature": 0.1,
+        "seed": 42,
+        "num_predict": 384,
+        "think": false
+      },
+      "document_tokens": 323,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 428,
+        "system_raw_tokens": 67,
+        "user_raw_tokens": 346,
+        "template_and_special_overhead_tokens": 15,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 428,
+        "reserved_output_tokens": 384,
+        "total_required_tokens": 812,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 131072,
+        "remaining_headroom_tokens": 3284,
+        "utilization_ratio": 0.1982
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "granite4.2:8b-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 428,
+        "prompt_eval_duration_ns": 144018000,
+        "eval_count": 219,
+        "eval_duration_ns": 35292570000,
+        "load_duration_ns": 2818225,
+        "total_duration_ns": 35454126072,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 2971.8507,
+        "eval_tokens_per_sec": 6.2053,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "granite4.2:8b-q4_K_M",
+          "created_at": "2026-12-11T11:31:07.11535638Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 35454126072,
+          "load_duration": 2818225,
+          "prompt_eval_count": 428,
+          "prompt_eval_cached_count": 427,
+          "prompt_eval_duration": 144018000,
+          "eval_count": 219,
+          "eval_duration": 35292570000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "granite4.2:8b-q4_K_M",
+          "size_bytes": 6157531870,
+          "size_vram_bytes": 2250097294,
+          "gpu_percent": 36.54,
+          "cpu_percent": 63.46,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2249,
+              "memory_free_mib": 1717
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 8.53,
+          "swap_total_gib": 4.0,
+          "swap_used_gib": 0.0
+        }
+      }
+    },
+    {
+      "model_tag": "granite4.2:8b-q4_K_M",
+      "model_digest": "f586c02fdecdf151b656207c339aa003997345774a41768bac1fd6d2fb85913b",
+      "excerpt_id": "excerpt_1536",
+      "target_tokens": 1536,
+      "repetition": 1,
+      "is_warmup": false,
+      "request_parameters": {
+        "num_ctx": 4096,
+        "temperature": 0.1,
+        "seed": 42,
+        "num_predict": 384,
+        "think": false
+      },
+      "document_tokens": 1810,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 1915,
+        "system_raw_tokens": 67,
+        "user_raw_tokens": 1833,
+        "template_and_special_overhead_tokens": 15,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 1915,
+        "reserved_output_tokens": 384,
+        "total_required_tokens": 2299,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 131072,
+        "remaining_headroom_tokens": 1797,
+        "utilization_ratio": 0.5613
+      },
+      "response": {
+        "ok": true,
+        "status": "truncated_by_num_predict",
+        "model_tag": "granite4.2:8b-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "length",
+        "prompt_eval_count": 1915,
+        "prompt_eval_duration_ns": 4464265000,
+        "eval_count": 384,
+        "eval_duration_ns": 69951472000,
+        "load_duration_ns": 2913738,
+        "total_duration_ns": 74657891711,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 428.962,
+        "eval_tokens_per_sec": 5.4895,
+        "error": null,
+        "warnings": [
+          "Generation stopped due to num_predict limit (done_reason='length')."
+        ],
+        "raw_response": {
+          "model": "granite4.2:8b-q4_K_M",
+          "created_at": "2026-12-11T11:32:26.207881198Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "length",
+          "total_duration": 74657891711,
+          "load_duration": 2913738,
+          "prompt_eval_count": 1915,
+          "prompt_eval_cached_count": 99,
+          "prompt_eval_duration": 4464265000,
+          "eval_count": 384,
+          "eval_duration": 69951472000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "granite4.2:8b-q4_K_M",
+          "size_bytes": 6157531870,
+          "size_vram_bytes": 2250097294,
+          "gpu_percent": 36.54,
+          "cpu_percent": 63.46,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2261,
+              "memory_free_mib": 1705
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 8.43,
+          "swap_total_gib": 4.0,
+          "swap_used_gib": 0.0
+        }
+      }
+    },
+    {
+      "model_tag": "granite4.2:8b-q4_K_M",
+      "model_digest": "f586c02fdecdf151b656207c339aa003997345774a41768bac1fd6d2fb85913b",
+      "excerpt_id": "excerpt_1536",
+      "target_tokens": 1536,
+      "repetition": 2,
+      "is_warmup": false,
+      "request_parameters": {
+        "num_ctx": 4096,
+        "temperature": 0.1,
+        "seed": 42,
+        "num_predict": 384,
+        "think": false
+      },
+      "document_tokens": 1810,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 1915,
+        "system_raw_tokens": 67,
+        "user_raw_tokens": 1833,
+        "template_and_special_overhead_tokens": 15,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 1915,
+        "reserved_output_tokens": 384,
+        "total_required_tokens": 2299,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 131072,
+        "remaining_headroom_tokens": 1797,
+        "utilization_ratio": 0.5613
+      },
+      "response": {
+        "ok": true,
+        "status": "truncated_by_num_predict",
+        "model_tag": "granite4.2:8b-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "length",
+        "prompt_eval_count": 1915,
+        "prompt_eval_duration_ns": 173332000,
+        "eval_count": 384,
+        "eval_duration_ns": 84435103000,
+        "load_duration_ns": 2866758,
+        "total_duration_ns": 84646412703,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 11048.1619,
+        "eval_tokens_per_sec": 4.5479,
+        "error": null,
+        "warnings": [
+          "Generation stopped due to num_predict limit (done_reason='length')."
+        ],
+        "raw_response": {
+          "model": "granite4.2:8b-q4_K_M",
+          "created_at": "2026-12-11T11:33:53.617453373Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "length",
+          "total_duration": 84646412703,
+          "load_duration": 2866758,
+          "prompt_eval_count": 1915,
+          "prompt_eval_cached_count": 1914,
+          "prompt_eval_duration": 173332000,
+          "eval_count": 384,
+          "eval_duration": 84435103000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "granite4.2:8b-q4_K_M",
+          "size_bytes": 6157531870,
+          "size_vram_bytes": 2250097294,
+          "gpu_percent": 36.54,
+          "cpu_percent": 63.46,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2261,
+              "memory_free_mib": 1705
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 8.44,
+          "swap_total_gib": 4.0,
+          "swap_used_gib": 0.0
+        }
+      }
+    },
+    {
+      "model_tag": "granite4.2:8b-q4_K_M",
+      "model_digest": "f586c02fdecdf151b656207c339aa003997345774a41768bac1fd6d2fb85913b",
+      "excerpt_id": "excerpt_2560",
+      "target_tokens": 2560,
+      "repetition": 1,
+      "is_warmup": false,
+      "request_parameters": {
+        "num_ctx": 4096,
+        "temperature": 0.1,
+        "seed": 42,
+        "num_predict": 384,
+        "think": false
+      },
+      "document_tokens": 2505,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 2610,
+        "system_raw_tokens": 67,
+        "user_raw_tokens": 2528,
+        "template_and_special_overhead_tokens": 15,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 2610,
+        "reserved_output_tokens": 384,
+        "total_required_tokens": 2994,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 131072,
+        "remaining_headroom_tokens": 1102,
+        "utilization_ratio": 0.731
+      },
+      "response": {
+        "ok": true,
+        "status": "truncated_by_num_predict",
+        "model_tag": "granite4.2:8b-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "length",
+        "prompt_eval_count": 2610,
+        "prompt_eval_duration_ns": 5669765000,
+        "eval_count": 384,
+        "eval_duration_ns": 78996765000,
+        "load_duration_ns": 3600572,
+        "total_duration_ns": 85325078875,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 460.3365,
+        "eval_tokens_per_sec": 4.861,
+        "error": null,
+        "warnings": [
+          "Generation stopped due to num_predict limit (done_reason='length')."
+        ],
+        "raw_response": {
+          "model": "granite4.2:8b-q4_K_M",
+          "created_at": "2026-12-11T11:35:22.712017803Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "length",
+          "total_duration": 85325078875,
+          "load_duration": 3600572,
+          "prompt_eval_count": 2610,
+          "prompt_eval_cached_count": 99,
+          "prompt_eval_duration": 5669765000,
+          "eval_count": 384,
+          "eval_duration": 78996765000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "granite4.2:8b-q4_K_M",
+          "size_bytes": 6157531870,
+          "size_vram_bytes": 2250097294,
+          "gpu_percent": 36.54,
+          "cpu_percent": 63.46,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2265,
+              "memory_free_mib": 1701
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 8.13,
+          "swap_total_gib": 4.0,
+          "swap_used_gib": 0.0
+        }
+      }
+    },
+    {
+      "model_tag": "granite4.2:8b-q4_K_M",
+      "model_digest": "f586c02fdecdf151b656207c339aa003997345774a41768bac1fd6d2fb85913b",
+      "excerpt_id": "excerpt_2560",
+      "target_tokens": 2560,
+      "repetition": 2,
+      "is_warmup": false,
+      "request_parameters": {
+        "num_ctx": 4096,
+        "temperature": 0.1,
+        "seed": 42,
+        "num_predict": 384,
+        "think": false
+      },
+      "document_tokens": 2505,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 2610,
+        "system_raw_tokens": 67,
+        "user_raw_tokens": 2528,
+        "template_and_special_overhead_tokens": 15,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 2610,
+        "reserved_output_tokens": 384,
+        "total_required_tokens": 2994,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 131072,
+        "remaining_headroom_tokens": 1102,
+        "utilization_ratio": 0.731
+      },
+      "response": {
+        "ok": true,
+        "status": "truncated_by_num_predict",
+        "model_tag": "granite4.2:8b-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "length",
+        "prompt_eval_count": 2610,
+        "prompt_eval_duration_ns": 182108000,
+        "eval_count": 384,
+        "eval_duration_ns": 96290733000,
+        "load_duration_ns": 3916390,
+        "total_duration_ns": 96508921535,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 14332.1545,
+        "eval_tokens_per_sec": 3.9879,
+        "error": null,
+        "warnings": [
+          "Generation stopped due to num_predict limit (done_reason='length')."
+        ],
+        "raw_response": {
+          "model": "granite4.2:8b-q4_K_M",
+          "created_at": "2026-12-11T11:37:03.136244217Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "length",
+          "total_duration": 96508921535,
+          "load_duration": 3916390,
+          "prompt_eval_count": 2610,
+          "prompt_eval_cached_count": 2609,
+          "prompt_eval_duration": 182108000,
+          "eval_count": 384,
+          "eval_duration": 96290733000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "granite4.2:8b-q4_K_M",
+          "size_bytes": 6157531870,
+          "size_vram_bytes": 2250097294,
+          "gpu_percent": 36.54,
+          "cpu_percent": 63.46,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2265,
+              "memory_free_mib": 1701
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 8.11,
+          "swap_total_gib": 4.0,
+          "swap_used_gib": 0.0
+        }
+      }
+    }
+  ],
+  "aggregates_by_model": {
+    "qwen3:8b-q4_K_M": {
+      "total_measured_requests": 6,
+      "successful_requests": 6,
+      "failed_requests": 0,
+      "prompt_tokens_per_sec": {
+        "count": 6,
+        "min": 501.3155,
+        "max": 12043.8688,
+        "mean": 4523.7294
+      },
+      "eval_tokens_per_sec": {
+        "count": 6,
+        "min": 5.1544,
+        "max": 6.8346,
+        "mean": 5.9319
+      },
+      "total_duration_seconds": {
+        "count": 6,
+        "min": 22.8268,
+        "max": 40.0833,
+        "mean": 32.667
+      },
+      "generated_tokens": {
+        "count": 6,
+        "min": 150.0,
+        "max": 213.0,
+        "mean": 180.6667
+      },
+      "summary_word_count": {
+        "count": 6,
+        "min": 105.0,
+        "max": 138.0,
+        "mean": 124.3333
+      }
+    },
+    "qwen3:4b-instruct-2507-q4_K_M": {
+      "total_measured_requests": 6,
+      "successful_requests": 6,
+      "failed_requests": 0,
+      "prompt_tokens_per_sec": {
+        "count": 6,
+        "min": 1151.3534,
+        "max": 37842.2846,
+        "mean": 12350.0403
+      },
+      "eval_tokens_per_sec": {
+        "count": 6,
+        "min": 14.1873,
+        "max": 26.2933,
+        "mean": 18.0584
+      },
+      "total_duration_seconds": {
+        "count": 6,
+        "min": 5.6138,
+        "max": 15.7228,
+        "mean": 11.5979
+      },
+      "generated_tokens": {
+        "count": 6,
+        "min": 138.0,
+        "max": 202.0,
+        "mean": 171.5
+      },
+      "summary_word_count": {
+        "count": 6,
+        "min": 98.0,
+        "max": 136.0,
+        "mean": 122.5
+      }
+    },
+    "granite4.2:8b-q4_K_M": {
+      "total_measured_requests": 6,
+      "successful_requests": 6,
+      "failed_requests": 0,
+      "prompt_tokens_per_sec": {
+        "count": 6,
+        "min": 428.962,
+        "max": 14332.1545,
+        "mean": 4953.0365
+      },
+      "eval_tokens_per_sec": {
+        "count": 6,
+        "min": 3.9879,
+        "max": 6.2053,
+        "mean": 5.1853
+      },
+      "total_duration_seconds": {
+        "count": 6,
+        "min": 35.4541,
+        "max": 96.5089,
+        "mean": 69.0148
+      },
+      "generated_tokens": {
+        "count": 6,
+        "min": 219.0,
+        "max": 384.0,
+        "mean": 329.1667
+      },
+      "summary_word_count": {
+        "count": 6,
+        "min": 149.0,
+        "max": 279.0,
+        "mean": 231.1667
+      }
+    }
+  }
+}

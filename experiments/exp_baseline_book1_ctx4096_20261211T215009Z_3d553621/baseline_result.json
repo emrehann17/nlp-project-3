@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "method": "naive_truncated_baseline",
+  "experiment_id": "exp_baseline_book1_ctx4096_20261211T215009Z_3d553621",
+  "completed_at_utc": "2026-12-11T21:51:59.089892+00:00",
+  "status": "completed",
+  "dataset_name": "book1",
+  "source_path": "data/documents/the_brothers_karamazov_book1.txt",
+  "source_sha256": "132ddd42d7414d619f433483ded4b31f26d6409a204dd92c99a6c33b0a2776d2",
+  "config": {
+    "dataset_name": "book1",
+    "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+    "ollama_endpoint": "http://localhost:11434",
+    "num_ctx": 4096,
+    "temperature": 0.1,
+    "seed": 42,
+    "think": false,
+    "final_max_tokens": 1536
+  },
+  "tokenizer_provenance": {
+    "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+    "model_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+    "ggml_model": "gpt2",
+    "ggml_pre": "qwen2",
+    "vocab_size": 151936,
+    "merges_count": 151387,
+    "non_normal_token_count": 293,
+    "add_bos_token": false,
+    "bos_token_id": 151643,
+    "eos_token_id": 151645,
+    "tokens_sha256": "0e3a5cda2f66c97f79d3d171b24a97990726063c9bddcad3aabb90ef40a48126",
+    "merges_sha256": "bbeef245f0b03a9613753068e5799c2496290005594c68f09eed68feedbe6d1f",
+    "token_types_sha256": "f6e8464e89bab5432f62051071efed442dafaa21c551aa8157667cbfb99462e9",
+    "reported_max_context_length": 262144,
+    "implementation": "pure_python_gguf_bpe_qwen2"
+  },
+  "truncation": {
+    "start_char": 0,
+    "end_char": 9506,
+    "end_line": 159,
+    "total_source_chars": 69414,
+    "total_source_tokens": 16666,
+    "supplied_prefix_tokens": 2332,
+    "omitted_source_tokens": 14334,
+    "token_coverage_percent": 13.9926,
+    "char_coverage_percent": 13.6946,
+    "formatted_prompt_tokens": 2509,
+    "reserved_output_tokens": 1536,
+    "configured_num_ctx": 4096,
+    "remaining_headroom_tokens": 51,
+    "ended_on_sentence_boundary": true,
+    "intentional_truncation": true,
+    "prefix_sha256": "255f0ddbb1b98817c621258bd3271a53357ded349484067bdb29df1f54f21284"
+  },
+  "methodological_note": "Source text was intentionally truncated to fit a single context window. Missing middle and end information reflects explicit input truncation, NOT attention-related Lost in the Middle.",
+  "response": {
+    "ok": true,
+    "status": "completed",
+    "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+    "content": "Fyodor Pavlovitch Karamazov, a landowner in a rural district, stands as a striking and contradictory figure\u2014wealthy yet idle, intelligent yet senseless. Though his estate was small and he rarely managed it himself, he amassed a fortune of nearly a hundred thousand roubles by the time of his death, a sum that reflects not his diligence but his opportunistic, self-serving nature. Fyodor was neither foolish in the conventional sense nor merely greedy; rather, he embodied a peculiar form of senselessness\u2014a lack of moral or emotional depth that allowed him to manage worldly affairs with competence while failing utterly in personal and familial responsibilities. He was married twice, to Adela\u00efda Ivanovna Mi\u00fcsov, a woman of noble birth, beauty, and intellectual vigor, and to a second wife whose name is not recorded.\n\nThe first marriage, marked by an elopement, was both scandalous and emotionally charged. Adela\u00efda, despite her intelligence and independence, married Fyodor not out of love but as a result of a romantic escapade that preceded the union. There was no mutual affection; instead, the marriage quickly revealed its true nature. Adela\u00efda soon came to see Fyodor only as a source of contempt. Though the Mi\u00fcsov family accepted the marriage and provided her with a dowry, Fyodor immediately began misappropriating her money\u2014eventually seizing twenty-five thousand roubles\u2014leaving her financially destitute. He also attempted to transfer the family\u2019s property to his name through legal means, a move that would have succeeded had it not been for the intervention of her family. The couple\u2019s relationship deteriorated rapidly, with frequent violent arguments. While Fyodor was physically weak and emotionally volatile, Adela\u00efda was described as strong-willed, fiery, and physically capable\u2014she reportedly beat him in these confrontations. Eventually, she fled, leaving behind their three-year-old son, Mitya, and taking with her a divinity student, a man of modest means and moral seriousness.\n\nFyodor, in the aftermath, abandoned all sense of responsibility. He introduced a harem into his household and immersed himself in drunkenness and debauchery. He would travel throughout the province, publicly lamenting his wife\u2019s absence, exaggerating the details of his marital misfortunes to gain sympathy and reinforce his image as the wronged husband. His behavior was both absurd and performative\u2014many mocked him for his theatrical displays of sorrow, suggesting he derived pleasure from the buffoonery of his own suffering. Yet there is ambiguity: it is possible that his actions stemmed not from malice, but from genuine emotional naivety or vulnerability. When he learned of Adela\u00efda\u2019s death in Petersburg\u2014either from typhus or starvation\u2014his reaction was contradictory. Some accounts claim he shouted with joy, raising his hands to heaven in a religious exclamation, while others say he wept uncontrollably, like a child. This duality suggests a complex inner life: perhaps he truly grieved for her, or perhaps he rejoiced at the end of a life that had become unbearable. The ambiguity of his reaction underscores the depth of his emotional confusion and the contradictions of his character.\n\nAfter Adela\u00efda\u2019s death, Fyodor completely neglected his children. The eldest son, Dmitri, was not raised by him at all. The younger sons, Ivan and Alexey, were born from his second marriage, but their upbringing remains unrecorded. Mitya, the child of the first marriage, was left in the care of a faithful servant, Grigory, who took full responsibility for the boy\u2019s daily needs. For nearly a year, Mitya lived in a servant\u2019s cottage, with no familial connection on his mother\u2019s side. His grandmother had moved to Moscow and was ill, his grandfather had died, and his sisters were married\u2014leaving Mitya isolated and unattended. Fyodor, despite being aware of Mitya\u2019s existence, did not intervene, nor did he send the child back to the cottage, which would have been a practical solution. His inaction was not born of malice, but of indifference\u2014his life was consumed by self-indulgence, and Mitya was simply an obstacle to his debauchery.\n\nThe narrative introduces a significant figure in Mitya\u2019s life: Pyotr Alexandrovitch Mi\u00fcsov, a cousin of Adela\u00efda\u2019s. A young man at the time, he had lived abroad and developed liberal ideas, becoming a prominent figure in the intellectual currents of the 1840s and 1850s. His return from Paris marked a turning point, as he would later become a key influence in Mitya\u2019s life. Though the text does not detail their relationship at this stage, his presence introduces the possibility of a more enlightened, morally grounded alternative to Fyodor\u2019s world\u2014one that may shape Mitya\u2019s future in ways that contrast sharply with his father\u2019s.\n\nThe central conflict of the narrative is not one of violence or betrayal, but of emotional and moral neglect. Fyodor\u2019s actions\u2014his abandonment of his children, his exploitation of his wife, and his emotional vacuity\u2014reveal a man who is deeply flawed, yet not evil in a conventional sense. His behavior is driven not by malice, but by a profound senselessness\u2014an inability to form meaningful relationships or to care for those dependent on him. The unresolved tension lies in the fate of Mitya: though he is physically cared for by Grigory, his emotional and psychological development remains uncharted. The text does not explain whether Fyodor ever truly acknowledged Mitya\u2019s existence, nor whether he ever attempted to reestablish any connection with his children. The absence of such actions, combined with the lack of any familial or social support for Mitya, suggests a deep structural failure in the family\u2019s moral and emotional framework. The reader is left with uncertainty about whether Fyodor\u2019s neglect was intentional, or whether it was simply the inevitable result of his character. What is certain is that the family\u2019s history begins not with love or duty, but with a series of failures that set the stage for the tragic trajectory of the Karamazov children.",
+    "thinking": "",
+    "done": true,
+    "done_reason": "stop",
+    "prompt_eval_count": 2509,
+    "prompt_eval_duration_ns": 1832047000,
+    "eval_count": 1289,
+    "eval_duration_ns": 89331148000,
+    "load_duration_ns": 13627438321,
+    "total_duration_ns": 104815625692,
+    "cached_tokens": null,
+    "prompt_tokens_per_sec": 1369.5064,
+    "eval_tokens_per_sec": 14.4295,
+    "error": null,
+    "warnings": [],
+    "raw_response": {
+      "model": "qwen3:4b-instruct-2507-q4_K_M",
+      "created_at": "2026-12-11T21:51:59.032090798Z",
+      "message": {
+        "role": "assistant",
+        "content": "Fyodor Pavlovitch Karamazov, a landowner in a rural district, stands as a striking and contradictory figure\u2014wealthy yet idle, intelligent yet senseless. Though his estate was small and he rarely managed it himself, he amassed a fortune of nearly a hundred thousand roubles by the time of his death, a sum that reflects not his diligence but his opportunistic, self-serving nature. Fyodor was neither foolish in the conventional sense nor merely greedy; rather, he embodied a peculiar form of senselessness\u2014a lack of moral or emotional depth that allowed him to manage worldly affairs with competence while failing utterly in personal and familial responsibilities. He was married twice, to Adela\u00efda Ivanovna Mi\u00fcsov, a woman of noble birth, beauty, and intellectual vigor, and to a second wife whose name is not recorded.\n\nThe first marriage, marked by an elopement, was both scandalous and emotionally charged. Adela\u00efda, despite her intelligence and independence, married Fyodor not out of love but as a result of a romantic escapade that preceded the union. There was no mutual affection; instead, the marriage quickly revealed its true nature. Adela\u00efda soon came to see Fyodor only as a source of contempt. Though the Mi\u00fcsov family accepted the marriage and provided her with a dowry, Fyodor immediately began misappropriating her money\u2014eventually seizing twenty-five thousand roubles\u2014leaving her financially destitute. He also attempted to transfer the family\u2019s property to his name through legal means, a move that would have succeeded had it not been for the intervention of her family. The couple\u2019s relationship deteriorated rapidly, with frequent violent arguments. While Fyodor was physically weak and emotionally volatile, Adela\u00efda was described as strong-willed, fiery, and physically capable\u2014she reportedly beat him in these confrontations. Eventually, she fled, leaving behind their three-year-old son, Mitya, and taking with her a divinity student, a man of modest means and moral seriousness.\n\nFyodor, in the aftermath, abandoned all sense of responsibility. He introduced a harem into his household and immersed himself in drunkenness and debauchery. He would travel throughout the province, publicly lamenting his wife\u2019s absence, exaggerating the details of his marital misfortunes to gain sympathy and reinforce his image as the wronged husband. His behavior was both absurd and performative\u2014many mocked him for his theatrical displays of sorrow, suggesting he derived pleasure from the buffoonery of his own suffering. Yet there is ambiguity: it is possible that his actions stemmed not from malice, but from genuine emotional naivety or vulnerability. When he learned of Adela\u00efda\u2019s death in Petersburg\u2014either from typhus or starvation\u2014his reaction was contradictory. Some accounts claim he shouted with joy, raising his hands to heaven in a religious exclamation, while others say he wept uncontrollably, like a child. This duality suggests a complex inner life: perhaps he truly grieved for her, or perhaps he rejoiced at the end of a life that had become unbearable. The ambiguity of his reaction underscores the depth of his emotional confusion and the contradictions of his character.\n\nAfter Adela\u00efda\u2019s death, Fyodor completely neglected his children. The eldest son, Dmitri, was not raised by him at all. The younger sons, Ivan and Alexey, were born from his second marriage, but their upbringing remains unrecorded. Mitya, the child of the first marriage, was left in the care of a faithful servant, Grigory, who took full responsibility for the boy\u2019s daily needs. For nearly a year, Mitya lived in a servant\u2019s cottage, with no familial connection on his mother\u2019s side. His grandmother had moved to Moscow and was ill, his grandfather had died, and his sisters were married\u2014leaving Mitya isolated and unattended. Fyodor, despite being aware of Mitya\u2019s existence, did not intervene, nor did he send the child back to the cottage, which would have been a practical solution. His inaction was not born of malice, but of indifference\u2014his life was consumed by self-indulgence, and Mitya was simply an obstacle to his debauchery.\n\nThe narrative introduces a significant figure in Mitya\u2019s life: Pyotr Alexandrovitch Mi\u00fcsov, a cousin of Adela\u00efda\u2019s. A young man at the time, he had lived abroad and developed liberal ideas, becoming a prominent figure in the intellectual currents of the 1840s and 1850s. His return from Paris marked a turning point, as he would later become a key influence in Mitya\u2019s life. Though the text does not detail their relationship at this stage, his presence introduces the possibility of a more enlightened, morally grounded alternative to Fyodor\u2019s world\u2014one that may shape Mitya\u2019s future in ways that contrast sharply with his father\u2019s.\n\nThe central conflict of the narrative is not one of violence or betrayal, but of emotional and moral neglect. Fyodor\u2019s actions\u2014his abandonment of his children, his exploitation of his wife, and his emotional vacuity\u2014reveal a man who is deeply flawed, yet not evil in a conventional sense. His behavior is driven not by malice, but by a profound senselessness\u2014an inability to form meaningful relationships or to care for those dependent on him. The unresolved tension lies in the fate of Mitya: though he is physically cared for by Grigory, his emotional and psychological development remains uncharted. The text does not explain whether Fyodor ever truly acknowledged Mitya\u2019s existence, nor whether he ever attempted to reestablish any connection with his children. The absence of such actions, combined with the lack of any familial or social support for Mitya, suggests a deep structural failure in the family\u2019s moral and emotional framework. The reader is left with uncertainty about whether Fyodor\u2019s neglect was intentional, or whether it was simply the inevitable result of his character. What is certain is that the family\u2019s history begins not with love or duty, but with a series of failures that set the stage for the tragic trajectory of the Karamazov children."
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 104815625692,
+      "load_duration": 13627438321,
+      "prompt_eval_count": 2509,
+      "prompt_eval_cached_count": 0,
+      "prompt_eval_duration": 1832047000,
+      "eval_count": 1289,
+      "eval_duration": 89331148000
+    }
+  },
+  "resource_snapshot": {
+    "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+    "ollama_ps": {
+      "name": "qwen3:4b-instruct-2507-q4_K_M",
+      "size_bytes": 3211968909,
+      "size_vram_bytes": 2345297510,
+      "loaded_context_length": 4096
+    },
+    "gpu": {
+      "available": true,
+      "gpus": [
+        {
+          "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+          "driver_version": "617.14",
+          "memory_total_mib": 4096,
+          "memory_used_mib": 2349,
+          "memory_free_mib": 1617
+        }
+      ]
+    },
+    "system_memory": {
+      "mem_total_gib": 11.68,
+      "mem_available_gib": 8.79,
+      "swap_total_gib": 4.0
+    }
+  },
+  "final_summary": {
+    "text": "Fyodor Pavlovitch Karamazov, a landowner in a rural district, stands as a striking and contradictory figure\u2014wealthy yet idle, intelligent yet senseless. Though his estate was small and he rarely managed it himself, he amassed a fortune of nearly a hundred thousand roubles by the time of his death, a sum that reflects not his diligence but his opportunistic, self-serving nature. Fyodor was neither foolish in the conventional sense nor merely greedy; rather, he embodied a peculiar form of senselessness\u2014a lack of moral or emotional depth that allowed him to manage worldly affairs with competence while failing utterly in personal and familial responsibilities. He was married twice, to Adela\u00efda Ivanovna Mi\u00fcsov, a woman of noble birth, beauty, and intellectual vigor, and to a second wife whose name is not recorded.\n\nThe first marriage, marked by an elopement, was both scandalous and emotionally charged. Adela\u00efda, despite her intelligence and independence, married Fyodor not out of love but as a result of a romantic escapade that preceded the union. There was no mutual affection; instead, the marriage quickly revealed its true nature. Adela\u00efda soon came to see Fyodor only as a source of contempt. Though the Mi\u00fcsov family accepted the marriage and provided her with a dowry, Fyodor immediately began misappropriating her money\u2014eventually seizing twenty-five thousand roubles\u2014leaving her financially destitute. He also attempted to transfer the family\u2019s property to his name through legal means, a move that would have succeeded had it not been for the intervention of her family. The couple\u2019s relationship deteriorated rapidly, with frequent violent arguments. While Fyodor was physically weak and emotionally volatile, Adela\u00efda was described as strong-willed, fiery, and physically capable\u2014she reportedly beat him in these confrontations. Eventually, she fled, leaving behind their three-year-old son, Mitya, and taking with her a divinity student, a man of modest means and moral seriousness.\n\nFyodor, in the aftermath, abandoned all sense of responsibility. He introduced a harem into his household and immersed himself in drunkenness and debauchery. He would travel throughout the province, publicly lamenting his wife\u2019s absence, exaggerating the details of his marital misfortunes to gain sympathy and reinforce his image as the wronged husband. His behavior was both absurd and performative\u2014many mocked him for his theatrical displays of sorrow, suggesting he derived pleasure from the buffoonery of his own suffering. Yet there is ambiguity: it is possible that his actions stemmed not from malice, but from genuine emotional naivety or vulnerability. When he learned of Adela\u00efda\u2019s death in Petersburg\u2014either from typhus or starvation\u2014his reaction was contradictory. Some accounts claim he shouted with joy, raising his hands to heaven in a religious exclamation, while others say he wept uncontrollably, like a child. This duality suggests a complex inner life: perhaps he truly grieved for her, or perhaps he rejoiced at the end of a life that had become unbearable. The ambiguity of his reaction underscores the depth of his emotional confusion and the contradictions of his character.\n\nAfter Adela\u00efda\u2019s death, Fyodor completely neglected his children. The eldest son, Dmitri, was not raised by him at all. The younger sons, Ivan and Alexey, were born from his second marriage, but their upbringing remains unrecorded. Mitya, the child of the first marriage, was left in the care of a faithful servant, Grigory, who took full responsibility for the boy\u2019s daily needs. For nearly a year, Mitya lived in a servant\u2019s cottage, with no familial connection on his mother\u2019s side. His grandmother had moved to Moscow and was ill, his grandfather had died, and his sisters were married\u2014leaving Mitya isolated and unattended. Fyodor, despite being aware of Mitya\u2019s existence, did not intervene, nor did he send the child back to the cottage, which would have been a practical solution. His inaction was not born of malice, but of indifference\u2014his life was consumed by self-indulgence, and Mitya was simply an obstacle to his debauchery.\n\nThe narrative introduces a significant figure in Mitya\u2019s life: Pyotr Alexandrovitch Mi\u00fcsov, a cousin of Adela\u00efda\u2019s. A young man at the time, he had lived abroad and developed liberal ideas, becoming a prominent figure in the intellectual currents of the 1840s and 1850s. His return from Paris marked a turning point, as he would later become a key influence in Mitya\u2019s life. Though the text does not detail their relationship at this stage, his presence introduces the possibility of a more enlightened, morally grounded alternative to Fyodor\u2019s world\u2014one that may shape Mitya\u2019s future in ways that contrast sharply with his father\u2019s.\n\nThe central conflict of the narrative is not one of violence or betrayal, but of emotional and moral neglect. Fyodor\u2019s actions\u2014his abandonment of his children, his exploitation of his wife, and his emotional vacuity\u2014reveal a man who is deeply flawed, yet not evil in a conventional sense. His behavior is driven not by malice, but by a profound senselessness\u2014an inability to form meaningful relationships or to care for those dependent on him. The unresolved tension lies in the fate of Mitya: though he is physically cared for by Grigory, his emotional and psychological development remains uncharted. The text does not explain whether Fyodor ever truly acknowledged Mitya\u2019s existence, nor whether he ever attempted to reestablish any connection with his children. The absence of such actions, combined with the lack of any familial or social support for Mitya, suggests a deep structural failure in the family\u2019s moral and emotional framework. The reader is left with uncertainty about whether Fyodor\u2019s neglect was intentional, or whether it was simply the inevitable result of his character. What is certain is that the family\u2019s history begins not with love or duty, but with a series of failures that set the stage for the tragic trajectory of the Karamazov children.",
+    "token_count": 1288,
+    "word_count": 945,
+    "sha256": "bd1a3380a9c2e8ba9a1fe068a43fee9431c72855e667c70ca5848a92597a627c"
+  },
+  "totals": {
+    "total_llm_requests": 1,
+    "total_prompt_eval_tokens": 2509,
+    "total_generated_tokens": 1289,
+    "total_duration_seconds": 104.816
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_name": "full_book",
+  "created_at_utc": "2026-12-11T22:31:25.922771+00:00",
+  "prior_failed_runs": [
+    {
+      "stage": "C_full_book_2560_balanced",
+      "experiment_dir": "experiments/exp_full_book_c2560_o0_20261211T223330Z_76bef362",
+      "reason": "Map generation incomplete for chunk_0116: status=truncated_by_num_predict, done_reason=length (prior to D-017 adaptive 256->384 retry)"
+    }
+  ],
+  "stages": {
+    "A_full_book_baseline": {
+      "status": "completed",
+      "experiment_dir": "experiments/exp_baseline_full_book_ctx4096_20261211T223130Z_6295f70f",
+      "experiment_id": "exp_baseline_full_book_ctx4096_20261211T223130Z_6295f70f"
+    },
+    "C_full_book_2560_balanced": {
+      "status": "completed",
+      "experiment_dir": "experiments/exp_full_book_c2560_o0_20261212T152141Z_5c6c83fe",
+      "experiment_id": "exp_full_book_c2560_o0_20261212T152141Z_5c6c83fe"
+    },
+    "B_full_book_1024_balanced": {
+      "status": "completed",
+      "experiment_dir": "experiments/exp_full_book_c1024_o0_20261212T164157Z_2c19c3ed",
+      "experiment_id": "exp_full_book_c1024_o0_20261212T164157Z_2c19c3ed"
+    },
+    "rouge_evaluation": {
+      "status": "completed",
+      "frozen_output": "experiments/phase5_full_book_frozen_summaries.json",
+      "json_output": "reports/phase5_full_book_comparison.json",
+      "csv_output": "reports/phase5_full_book_comparison.csv"
+    }
+  },
+  "updated_at_utc": "2026-12-13T09:45:14.906194+00:00"
+}

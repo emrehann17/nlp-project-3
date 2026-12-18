@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0.0",
+  "experiment_id": "exp_full_book_c2560_o0_20261212T152141Z_5c6c83fe",
+  "created_at_utc": "2026-12-12T16:33:11.720882+00:00",
+  "status": "completed",
+  "dataset_name": "full_book",
+  "source_path": "data/documents/the_brothers_karamazov_clean.txt",
+  "fingerprints": {
+    "source_sha256": "048b6378a9bc099d87329a10b38b1066c3d211188ebb62821b647f045a04aac5",
+    "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+    "model_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+    "config": {
+      "dataset_name": "full_book",
+      "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+      "ollama_endpoint": "http://localhost:11434",
+      "num_ctx": 4096,
+      "temperature": 0.1,
+      "seed": 42,
+      "think": false,
+      "chunk_token_budget": 2560,
+      "overlap_tokens": 0,
+      "map_max_tokens": 256,
+      "map_retry_max_tokens": 384,
+      "intermediate_reduce_max_tokens": 512,
+      "intermediate_reduce_retry_max_tokens": 768,
+      "final_reduce_max_tokens": 1536,
+      "final_reduce_retry_max_tokens": 2048,
+      "reduce_grouping_strategy": "balanced",
+      "max_reduction_depth": 10,
+      "timeout_seconds": 600.0
+    },
+    "prompts_fingerprint": "d54068dcf8aab41b77b965bce856738e7b12a238fe45f54cd328be8db6b70449",
+    "implementation_fingerprint": "007644b828eb1f114d5e90b2d326392efb9effd1c319fd6877e09d8d61b92035"
+  },
+  "tokenizer_provenance": {
+    "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+    "model_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+    "ggml_model": "gpt2",
+    "ggml_pre": "qwen2",
+    "vocab_size": 151936,
+    "merges_count": 151387,
+    "non_normal_token_count": 293,
+    "add_bos_token": false,
+    "bos_token_id": 151643,
+    "eos_token_id": 151645,
+    "tokens_sha256": "0e3a5cda2f66c97f79d3d171b24a97990726063c9bddcad3aabb90ef40a48126",
+    "merges_sha256": "bbeef245f0b03a9613753068e5799c2496290005594c68f09eed68feedbe6d1f",
+    "token_types_sha256": "f6e8464e89bab5432f62051071efed442dafaa21c551aa8157667cbfb99462e9",
+    "reported_max_context_length": 262144,
+    "implementation": "pure_python_gguf_bpe_qwen2"
+  },
+  "chunking_statistics": {
+    "chunk_token_budget": 2560,
+    "overlap_tokens": 0,
+    "source_token_count": 487754,
+    "chunk_count": 246,
+    "sum_of_chunk_tokens": 487754,
+    "min_chunk_tokens": 33,
+    "max_chunk_tokens": 2560,
+    "mean_chunk_tokens": 1982.74,
+    "median_chunk_tokens": 2379.5,
+    "chunks_exceeding_raw_budget": [],
+    "end_boundary_counts": {
+      "structural_heading": 95,
+      "paragraph": 150,
+      "document_end": 1
+    },
+    "chunks_using_fallback_splitting": {
+      "sentence": 0,
+      "token_slice": 0
+    },
+    "coverage_verification": {
+      "passed": true,
+      "source_length_chars": 1930329,
+      "chunk_count": 246,
+      "overlap_tokens": 0,
+      "exact_reconstruction": true,
+      "errors": []
+    }
+  },
+  "map_request_budget_validation": {
+    "all_chunks_fit_num_ctx": true,
+    "configured_num_ctx": 4096,
+    "reserved_map_output_tokens": 256,
+    "max_formatted_prompt_tokens": 2744,
+    "min_remaining_headroom_tokens": 1096,
+    "failures": []
+  },
+  "completed_at_utc": "2026-12-12T16:41:55.748790+00:00",
+  "totals": {
+    "total_llm_requests": 266,
+    "map_requests": 246,
+    "intermediate_reduce_requests": 19,
+    "final_reduce_requests": 1,
+    "total_prompt_eval_tokens": 592171,
+    "total_generated_tokens": 54097,
+    "total_duration_seconds": 3770.936
+  }
+}

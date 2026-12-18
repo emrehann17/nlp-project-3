@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0.0",
+  "collected_at_utc": "2026-12-11T11:29:31.084875+00:00",
+  "os": {
+    "system": "Linux",
+    "release": "6.18.58.1-microsoft-standard-WSL2",
+    "version": "#1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026",
+    "machine": "x86_64",
+    "pretty_name": "Ubuntu 24.04.1 LTS",
+    "distro_id": "ubuntu",
+    "distro_version": "24.04",
+    "is_wsl": true
+  },
+  "python": {
+    "version": "3.12.3",
+    "implementation": "CPython",
+    "executable": "/usr/bin/python3"
+  },
+  "cpu": {
+    "model_name": "AMD Ryzen 5 5600H with Radeon Graphics",
+    "logical_cores": 12
+  },
+  "memory": {
+    "available": true,
+    "mem_total_kb": 12249868,
+    "mem_available_kb": 9056032,
+    "mem_free_kb": 2849720,
+    "swap_total_kb": 4194304,
+    "swap_free_kb": 4194204,
+    "mem_total_gib": 11.68,
+    "mem_available_gib": 8.64,
+    "swap_total_gib": 4.0,
+    "note": "In WSL2, /proc/meminfo reports memory allocated to the Linux VM, which may be lower than total physical host RAM."
+  },
+  "gpu": {
+    "available": true,
+    "gpus": [
+      {
+        "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+        "driver_version": "617.14",
+        "memory_total_mib": 4096,
+        "memory_used_mib": 2245,
+        "memory_free_mib": 1721
+      }
+    ]
+  },
+  "ollama": {
+    "endpoint": "http://localhost:11434",
+    "cli_version_output": "ollama version is 0.40.2",
+    "server_reachable": true,
+    "server_version": "0.40.2",
+    "models": [
+      {
+        "name": "granite4.2:8b-q4_K_M",
+        "model": "granite4.2:8b-q4_K_M",
+        "digest": "f586c02fdecdf151b656207c339aa003997345774a41768bac1fd6d2fb85913b",
+        "size_bytes": 5347929757,
+        "modified_at": "2026-12-11T14:19:57.158321792+03:00",
+        "family": "granite",
+        "families": [
+          "granite"
+        ],
+        "parameter_size": "8.8B",
+        "quantization_level": "Q4_K_M",
+        "format": "gguf",
+        "architecture": "granite",
+        "exact_parameter_count": 8791592960,
+        "reported_max_context_length": 131072,
+        "capabilities": [
+          "tools",
+          "thinking",
+          "completion"
+        ]
+      },
+      {
+        "name": "qwen3:8b-q4_K_M",
+        "model": "qwen3:8b-q4_K_M",
+        "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+        "size_bytes": 5225388164,
+        "modified_at": "2026-12-11T03:13:12.525609544+03:00",
+        "family": "qwen3",
+        "families": [
+          "qwen3"
+        ],
+        "parameter_size": "8.2B",
+        "quantization_level": "Q4_K_M",
+        "format": "gguf",
+        "architecture": "qwen3",
+        "exact_parameter_count": 8190735360,
+        "reported_max_context_length": 40960,
+        "capabilities": [
+          "completion",
+          "tools",
+          "thinking"
+        ]
+      },
+      {
+        "name": "qwen3:4b-instruct-2507-q4_K_M",
+        "model": "qwen3:4b-instruct-2507-q4_K_M",
+        "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+        "size_bytes": 2497293803,
+        "modified_at": "2026-11-26T14:02:33.190053939+03:00",
+        "family": "qwen3",
+        "families": [
+          "qwen3"
+        ],
+        "parameter_size": "4.0B",
+        "quantization_level": "Q4_K_M",
+        "format": "gguf",
+        "architecture": "qwen3",
+        "exact_parameter_count": 4022468096,
+        "reported_max_context_length": 262144,
+        "capabilities": [
+          "tools",
+          "thinking",
+          "completion"
+        ]
+      },
+      {
+        "name": "gemma3:4b-it-qat",
+        "model": "gemma3:4b-it-qat",
+        "digest": "b0313423c9448adfab711aacbc9d0b885a390eb31f1145d7f8495d1e6f84f257",
+        "size_bytes": 4006303003,
+        "modified_at": "2026-10-17T16:12:58.1430268+03:00",
+        "family": "gemma3",
+        "families": [
+          "gemma3"
+        ],
+        "parameter_size": "3.9B",
+        "quantization_level": "Q4_0",
+        "format": "gguf",
+        "architecture": "gemma3",
+        "exact_parameter_count": 3880099328,
+        "reported_max_context_length": 131072,
+        "capabilities": [
+          "completion",
+          "vision"
+        ]
+      },
+      {
+        "name": "gemma2:2b",
+        "model": "gemma2:2b",
+        "digest": "8ccf136fdd5298f3ffe2d69862750ea7fb56555fa4d5b18c04e3fa4d82ee09d7",
+        "size_bytes": 1629518495,
+        "modified_at": "2026-10-17T16:12:57.402002882+03:00",
+        "family": "gemma2",
+        "families": [
+          "gemma2"
+        ],
+        "parameter_size": "2.6B",
+        "quantization_level": "Q4_0",
+        "format": "gguf",
+        "architecture": "gemma2",
+        "exact_parameter_count": 2614341888,
+        "reported_max_context_length": 8192,
+        "capabilities": [
+          "completion"
+        ]
+      },
+      {
+        "name": "qwen2.5:3b",
+        "model": "qwen2.5:3b",
+        "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+        "size_bytes": 1929912432,
+        "modified_at": "2026-10-16T11:59:56.555279452+03:00",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "3.1B",
+        "quantization_level": "Q4_K_M",
+        "format": "gguf",
+        "architecture": "qwen2",
+        "exact_parameter_count": 3085938688,
+        "reported_max_context_length": 32768,
+        "capabilities": [
+          "completion",
+          "tools"
+        ]
+      }
+    ],
+    "error": null
+  }
+}

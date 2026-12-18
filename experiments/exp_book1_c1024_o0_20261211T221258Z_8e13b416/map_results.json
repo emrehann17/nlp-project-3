@@ -1,0 +1,1765 @@
+{
+  "completed": [
+    {
+      "chunk_id": "chunk_0001",
+      "chunk_index": 0,
+      "book": "Book I. The History Of A Family",
+      "chapter": "Chapter I. — Fyodor Pavlovitch Karamazov",
+      "raw_chunk_tokens": 992,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 1176,
+        "system_raw_tokens": 112,
+        "user_raw_tokens": 1051,
+        "template_and_special_overhead_tokens": 13,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 1176,
+        "reserved_output_tokens": 256,
+        "total_required_tokens": 1432,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 262144,
+        "remaining_headroom_tokens": 2664,
+        "utilization_ratio": 0.3496
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 1176,
+        "prompt_eval_duration_ns": 1301339000,
+        "eval_count": 204,
+        "eval_duration_ns": 12417736000,
+        "load_duration_ns": 7503991917,
+        "total_duration_ns": 21253197823,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 903.6846,
+        "eval_tokens_per_sec": 16.4281,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-11T22:13:21.278307855Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 21253197823,
+          "load_duration": 7503991917,
+          "prompt_eval_count": 1176,
+          "prompt_eval_cached_count": 0,
+          "prompt_eval_duration": 1301339000,
+          "eval_count": 204,
+          "eval_duration": 12417736000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:4b-instruct-2507-q4_K_M",
+          "size_bytes": 3211968909,
+          "size_vram_bytes": 2345297510,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2349,
+              "memory_free_mib": 1617
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 8.73,
+          "swap_total_gib": 4.0
+        }
+      },
+      "complete": true,
+      "summary_token_count": 203,
+      "recorded_at_utc": "2026-12-11T22:13:21.340509+00:00"
+    },
+    {
+      "chunk_id": "chunk_0002",
+      "chunk_index": 1,
+      "book": "Book I. The History Of A Family",
+      "chapter": "Chapter I. — Fyodor Pavlovitch Karamazov",
+      "raw_chunk_tokens": 909,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 1093,
+        "system_raw_tokens": 112,
+        "user_raw_tokens": 968,
+        "template_and_special_overhead_tokens": 13,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 1093,
+        "reserved_output_tokens": 256,
+        "total_required_tokens": 1349,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 262144,
+        "remaining_headroom_tokens": 2747,
+        "utilization_ratio": 0.3293
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 1093,
+        "prompt_eval_duration_ns": 816311000,
+        "eval_count": 188,
+        "eval_duration_ns": 10758597000,
+        "load_duration_ns": 5469789,
+        "total_duration_ns": 11865328713,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 1338.9505,
+        "eval_tokens_per_sec": 17.4744,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-11T22:13:33.212653964Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 11865328713,
+          "load_duration": 5469789,
+          "prompt_eval_count": 1093,
+          "prompt_eval_cached_count": 123,
+          "prompt_eval_duration": 816311000,
+          "eval_count": 188,
+          "eval_duration": 10758597000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:4b-instruct-2507-q4_K_M",
+          "size_bytes": 3211968909,
+          "size_vram_bytes": 2345297510,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2349,
+              "memory_free_mib": 1617
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 8.53,
+          "swap_total_gib": 4.0
+        }
+      },
+      "complete": true,
+      "summary_token_count": 187,
+      "recorded_at_utc": "2026-12-11T22:13:33.267864+00:00"
+    },
+    {
+      "chunk_id": "chunk_0003",
+      "chunk_index": 2,
+      "book": "Book I. The History Of A Family",
+      "chapter": "Chapter II. — He Gets Rid Of His Eldest Son",
+      "raw_chunk_tokens": 800,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 982,
+        "system_raw_tokens": 112,
+        "user_raw_tokens": 857,
+        "template_and_special_overhead_tokens": 13,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 982,
+        "reserved_output_tokens": 256,
+        "total_required_tokens": 1238,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 262144,
+        "remaining_headroom_tokens": 2858,
+        "utilization_ratio": 0.3022
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 982,
+        "prompt_eval_duration_ns": 728663000,
+        "eval_count": 181,
+        "eval_duration_ns": 9718232000,
+        "load_duration_ns": 3862052,
+        "total_duration_ns": 10716344538,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 1347.6738,
+        "eval_tokens_per_sec": 18.6248,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-11T22:13:43.988407385Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 10716344538,
+          "load_duration": 3862052,
+          "prompt_eval_count": 982,
+          "prompt_eval_cached_count": 123,
+          "prompt_eval_duration": 728663000,
+          "eval_count": 181,
+          "eval_duration": 9718232000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:4b-instruct-2507-q4_K_M",
+          "size_bytes": 3211968909,
+          "size_vram_bytes": 2345297510,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2353,
+              "memory_free_mib": 1613
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 8.39,
+          "swap_total_gib": 4.0
+        }
+      },
+      "complete": true,
+      "summary_token_count": 180,
+      "recorded_at_utc": "2026-12-11T22:13:44.045896+00:00"
+    },
+    {
+      "chunk_id": "chunk_0004",
+      "chunk_index": 3,
+      "book": "Book I. The History Of A Family",
+      "chapter": "Chapter II. — He Gets Rid Of His Eldest Son",
+      "raw_chunk_tokens": 971,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 1153,
+        "system_raw_tokens": 112,
+        "user_raw_tokens": 1028,
+        "template_and_special_overhead_tokens": 13,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 1153,
+        "reserved_output_tokens": 256,
+        "total_required_tokens": 1409,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 262144,
+        "remaining_headroom_tokens": 2687,
+        "utilization_ratio": 0.344
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 1153,
+        "prompt_eval_duration_ns": 925179000,
+        "eval_count": 195,
+        "eval_duration_ns": 11230211000,
+        "load_duration_ns": 2709598,
+        "total_duration_ns": 12411538853,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 1246.2453,
+        "eval_tokens_per_sec": 17.3639,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-11T22:13:58.126841137Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 12411538853,
+          "load_duration": 2709598,
+          "prompt_eval_count": 1153,
+          "prompt_eval_cached_count": 123,
+          "prompt_eval_duration": 925179000,
+          "eval_count": 195,
+          "eval_duration": 11230211000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:4b-instruct-2507-q4_K_M",
+          "size_bytes": 3211968909,
+          "size_vram_bytes": 2345297510,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2359,
+              "memory_free_mib": 1607
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 8.19,
+          "swap_total_gib": 4.0
+        }
+      },
+      "complete": true,
+      "summary_token_count": 194,
+      "recorded_at_utc": "2026-12-11T22:13:58.195051+00:00"
+    },
+    {
+      "chunk_id": "chunk_0005",
+      "chunk_index": 4,
+      "book": "Book I. The History Of A Family",
+      "chapter": "Chapter III. — The Second Marriage And The Second Family",
+      "raw_chunk_tokens": 512,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 693,
+        "system_raw_tokens": 112,
+        "user_raw_tokens": 568,
+        "template_and_special_overhead_tokens": 13,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 693,
+        "reserved_output_tokens": 256,
+        "total_required_tokens": 949,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 262144,
+        "remaining_headroom_tokens": 3147,
+        "utilization_ratio": 0.2317
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 693,
+        "prompt_eval_duration_ns": 655770000,
+        "eval_count": 160,
+        "eval_duration_ns": 8102161000,
+        "load_duration_ns": 3837261,
+        "total_duration_ns": 9081376666,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 1056.773,
+        "eval_tokens_per_sec": 19.7478,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-11T22:14:07.280734535Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 9081376666,
+          "load_duration": 3837261,
+          "prompt_eval_count": 693,
+          "prompt_eval_cached_count": 123,
+          "prompt_eval_duration": 655770000,
+          "eval_count": 160,
+          "eval_duration": 8102161000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:4b-instruct-2507-q4_K_M",
+          "size_bytes": 3211968909,
+          "size_vram_bytes": 2345297510,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2361,
+              "memory_free_mib": 1605
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 8.03,
+          "swap_total_gib": 4.0
+        }
+      },
+      "complete": true,
+      "summary_token_count": 159,
+      "recorded_at_utc": "2026-12-11T22:14:07.344326+00:00"
+    },
+    {
+      "chunk_id": "chunk_0006",
+      "chunk_index": 5,
+      "book": "Book I. The History Of A Family",
+      "chapter": "Chapter III. — The Second Marriage And The Second Family",
+      "raw_chunk_tokens": 1015,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 1196,
+        "system_raw_tokens": 112,
+        "user_raw_tokens": 1071,
+        "template_and_special_overhead_tokens": 13,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 1196,
+        "reserved_output_tokens": 256,
+        "total_required_tokens": 1452,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 262144,
+        "remaining_headroom_tokens": 2644,
+        "utilization_ratio": 0.3545
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 1196,
+        "prompt_eval_duration_ns": 996344000,
+        "eval_count": 190,
+        "eval_duration_ns": 10459736000,
+        "load_duration_ns": 3137440,
+        "total_duration_ns": 11644485261,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 1200.3886,
+        "eval_tokens_per_sec": 18.1649,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-11T22:14:18.994460602Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 11644485261,
+          "load_duration": 3137440,
+          "prompt_eval_count": 1196,
+          "prompt_eval_cached_count": 123,
+          "prompt_eval_duration": 996344000,
+          "eval_count": 190,
+          "eval_duration": 10459736000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:4b-instruct-2507-q4_K_M",
+          "size_bytes": 3211968909,
+          "size_vram_bytes": 2345297510,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2361,
+              "memory_free_mib": 1605
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 7.9,
+          "swap_total_gib": 4.0
+        }
+      },
+      "complete": true,
+      "summary_token_count": 189,
+      "recorded_at_utc": "2026-12-11T22:14:19.058682+00:00"
+    },
+    {
+      "chunk_id": "chunk_0007",
+      "chunk_index": 6,
+      "book": "Book I. The History Of A Family",
+      "chapter": "Chapter III. — The Second Marriage And The Second Family",
+      "raw_chunk_tokens": 1022,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 1203,
+        "system_raw_tokens": 112,
+        "user_raw_tokens": 1078,
+        "template_and_special_overhead_tokens": 13,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 1203,
+        "reserved_output_tokens": 256,
+        "total_required_tokens": 1459,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 262144,
+        "remaining_headroom_tokens": 2637,
+        "utilization_ratio": 0.3562
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 1203,
+        "prompt_eval_duration_ns": 1025522999,
+        "eval_count": 183,
+        "eval_duration_ns": 10549154000,
+        "load_duration_ns": 2987277,
+        "total_duration_ns": 11863299118,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 1173.06,
+        "eval_tokens_per_sec": 17.3474,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-11T22:14:32.575788705Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 11863299118,
+          "load_duration": 2987277,
+          "prompt_eval_count": 1203,
+          "prompt_eval_cached_count": 123,
+          "prompt_eval_duration": 1025522999,
+          "eval_count": 183,
+          "eval_duration": 10549154000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:4b-instruct-2507-q4_K_M",
+          "size_bytes": 3211968909,
+          "size_vram_bytes": 2345297510,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2361,
+              "memory_free_mib": 1605
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 7.74,
+          "swap_total_gib": 4.0
+        }
+      },
+      "complete": true,
+      "summary_token_count": 182,
+      "recorded_at_utc": "2026-12-11T22:14:32.643009+00:00"
+    },
+    {
+      "chunk_id": "chunk_0008",
+      "chunk_index": 7,
+      "book": "Book I. The History Of A Family",
+      "chapter": "Chapter III. — The Second Marriage And The Second Family",
+      "raw_chunk_tokens": 903,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 1084,
+        "system_raw_tokens": 112,
+        "user_raw_tokens": 959,
+        "template_and_special_overhead_tokens": 13,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 1084,
+        "reserved_output_tokens": 256,
+        "total_required_tokens": 1340,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 262144,
+        "remaining_headroom_tokens": 2756,
+        "utilization_ratio": 0.3271
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 1084,
+        "prompt_eval_duration_ns": 838028000,
+        "eval_count": 190,
+        "eval_duration_ns": 10543146000,
+        "load_duration_ns": 4415804,
+        "total_duration_ns": 11672773410,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 1293.5129,
+        "eval_tokens_per_sec": 18.0212,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-11T22:14:44.323191659Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 11672773410,
+          "load_duration": 4415804,
+          "prompt_eval_count": 1084,
+          "prompt_eval_cached_count": 123,
+          "prompt_eval_duration": 838028000,
+          "eval_count": 190,
+          "eval_duration": 10543146000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:4b-instruct-2507-q4_K_M",
+          "size_bytes": 3211968909,
+          "size_vram_bytes": 2345297510,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2361,
+              "memory_free_mib": 1605
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 7.55,
+          "swap_total_gib": 4.0
+        }
+      },
+      "complete": true,
+      "summary_token_count": 189,
+      "recorded_at_utc": "2026-12-11T22:14:44.384094+00:00"
+    },
+    {
+      "chunk_id": "chunk_0009",
+      "chunk_index": 8,
+      "book": "Book I. The History Of A Family",
+      "chapter": "Chapter IV. — The Third Son, Alyosha",
+      "raw_chunk_tokens": 929,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 1110,
+        "system_raw_tokens": 112,
+        "user_raw_tokens": 985,
+        "template_and_special_overhead_tokens": 13,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 1110,
+        "reserved_output_tokens": 256,
+        "total_required_tokens": 1366,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 262144,
+        "remaining_headroom_tokens": 2730,
+        "utilization_ratio": 0.3335
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 1110,
+        "prompt_eval_duration_ns": 762313000,
+        "eval_count": 166,
+        "eval_duration_ns": 8864934000,
+        "load_duration_ns": 3658892,
+        "total_duration_ns": 9884312056,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 1456.0948,
+        "eval_tokens_per_sec": 18.7255,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-11T22:14:54.274070638Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 9884312056,
+          "load_duration": 3658892,
+          "prompt_eval_count": 1110,
+          "prompt_eval_cached_count": 123,
+          "prompt_eval_duration": 762313000,
+          "eval_count": 166,
+          "eval_duration": 8864934000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:4b-instruct-2507-q4_K_M",
+          "size_bytes": 3211968909,
+          "size_vram_bytes": 2345297510,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2361,
+              "memory_free_mib": 1605
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 7.35,
+          "swap_total_gib": 4.0
+        }
+      },
+      "complete": true,
+      "summary_token_count": 165,
+      "recorded_at_utc": "2026-12-11T22:14:54.343672+00:00"
+    },
+    {
+      "chunk_id": "chunk_0010",
+      "chunk_index": 9,
+      "book": "Book I. The History Of A Family",
+      "chapter": "Chapter IV. — The Third Son, Alyosha",
+      "raw_chunk_tokens": 725,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 907,
+        "system_raw_tokens": 112,
+        "user_raw_tokens": 782,
+        "template_and_special_overhead_tokens": 13,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 907,
+        "reserved_output_tokens": 256,
+        "total_required_tokens": 1163,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 262144,
+        "remaining_headroom_tokens": 2933,
+        "utilization_ratio": 0.2839
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 907,
+        "prompt_eval_duration_ns": 676955000,
+        "eval_count": 147,
+        "eval_duration_ns": 8060084000,
+        "load_duration_ns": 2955050,
+        "total_duration_ns": 9217420435,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 1339.8232,
+        "eval_tokens_per_sec": 18.238,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-11T22:15:05.181186409Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 9217420435,
+          "load_duration": 2955050,
+          "prompt_eval_count": 907,
+          "prompt_eval_cached_count": 123,
+          "prompt_eval_duration": 676955000,
+          "eval_count": 147,
+          "eval_duration": 8060084000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:4b-instruct-2507-q4_K_M",
+          "size_bytes": 3211968909,
+          "size_vram_bytes": 2345297510,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2361,
+              "memory_free_mib": 1605
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 7.17,
+          "swap_total_gib": 4.0
+        }
+      },
+      "complete": true,
+      "summary_token_count": 146,
+      "recorded_at_utc": "2026-12-11T22:15:05.317732+00:00"
+    },
+    {
+      "chunk_id": "chunk_0011",
+      "chunk_index": 10,
+      "book": "Book I. The History Of A Family",
+      "chapter": "Chapter IV. — The Third Son, Alyosha",
+      "raw_chunk_tokens": 813,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 995,
+        "system_raw_tokens": 112,
+        "user_raw_tokens": 870,
+        "template_and_special_overhead_tokens": 13,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 995,
+        "reserved_output_tokens": 256,
+        "total_required_tokens": 1251,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 262144,
+        "remaining_headroom_tokens": 2845,
+        "utilization_ratio": 0.3054
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 995,
+        "prompt_eval_duration_ns": 732252000,
+        "eval_count": 164,
+        "eval_duration_ns": 8992383000,
+        "load_duration_ns": 2912852,
+        "total_duration_ns": 9940429039,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 1358.8218,
+        "eval_tokens_per_sec": 18.2377,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-11T22:15:15.262867674Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 9940429039,
+          "load_duration": 2912852,
+          "prompt_eval_count": 995,
+          "prompt_eval_cached_count": 124,
+          "prompt_eval_duration": 732252000,
+          "eval_count": 164,
+          "eval_duration": 8992383000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:4b-instruct-2507-q4_K_M",
+          "size_bytes": 3211968909,
+          "size_vram_bytes": 2345297510,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2361,
+              "memory_free_mib": 1605
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 7.03,
+          "swap_total_gib": 4.0
+        }
+      },
+      "complete": true,
+      "summary_token_count": 163,
+      "recorded_at_utc": "2026-12-11T22:15:15.315919+00:00"
+    },
+    {
+      "chunk_id": "chunk_0012",
+      "chunk_index": 11,
+      "book": "Book I. The History Of A Family",
+      "chapter": "Chapter IV. — The Third Son, Alyosha",
+      "raw_chunk_tokens": 860,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 1042,
+        "system_raw_tokens": 112,
+        "user_raw_tokens": 917,
+        "template_and_special_overhead_tokens": 13,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 1042,
+        "reserved_output_tokens": 256,
+        "total_required_tokens": 1298,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 262144,
+        "remaining_headroom_tokens": 2798,
+        "utilization_ratio": 0.3169
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 1042,
+        "prompt_eval_duration_ns": 747971000,
+        "eval_count": 196,
+        "eval_duration_ns": 11008690000,
+        "load_duration_ns": 2643756,
+        "total_duration_ns": 11997570462,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 1393.1021,
+        "eval_tokens_per_sec": 17.8041,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-11T22:15:27.320024808Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 11997570462,
+          "load_duration": 2643756,
+          "prompt_eval_count": 1042,
+          "prompt_eval_cached_count": 124,
+          "prompt_eval_duration": 747971000,
+          "eval_count": 196,
+          "eval_duration": 11008690000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:4b-instruct-2507-q4_K_M",
+          "size_bytes": 3211968909,
+          "size_vram_bytes": 2345297510,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2361,
+              "memory_free_mib": 1605
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 6.89,
+          "swap_total_gib": 4.0
+        }
+      },
+      "complete": true,
+      "summary_token_count": 195,
+      "recorded_at_utc": "2026-12-11T22:15:27.389149+00:00"
+    },
+    {
+      "chunk_id": "chunk_0013",
+      "chunk_index": 12,
+      "book": "Book I. The History Of A Family",
+      "chapter": "Chapter IV. — The Third Son, Alyosha",
+      "raw_chunk_tokens": 387,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 569,
+        "system_raw_tokens": 112,
+        "user_raw_tokens": 444,
+        "template_and_special_overhead_tokens": 13,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 569,
+        "reserved_output_tokens": 256,
+        "total_required_tokens": 825,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 262144,
+        "remaining_headroom_tokens": 3271,
+        "utilization_ratio": 0.2014
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 569,
+        "prompt_eval_duration_ns": 443066000,
+        "eval_count": 148,
+        "eval_duration_ns": 7251884000,
+        "load_duration_ns": 4322721,
+        "total_duration_ns": 7959831057,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 1284.233,
+        "eval_tokens_per_sec": 20.4085,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-11T22:15:37.007462024Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 7959831057,
+          "load_duration": 4322721,
+          "prompt_eval_count": 569,
+          "prompt_eval_cached_count": 124,
+          "prompt_eval_duration": 443066000,
+          "eval_count": 148,
+          "eval_duration": 7251884000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:4b-instruct-2507-q4_K_M",
+          "size_bytes": 3211968909,
+          "size_vram_bytes": 2345297510,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2361,
+              "memory_free_mib": 1605
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 6.69,
+          "swap_total_gib": 4.0
+        }
+      },
+      "complete": true,
+      "summary_token_count": 147,
+      "recorded_at_utc": "2026-12-11T22:15:37.073010+00:00"
+    },
+    {
+      "chunk_id": "chunk_0014",
+      "chunk_index": 13,
+      "book": "Book I. The History Of A Family",
+      "chapter": "Chapter IV. — The Third Son, Alyosha",
+      "raw_chunk_tokens": 1011,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 1193,
+        "system_raw_tokens": 112,
+        "user_raw_tokens": 1068,
+        "template_and_special_overhead_tokens": 13,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 1193,
+        "reserved_output_tokens": 256,
+        "total_required_tokens": 1449,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 262144,
+        "remaining_headroom_tokens": 2647,
+        "utilization_ratio": 0.3538
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 1193,
+        "prompt_eval_duration_ns": 1002174000,
+        "eval_count": 177,
+        "eval_duration_ns": 9919259000,
+        "load_duration_ns": 3001042,
+        "total_duration_ns": 11087492344,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 1190.412,
+        "eval_tokens_per_sec": 17.8441,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-11T22:15:48.167470462Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 11087492344,
+          "load_duration": 3001042,
+          "prompt_eval_count": 1193,
+          "prompt_eval_cached_count": 124,
+          "prompt_eval_duration": 1002174000,
+          "eval_count": 177,
+          "eval_duration": 9919259000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:4b-instruct-2507-q4_K_M",
+          "size_bytes": 3211968909,
+          "size_vram_bytes": 2345297510,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2361,
+              "memory_free_mib": 1605
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 6.61,
+          "swap_total_gib": 4.0
+        }
+      },
+      "complete": true,
+      "summary_token_count": 176,
+      "recorded_at_utc": "2026-12-11T22:15:48.237496+00:00"
+    },
+    {
+      "chunk_id": "chunk_0015",
+      "chunk_index": 14,
+      "book": "Book I. The History Of A Family",
+      "chapter": "Chapter V. — Elders",
+      "raw_chunk_tokens": 892,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 1069,
+        "system_raw_tokens": 112,
+        "user_raw_tokens": 944,
+        "template_and_special_overhead_tokens": 13,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 1069,
+        "reserved_output_tokens": 256,
+        "total_required_tokens": 1325,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 262144,
+        "remaining_headroom_tokens": 2771,
+        "utilization_ratio": 0.3235
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 1069,
+        "prompt_eval_duration_ns": 783373000,
+        "eval_count": 159,
+        "eval_duration_ns": 8521536000,
+        "load_duration_ns": 3435504,
+        "total_duration_ns": 9601447994,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 1364.6117,
+        "eval_tokens_per_sec": 18.6586,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-11T22:15:57.844876281Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 9601447994,
+          "load_duration": 3435504,
+          "prompt_eval_count": 1069,
+          "prompt_eval_cached_count": 124,
+          "prompt_eval_duration": 783373000,
+          "eval_count": 159,
+          "eval_duration": 8521536000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:4b-instruct-2507-q4_K_M",
+          "size_bytes": 3211968909,
+          "size_vram_bytes": 2345297510,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2361,
+              "memory_free_mib": 1605
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 6.42,
+          "swap_total_gib": 4.0
+        }
+      },
+      "complete": true,
+      "summary_token_count": 158,
+      "recorded_at_utc": "2026-12-11T22:15:57.912606+00:00"
+    },
+    {
+      "chunk_id": "chunk_0016",
+      "chunk_index": 15,
+      "book": "Book I. The History Of A Family",
+      "chapter": "Chapter V. — Elders",
+      "raw_chunk_tokens": 944,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 1121,
+        "system_raw_tokens": 112,
+        "user_raw_tokens": 996,
+        "template_and_special_overhead_tokens": 13,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 1121,
+        "reserved_output_tokens": 256,
+        "total_required_tokens": 1377,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 262144,
+        "remaining_headroom_tokens": 2719,
+        "utilization_ratio": 0.3362
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 1121,
+        "prompt_eval_duration_ns": 838178000,
+        "eval_count": 191,
+        "eval_duration_ns": 11246882000,
+        "load_duration_ns": 4322782,
+        "total_duration_ns": 12359533155,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 1337.4247,
+        "eval_tokens_per_sec": 16.9825,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-11T22:16:11.96844993Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 12359533155,
+          "load_duration": 4322782,
+          "prompt_eval_count": 1121,
+          "prompt_eval_cached_count": 124,
+          "prompt_eval_duration": 838178000,
+          "eval_count": 191,
+          "eval_duration": 11246882000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:4b-instruct-2507-q4_K_M",
+          "size_bytes": 3211968909,
+          "size_vram_bytes": 2345297510,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2361,
+              "memory_free_mib": 1605
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 6.25,
+          "swap_total_gib": 4.0
+        }
+      },
+      "complete": true,
+      "summary_token_count": 190,
+      "recorded_at_utc": "2026-12-11T22:16:12.037124+00:00"
+    },
+    {
+      "chunk_id": "chunk_0017",
+      "chunk_index": 16,
+      "book": "Book I. The History Of A Family",
+      "chapter": "Chapter V. — Elders",
+      "raw_chunk_tokens": 664,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 841,
+        "system_raw_tokens": 112,
+        "user_raw_tokens": 716,
+        "template_and_special_overhead_tokens": 13,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 841,
+        "reserved_output_tokens": 256,
+        "total_required_tokens": 1097,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 262144,
+        "remaining_headroom_tokens": 2999,
+        "utilization_ratio": 0.2678
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 841,
+        "prompt_eval_duration_ns": 747279000,
+        "eval_count": 187,
+        "eval_duration_ns": 10004616000,
+        "load_duration_ns": 3699042,
+        "total_duration_ns": 11091047165,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 1125.4163,
+        "eval_tokens_per_sec": 18.6914,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-11T22:16:23.134940841Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 11091047165,
+          "load_duration": 3699042,
+          "prompt_eval_count": 841,
+          "prompt_eval_cached_count": 124,
+          "prompt_eval_duration": 747279000,
+          "eval_count": 187,
+          "eval_duration": 10004616000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:4b-instruct-2507-q4_K_M",
+          "size_bytes": 3211968909,
+          "size_vram_bytes": 2345297510,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2361,
+              "memory_free_mib": 1605
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 6.06,
+          "swap_total_gib": 4.0
+        }
+      },
+      "complete": true,
+      "summary_token_count": 186,
+      "recorded_at_utc": "2026-12-11T22:16:23.221512+00:00"
+    },
+    {
+      "chunk_id": "chunk_0018",
+      "chunk_index": 17,
+      "book": "Book I. The History Of A Family",
+      "chapter": "Chapter V. — Elders",
+      "raw_chunk_tokens": 1004,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 1181,
+        "system_raw_tokens": 112,
+        "user_raw_tokens": 1056,
+        "template_and_special_overhead_tokens": 13,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 1181,
+        "reserved_output_tokens": 256,
+        "total_required_tokens": 1437,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 262144,
+        "remaining_headroom_tokens": 2659,
+        "utilization_ratio": 0.3508
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 1181,
+        "prompt_eval_duration_ns": 1235463000,
+        "eval_count": 155,
+        "eval_duration_ns": 8490888999,
+        "load_duration_ns": 7573346,
+        "total_duration_ns": 10142571386,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 955.9169,
+        "eval_tokens_per_sec": 18.2549,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-11T22:16:33.374195689Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 10142571386,
+          "load_duration": 7573346,
+          "prompt_eval_count": 1181,
+          "prompt_eval_cached_count": 124,
+          "prompt_eval_duration": 1235463000,
+          "eval_count": 155,
+          "eval_duration": 8490888999
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:4b-instruct-2507-q4_K_M",
+          "size_bytes": 3211968909,
+          "size_vram_bytes": 2345297510,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2361,
+              "memory_free_mib": 1605
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 5.93,
+          "swap_total_gib": 4.0
+        }
+      },
+      "complete": true,
+      "summary_token_count": 154,
+      "recorded_at_utc": "2026-12-11T22:16:33.444389+00:00"
+    },
+    {
+      "chunk_id": "chunk_0019",
+      "chunk_index": 18,
+      "book": "Book I. The History Of A Family",
+      "chapter": "Chapter V. — Elders",
+      "raw_chunk_tokens": 910,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 1087,
+        "system_raw_tokens": 112,
+        "user_raw_tokens": 962,
+        "template_and_special_overhead_tokens": 13,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 1087,
+        "reserved_output_tokens": 256,
+        "total_required_tokens": 1343,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 262144,
+        "remaining_headroom_tokens": 2753,
+        "utilization_ratio": 0.3279
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 1087,
+        "prompt_eval_duration_ns": 796757000,
+        "eval_count": 192,
+        "eval_duration_ns": 10920301000,
+        "load_duration_ns": 3371511,
+        "total_duration_ns": 11997909851,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 1364.2805,
+        "eval_tokens_per_sec": 17.5819,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-11T22:16:47.151660029Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 11997909851,
+          "load_duration": 3371511,
+          "prompt_eval_count": 1087,
+          "prompt_eval_cached_count": 124,
+          "prompt_eval_duration": 796757000,
+          "eval_count": 192,
+          "eval_duration": 10920301000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:4b-instruct-2507-q4_K_M",
+          "size_bytes": 3211968909,
+          "size_vram_bytes": 2345297510,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2361,
+              "memory_free_mib": 1605
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 5.71,
+          "swap_total_gib": 4.0
+        }
+      },
+      "complete": true,
+      "summary_token_count": 191,
+      "recorded_at_utc": "2026-12-11T22:16:47.212794+00:00"
+    },
+    {
+      "chunk_id": "chunk_0020",
+      "chunk_index": 19,
+      "book": "Book I. The History Of A Family",
+      "chapter": "Chapter V. — Elders",
+      "raw_chunk_tokens": 405,
+      "prompt_token_breakdown": {
+        "formatted_prompt_tokens": 582,
+        "system_raw_tokens": 112,
+        "user_raw_tokens": 457,
+        "template_and_special_overhead_tokens": 13,
+        "think": false
+      },
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 582,
+        "reserved_output_tokens": 256,
+        "total_required_tokens": 838,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 262144,
+        "remaining_headroom_tokens": 3258,
+        "utilization_ratio": 0.2046
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 582,
+        "prompt_eval_duration_ns": 411680000,
+        "eval_count": 153,
+        "eval_duration_ns": 7101167000,
+        "load_duration_ns": 2534184,
+        "total_duration_ns": 7796657339,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 1413.7194,
+        "eval_tokens_per_sec": 21.5458,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-11T22:16:55.014455611Z",
+          "message": {
+            "role": "assistant"
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 7796657339,
+          "load_duration": 2534184,
+          "prompt_eval_count": 582,
+          "prompt_eval_cached_count": 123,
+          "prompt_eval_duration": 411680000,
+          "eval_count": 153,
+          "eval_duration": 7101167000
+        }
+      },
+      "resource_snapshot": {
+        "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+        "ollama_ps": {
+          "name": "qwen3:4b-instruct-2507-q4_K_M",
+          "size_bytes": 3211968909,
+          "size_vram_bytes": 2345297510,
+          "loaded_context_length": 4096
+        },
+        "gpu": {
+          "available": true,
+          "gpus": [
+            {
+              "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+              "driver_version": "617.14",
+              "memory_total_mib": 4096,
+              "memory_used_mib": 2361,
+              "memory_free_mib": 1605
+            }
+          ]
+        },
+        "system_memory": {
+          "mem_total_gib": 11.68,
+          "mem_available_gib": 5.56,
+          "swap_total_gib": 4.0
+        }
+      },
+      "complete": true,
+      "summary_token_count": 152,
+      "recorded_at_utc": "2026-12-11T22:16:55.070422+00:00"
+    }
+  ],
+  "failed_attempts": []
+}

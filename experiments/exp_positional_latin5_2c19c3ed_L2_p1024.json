@@ -1,0 +1,374 @@
+{
+  "schema_version": "1.0.0",
+  "experiment_type": "controlled_5x5_cyclic_latin_square_positional",
+  "completed_at_utc": "2026-12-13T13:27:01.964377+00:00",
+  "source_experiment_dir": "experiments/exp_full_book_c1024_o0_20261212T164157Z_2c19c3ed",
+  "config": {
+    "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+    "num_ctx": 4096,
+    "temperature": 0.1,
+    "seed": 42,
+    "num_predict": 1024,
+    "think": false,
+    "neutral_slot_labels": true
+  },
+  "probe_exclusivity_check": {
+    "passed": true,
+    "probe_count": 15,
+    "violations": []
+  },
+  "context_budget_validation": [
+    {
+      "permutation_index": 0,
+      "fits": true,
+      "formatted_prompt_tokens": 2697,
+      "reserved_output_tokens": 1024,
+      "total_required_tokens": 3721,
+      "configured_num_ctx": 4096,
+      "model_max_context_length": 262144,
+      "remaining_headroom_tokens": 375,
+      "utilization_ratio": 0.9084
+    },
+    {
+      "permutation_index": 1,
+      "fits": true,
+      "formatted_prompt_tokens": 2697,
+      "reserved_output_tokens": 1024,
+      "total_required_tokens": 3721,
+      "configured_num_ctx": 4096,
+      "model_max_context_length": 262144,
+      "remaining_headroom_tokens": 375,
+      "utilization_ratio": 0.9084
+    },
+    {
+      "permutation_index": 2,
+      "fits": true,
+      "formatted_prompt_tokens": 2697,
+      "reserved_output_tokens": 1024,
+      "total_required_tokens": 3721,
+      "configured_num_ctx": 4096,
+      "model_max_context_length": 262144,
+      "remaining_headroom_tokens": 375,
+      "utilization_ratio": 0.9084
+    },
+    {
+      "permutation_index": 3,
+      "fits": true,
+      "formatted_prompt_tokens": 2697,
+      "reserved_output_tokens": 1024,
+      "total_required_tokens": 3721,
+      "configured_num_ctx": 4096,
+      "model_max_context_length": 262144,
+      "remaining_headroom_tokens": 375,
+      "utilization_ratio": 0.9084
+    },
+    {
+      "permutation_index": 4,
+      "fits": true,
+      "formatted_prompt_tokens": 2697,
+      "reserved_output_tokens": 1024,
+      "total_required_tokens": 3721,
+      "configured_num_ctx": 4096,
+      "model_max_context_length": 262144,
+      "remaining_headroom_tokens": 375,
+      "utilization_ratio": 0.9084
+    }
+  ],
+  "runs": [
+    {
+      "permutation_index": 0,
+      "slot_order": [
+        "reduce_L2_0001",
+        "reduce_L2_0002",
+        "reduce_L2_0003",
+        "reduce_L2_0004",
+        "reduce_L2_0005"
+      ],
+      "prompt_sha256": "2f2433b7a03618d289c0d037eaf88be49d0edb00eee859981755c934a989ce3e",
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 2697,
+        "reserved_output_tokens": 1024,
+        "total_required_tokens": 3721,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 262144,
+        "remaining_headroom_tokens": 375,
+        "utilization_ratio": 0.9084
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "content": "Fyodor Pavlovitch Karamazov, driven by vanity and moral decay, marries twice\u2014first to Adela\u00efda Ivanovna, whose elopement with him symbolizes her desire for freedom, though their marriage is marked by contempt and she later abandons their son Mitya to Grigory. After her death, Fyodor sinks into grief and drunkenness, then elopes with Sofya Ivanovna, an orphan raised in torment, whom he later abandons with two sons, Ivan and Alexey. Yefim Polenov raises the orphans, especially Ivan, who becomes a writer known as \u201cEye-Witness,\u201d while Alyosha, the youngest, is spiritually attuned, shaped by memories of his mother and reverence for Elder Zossima. Fyodor confesses to lifelong irony and deception, yet remains ambiguous in sincerity. Visitors, including Mi\u00fcsov and wealthy figures, arrive at the monastery, where emotional truths\u2014like a woman\u2019s plea for her dead son\u2014reveal the sacred in suffering. Ivan argues for a Church-centered state, while Dmitri confronts his father, leading to a violent clash and symbolic reconciliation when Dmitri is met with a monk\u2019s bow. Rakitin suspects Ivan\u2019s love for Katerina is driven by dowry and existential hunger, and that Grushenka represents primal desire. Smerdyakov, raised by Grigory and Marfa, grows detached and radicalizes, claiming moral responsibility is nullified without belief in God. Alyosha visits Katerina, finding her emotionally invested in Dmitri\u2019s dignity, and is moved by Zossima\u2019s final teachings on humility and universal guilt. Ferapont\u2019s visions of devils and the Holy Spirit mark a turning point, stirring awe and doubt.  \n\nAlyosha navigates emotional entanglements, helping Captain Snegiryov whose son Ilusha embodies violent rage, and shares a passionate bond with Lise, whom he calls his conscience. Ivan deepens his philosophical connection with Alyosha, embracing faith as awe, yet rejecting cosmic harmony, claiming cruelty reflects humanity\u2019s nature. In a vision, Ivan reflects on *The Grand Inquisitor*, asserting that only suppression can achieve peace. Ivan declares love for Alyosha, avoiding mention of Dmitri, and grows disturbed by Smerdyakov. A monk confesses his past murder, revealing the weight of guilt and the possibility of redemption. Mitya spirals into desperation, selling his watch, seeking money from Madame Hohlakov (who offers gold mines, not three thousand rubles), and having a drunken, violent encounter with Grushenka, which ends in police accusation of parricide. He denies murder, claiming only hatred for his father and love for Grushenka as \u201choly,\u201d and borrows money under vague terms of \u201ca debt of honor.\u201d In prison, Mitya undergoes a transformation, accepting punishment with public shame. Ivan, haunted by guilt, oscillates between believing Dmitri committed the murder and suspecting Smerdyakov orchestrated it. After confronting Smerdyakov, Ivan becomes psychologically unraveling, realizing he may have instigated the act. When Smerdyakov hangs himself, Ivan sees it as a moral failure and vows to defy society. Mitya is convicted despite emotional collapse, with the defense arguing no money was found and Smerdyakov is more likely the culprit. Five days later, Katerina reveals Fyodor planned Mitya\u2019s escape, confessing guilt to Alyosha. At Ilusha\u2019s funeral, Alyosha urges the boys to remain \u201chand in hand,\u201d affirming a bond forged in moral struggle. The narrative ends in deep uncertainty\u2014guilt, love, and truth remain unresolved, woven through a web of spiritual inquiry and human frailty.",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 2697,
+        "prompt_eval_duration_ns": 4020559000,
+        "eval_count": 790,
+        "eval_duration_ns": 171001928000,
+        "load_duration_ns": 21272008407,
+        "total_duration_ns": 196552111869,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 670.8022,
+        "eval_tokens_per_sec": 4.6198,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-13T13:20:09.082452093Z",
+          "message": {
+            "role": "assistant",
+            "content": "Fyodor Pavlovitch Karamazov, driven by vanity and moral decay, marries twice\u2014first to Adela\u00efda Ivanovna, whose elopement with him symbolizes her desire for freedom, though their marriage is marked by contempt and she later abandons their son Mitya to Grigory. After her death, Fyodor sinks into grief and drunkenness, then elopes with Sofya Ivanovna, an orphan raised in torment, whom he later abandons with two sons, Ivan and Alexey. Yefim Polenov raises the orphans, especially Ivan, who becomes a writer known as \u201cEye-Witness,\u201d while Alyosha, the youngest, is spiritually attuned, shaped by memories of his mother and reverence for Elder Zossima. Fyodor confesses to lifelong irony and deception, yet remains ambiguous in sincerity. Visitors, including Mi\u00fcsov and wealthy figures, arrive at the monastery, where emotional truths\u2014like a woman\u2019s plea for her dead son\u2014reveal the sacred in suffering. Ivan argues for a Church-centered state, while Dmitri confronts his father, leading to a violent clash and symbolic reconciliation when Dmitri is met with a monk\u2019s bow. Rakitin suspects Ivan\u2019s love for Katerina is driven by dowry and existential hunger, and that Grushenka represents primal desire. Smerdyakov, raised by Grigory and Marfa, grows detached and radicalizes, claiming moral responsibility is nullified without belief in God. Alyosha visits Katerina, finding her emotionally invested in Dmitri\u2019s dignity, and is moved by Zossima\u2019s final teachings on humility and universal guilt. Ferapont\u2019s visions of devils and the Holy Spirit mark a turning point, stirring awe and doubt.  \n\nAlyosha navigates emotional entanglements, helping Captain Snegiryov whose son Ilusha embodies violent rage, and shares a passionate bond with Lise, whom he calls his conscience. Ivan deepens his philosophical connection with Alyosha, embracing faith as awe, yet rejecting cosmic harmony, claiming cruelty reflects humanity\u2019s nature. In a vision, Ivan reflects on *The Grand Inquisitor*, asserting that only suppression can achieve peace. Ivan declares love for Alyosha, avoiding mention of Dmitri, and grows disturbed by Smerdyakov. A monk confesses his past murder, revealing the weight of guilt and the possibility of redemption. Mitya spirals into desperation, selling his watch, seeking money from Madame Hohlakov (who offers gold mines, not three thousand rubles), and having a drunken, violent encounter with Grushenka, which ends in police accusation of parricide. He denies murder, claiming only hatred for his father and love for Grushenka as \u201choly,\u201d and borrows money under vague terms of \u201ca debt of honor.\u201d In prison, Mitya undergoes a transformation, accepting punishment with public shame. Ivan, haunted by guilt, oscillates between believing Dmitri committed the murder and suspecting Smerdyakov orchestrated it. After confronting Smerdyakov, Ivan becomes psychologically unraveling, realizing he may have instigated the act. When Smerdyakov hangs himself, Ivan sees it as a moral failure and vows to defy society. Mitya is convicted despite emotional collapse, with the defense arguing no money was found and Smerdyakov is more likely the culprit. Five days later, Katerina reveals Fyodor planned Mitya\u2019s escape, confessing guilt to Alyosha. At Ilusha\u2019s funeral, Alyosha urges the boys to remain \u201chand in hand,\u201d affirming a bond forged in moral struggle. The narrative ends in deep uncertainty\u2014guilt, love, and truth remain unresolved, woven through a web of spiritual inquiry and human frailty."
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 196552111869,
+          "load_duration": 21272008407,
+          "prompt_eval_count": 2697,
+          "prompt_eval_cached_count": 0,
+          "prompt_eval_duration": 4020559000,
+          "eval_count": 790,
+          "eval_duration": 171001928000
+        }
+      },
+      "recorded_at_utc": "2026-12-13T13:20:09.122939+00:00"
+    },
+    {
+      "permutation_index": 1,
+      "slot_order": [
+        "reduce_L2_0002",
+        "reduce_L2_0003",
+        "reduce_L2_0004",
+        "reduce_L2_0005",
+        "reduce_L2_0001"
+      ],
+      "prompt_sha256": "34f2ed41c70b50da3d84b16c3b4d5861714b0691470d7661c2ccf291e95a72b1",
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 2697,
+        "reserved_output_tokens": 1024,
+        "total_required_tokens": 3721,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 262144,
+        "remaining_headroom_tokens": 375,
+        "utilization_ratio": 0.9084
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "content": "Alyosha navigates a world of moral fracture, shaped by emotional entanglements with his family and friends. At his father\u2019s house, he witnesses deep contradictions\u2014fear of Ivan\u2019s influence over Grushenka, and a hidden plan to imprison her. At Madame Hohlakov\u2019s, emotional chaos erupts: Lise accuses Alyosha of impropriety, Katerina confesses she no longer loves Dmitri, and Ivan claims her \u201claceration\u201d stems from pride. Alyosha helps Captain Snegiryov, urging forgiveness, though the captain rejects a noblewoman\u2019s gift, affirming honor cannot be bought. Alyosha and Lise share a passionate bond\u2014Alyosha confesses love, calling her his conscience\u2014while Ivan deepens his philosophical connection with Alyosha, embracing faith as awe, yet rejecting cosmic harmony, arguing cruelty reflects humanity\u2019s nature. In a vision, Ivan reflects on *The Grand Inquisitor*, claiming God\u2019s allowance of freedom caused suffering, and that only suppression can bring peace. Ivan declares love for Alyosha, asking not to speak of Dmitri, and grows disturbed by Smerdyakov\u2019s presence. Father Zossima, revived, speaks of spiritual suffering awaiting one of Alyosha\u2019s brothers, recalling Markel\u2019s rebellion. Meanwhile, the narrator\u2019s brother undergoes a spiritual awakening during Holy Week, expressing humility and belief in shared sin. A monk confesses a past murder, revealing guilt and the possibility of redemption.  \n\nMitya spirals into desperation: rejected by Lyagavy, he sells his watch, seeks money from Madame Hohlakov (who offers gold mines, not three thousand roubles), and in a drunken encounter with Grushenka, is accused of parricide. He denies murder, asserting only hatred for his father and love for Grushenka as \u201choly,\u201d borrowing money from Pyotr under vague terms of \u201ca debt of honor.\u201d His story is undermined by inconsistencies\u2014claims of stealing 1,500 rubles from Katerina, intentions to give it to Agrafena, and denial of entering the garden room. In prison, Mitya accepts punishment with public shame, though he remains emotionally unstable, torn between love, guilt, and self-destruction. Ivan, haunted by guilt, suspects Smerdyakov orchestrated the murder, while Smerdyakov claims Ivan ordered the killing and staged the hospital incident. After a confrontation, Ivan strikes Smerdyakov, sees only notes hidden in an apple tree, and accepts the money\u2014acknowledging his pride and desire for comfort. The trial unfolds amid prejudice: Mitya enters defiantly, Fetyukovitch undermines witnesses, medical experts disagree, and Alyosha testifies with moral, not factual, evidence. Katerina\u2019s testimony moves the court, though questioned. Mitya cries, \u201cKatya, why have you ruined me?\u201d The verdict shocks\u2014Mitya is convicted despite claims of innocence. Five days later, Katerina reveals Ivan planned Mitya\u2019s escape, confessing guilt to Alyosha. At Ilusha\u2019s funeral, Alyosha urges the boys to remain \u201chand in hand,\u201d a vow of enduring bond. The narrative ends in deep uncertainty\u2014guilt, love, and moral failure persist, unresolved.",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 2697,
+        "prompt_eval_duration_ns": 3672035000,
+        "eval_count": 688,
+        "eval_duration_ns": 139406402000,
+        "load_duration_ns": 13936576,
+        "total_duration_ns": 144651607900,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 734.4701,
+        "eval_tokens_per_sec": 4.9352,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-13T13:22:39.101162483Z",
+          "message": {
+            "role": "assistant",
+            "content": "Alyosha navigates a world of moral fracture, shaped by emotional entanglements with his family and friends. At his father\u2019s house, he witnesses deep contradictions\u2014fear of Ivan\u2019s influence over Grushenka, and a hidden plan to imprison her. At Madame Hohlakov\u2019s, emotional chaos erupts: Lise accuses Alyosha of impropriety, Katerina confesses she no longer loves Dmitri, and Ivan claims her \u201claceration\u201d stems from pride. Alyosha helps Captain Snegiryov, urging forgiveness, though the captain rejects a noblewoman\u2019s gift, affirming honor cannot be bought. Alyosha and Lise share a passionate bond\u2014Alyosha confesses love, calling her his conscience\u2014while Ivan deepens his philosophical connection with Alyosha, embracing faith as awe, yet rejecting cosmic harmony, arguing cruelty reflects humanity\u2019s nature. In a vision, Ivan reflects on *The Grand Inquisitor*, claiming God\u2019s allowance of freedom caused suffering, and that only suppression can bring peace. Ivan declares love for Alyosha, asking not to speak of Dmitri, and grows disturbed by Smerdyakov\u2019s presence. Father Zossima, revived, speaks of spiritual suffering awaiting one of Alyosha\u2019s brothers, recalling Markel\u2019s rebellion. Meanwhile, the narrator\u2019s brother undergoes a spiritual awakening during Holy Week, expressing humility and belief in shared sin. A monk confesses a past murder, revealing guilt and the possibility of redemption.  \n\nMitya spirals into desperation: rejected by Lyagavy, he sells his watch, seeks money from Madame Hohlakov (who offers gold mines, not three thousand roubles), and in a drunken encounter with Grushenka, is accused of parricide. He denies murder, asserting only hatred for his father and love for Grushenka as \u201choly,\u201d borrowing money from Pyotr under vague terms of \u201ca debt of honor.\u201d His story is undermined by inconsistencies\u2014claims of stealing 1,500 rubles from Katerina, intentions to give it to Agrafena, and denial of entering the garden room. In prison, Mitya accepts punishment with public shame, though he remains emotionally unstable, torn between love, guilt, and self-destruction. Ivan, haunted by guilt, suspects Smerdyakov orchestrated the murder, while Smerdyakov claims Ivan ordered the killing and staged the hospital incident. After a confrontation, Ivan strikes Smerdyakov, sees only notes hidden in an apple tree, and accepts the money\u2014acknowledging his pride and desire for comfort. The trial unfolds amid prejudice: Mitya enters defiantly, Fetyukovitch undermines witnesses, medical experts disagree, and Alyosha testifies with moral, not factual, evidence. Katerina\u2019s testimony moves the court, though questioned. Mitya cries, \u201cKatya, why have you ruined me?\u201d The verdict shocks\u2014Mitya is convicted despite claims of innocence. Five days later, Katerina reveals Ivan planned Mitya\u2019s escape, confessing guilt to Alyosha. At Ilusha\u2019s funeral, Alyosha urges the boys to remain \u201chand in hand,\u201d a vow of enduring bond. The narrative ends in deep uncertainty\u2014guilt, love, and moral failure persist, unresolved."
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 144651607900,
+          "load_duration": 13936576,
+          "prompt_eval_count": 2697,
+          "prompt_eval_cached_count": 176,
+          "prompt_eval_duration": 3672035000,
+          "eval_count": 688,
+          "eval_duration": 139406402000
+        }
+      },
+      "recorded_at_utc": "2026-12-13T13:22:39.104000+00:00"
+    },
+    {
+      "permutation_index": 2,
+      "slot_order": [
+        "reduce_L2_0003",
+        "reduce_L2_0004",
+        "reduce_L2_0005",
+        "reduce_L2_0001",
+        "reduce_L2_0002"
+      ],
+      "prompt_sha256": "547157cd0ed38de2606dad61aac643e56b34941ba03e6bc091ae545a73c482cf",
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 2697,
+        "reserved_output_tokens": 1024,
+        "total_required_tokens": 3721,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 262144,
+        "remaining_headroom_tokens": 375,
+        "utilization_ratio": 0.9084
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "content": "In a monastery torn by spiritual and moral crisis, Father Zossima\u2019s teachings on humility and divine grace shape Alyosha, who finds peace in small acts of kindness after a vision of him at a wedding in Cana. Yet the community fractures as zealous monks like Ferapont challenge his authority, while the dying monk\u2019s foul odor is interpreted as divine judgment. Alyosha forms a fragile bond with Grushenka, whose confession of past sins and obsessive love moves him, though she claims to have given away \u201cone onion\u201d all her life\u2014her vulnerability resonates deeply. Mitya, meanwhile, spirals into desperation: rejected by Lyagavy, he sells his watch, seeks money from Madame Hohlakov (who offers gold mines, not three thousand roubles), and in a drunken encounter with Grushenka, becomes violently accused of parricide. He denies murder, asserting only hatred for his father and a desire to live, claiming love for Grushenka as \u201choly,\u201d and borrows money from Pyotr under vague terms of \u201ca debt of honor.\u201d His story is undermined by contradictions\u2014his admission of wanting to kill his father for three thousand rubles, his claim of not entering the garden room, and his theft of 1,500 rubles for a mistaken belief about Agrafena Alexandrovna. During interrogation, Mitya grows defiant, dreams of being hunted, and undergoes a transformation, accepting punishment with public shame. In prison, he declares spiritual defeat but finds ironic value in Rakitin. Ivan, haunted by guilt and confusion, oscillates between believing Dmitri committed the murder and suspecting Smerdyakov orchestrated it. After confronting Smerdyakov, Ivan grows psychologically unstable, realizing he may have influenced Dmitri and that Katerina obtained evidence from Smerdyakov without his knowledge. When Smerdyakov hangs himself, Ivan sees it as a moral failure and vows to defy society. The trial unfolds amid prejudice and emotional tension: Mitya enters defiantly, Fetyukovitch undermines witnesses, and medical experts disagree\u2014some diagnose mental aberration, others assert normalcy. Alyosha testifies with moral, not factual, evidence, highlighting Mitya\u2019s emotional turmoil. Mitya is convicted despite his plea of innocence and emotional collapse. Five days later, Katerina reveals Ivan Fyodorovitch planned Mitya\u2019s escape, confessing guilt to Alyosha. At Ilusha\u2019s funeral, Alyosha delivers a speech urging the boys to remain \u201chand in hand,\u201d and they vow to do so. The narrative ends in profound uncertainty\u2014guilt, love, and moral failure persist, with no clear resolution, only a recognition of shared sin and the quiet dignity of human suffering.",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 2697,
+        "prompt_eval_duration_ns": 2879280000,
+        "eval_count": 574,
+        "eval_duration_ns": 81637425000,
+        "load_duration_ns": 10461296,
+        "total_duration_ns": 85202948234,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 936.6925,
+        "eval_tokens_per_sec": 7.0311,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-13T13:24:08.292084571Z",
+          "message": {
+            "role": "assistant",
+            "content": "In a monastery torn by spiritual and moral crisis, Father Zossima\u2019s teachings on humility and divine grace shape Alyosha, who finds peace in small acts of kindness after a vision of him at a wedding in Cana. Yet the community fractures as zealous monks like Ferapont challenge his authority, while the dying monk\u2019s foul odor is interpreted as divine judgment. Alyosha forms a fragile bond with Grushenka, whose confession of past sins and obsessive love moves him, though she claims to have given away \u201cone onion\u201d all her life\u2014her vulnerability resonates deeply. Mitya, meanwhile, spirals into desperation: rejected by Lyagavy, he sells his watch, seeks money from Madame Hohlakov (who offers gold mines, not three thousand roubles), and in a drunken encounter with Grushenka, becomes violently accused of parricide. He denies murder, asserting only hatred for his father and a desire to live, claiming love for Grushenka as \u201choly,\u201d and borrows money from Pyotr under vague terms of \u201ca debt of honor.\u201d His story is undermined by contradictions\u2014his admission of wanting to kill his father for three thousand rubles, his claim of not entering the garden room, and his theft of 1,500 rubles for a mistaken belief about Agrafena Alexandrovna. During interrogation, Mitya grows defiant, dreams of being hunted, and undergoes a transformation, accepting punishment with public shame. In prison, he declares spiritual defeat but finds ironic value in Rakitin. Ivan, haunted by guilt and confusion, oscillates between believing Dmitri committed the murder and suspecting Smerdyakov orchestrated it. After confronting Smerdyakov, Ivan grows psychologically unstable, realizing he may have influenced Dmitri and that Katerina obtained evidence from Smerdyakov without his knowledge. When Smerdyakov hangs himself, Ivan sees it as a moral failure and vows to defy society. The trial unfolds amid prejudice and emotional tension: Mitya enters defiantly, Fetyukovitch undermines witnesses, and medical experts disagree\u2014some diagnose mental aberration, others assert normalcy. Alyosha testifies with moral, not factual, evidence, highlighting Mitya\u2019s emotional turmoil. Mitya is convicted despite his plea of innocence and emotional collapse. Five days later, Katerina reveals Ivan Fyodorovitch planned Mitya\u2019s escape, confessing guilt to Alyosha. At Ilusha\u2019s funeral, Alyosha delivers a speech urging the boys to remain \u201chand in hand,\u201d and they vow to do so. The narrative ends in profound uncertainty\u2014guilt, love, and moral failure persist, with no clear resolution, only a recognition of shared sin and the quiet dignity of human suffering."
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 85202948234,
+          "load_duration": 10461296,
+          "prompt_eval_count": 2697,
+          "prompt_eval_cached_count": 176,
+          "prompt_eval_duration": 2879280000,
+          "eval_count": 574,
+          "eval_duration": 81637425000
+        }
+      },
+      "recorded_at_utc": "2026-12-13T13:24:08.293782+00:00"
+    },
+    {
+      "permutation_index": 3,
+      "slot_order": [
+        "reduce_L2_0004",
+        "reduce_L2_0005",
+        "reduce_L2_0001",
+        "reduce_L2_0002",
+        "reduce_L2_0003"
+      ],
+      "prompt_sha256": "3c8e3ab8da44ce81a0b05f4b93336c07cb89858dc985883457b6ca8942cfbcc4",
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 2697,
+        "reserved_output_tokens": 1024,
+        "total_required_tokens": 3721,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 262144,
+        "remaining_headroom_tokens": 375,
+        "utilization_ratio": 0.9084
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "content": "Mitya\u2019s account of his father\u2019s murder is emotionally volatile and contradictory: he claims to have wanted to kill his father for three thousand rubles, yet asserts no time was available and denies entering the garden room\u2014only Smerdyakov knew the secret signals to Grushenka. He stole 1,500 rubles from Katerina Ivanovna, intending to give it to Agrafena Alexandrovna, framing it as moral compromise despite jealousy-driven motives. During interrogation, Mitya is humiliated, defiant, and refuses to explain his actions. A dream of being hunted reflects his sense of being pursued. After a crisis\u2014\u201cWhere am I going, to heaven or to hell?\u201d\u2014he accepts punishment with public shame. In prison, Kalganov collapses, questioning humanity\u2019s morality, while Kolya, after a railway accident, grows quieter and stabs Ilusha in a schoolyard fight, later regretting not reconciling. Alyosha reveals Ilusha\u2019s guilt over the lost dog Zhutchka, and Kolya brings Perezvon to comfort him. Ilusha, near death, begs to be buried by the stone where they once walked\u2014Kolya vows to keep his promise. Grushenka mocks Mitya\u2019s jealousy, suspects a conspiracy with Ivan Fyodorovitch, and fears Katerina Ivanovna\u2019s influence. Ivan is tormented by public exposure of his affair, grows despair, and suspects Smerdyakov of the murder. He confronts Smerdyakov, who claims Ivan ordered the killing, asserts Dmitri\u2019s innocence, and reveals he staged the hospital incident. Ivan becomes psychologically unraveling, sees a shabby man on the sofa, and in a moment of clarity, accepts the money, acknowledging his pride and desire for comfort. When Smerdyakov hangs himself, Ivan believes he was forewarned and vows to defy society at trial. The trial is emotionally charged: Mitya enters defiantly, Fetyukovitch undermines witnesses, and medical experts disagree\u2014some diagnose mental aberration, others assert normalcy. Alyosha testifies with moral, not factual, evidence; Katerina\u2019s testimony of her noble effort moves the court, though questioned. Mitya is convicted despite his plea of innocence. Five days later, Katerina reveals Ivan Fyodorovitch planned Mitya\u2019s escape, leaving behind a sealed letter and nearly ten thousand rubles\u2014she confesses guilt to Alyosha. Mitya, in prison, confesses love for Grushenka and anguish over Katya\u2019s possible rejection. When Katya arrives, they confess enduring love\u2014but Grushenka\u2019s sudden entrance triggers a violent confrontation. Katya reveals she sought forgiveness to punish herself, not for Grushenka. At Ilusha\u2019s funeral, Alyosha delivers a speech urging the boys to preserve their bond, and they vow to remain \u201chand in hand\u201d for life. The narrative ends in deep uncertainty about guilt, motive, and truth\u2014love, moral decay, and spiritual fracture persist, unresolved.",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 2697,
+        "prompt_eval_duration_ns": 2514437000,
+        "eval_count": 641,
+        "eval_duration_ns": 83106964000,
+        "load_duration_ns": 4876315,
+        "total_duration_ns": 86176839031,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 1072.6059,
+        "eval_tokens_per_sec": 7.713,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-13T13:25:37.046087375Z",
+          "message": {
+            "role": "assistant",
+            "content": "Mitya\u2019s account of his father\u2019s murder is emotionally volatile and contradictory: he claims to have wanted to kill his father for three thousand rubles, yet asserts no time was available and denies entering the garden room\u2014only Smerdyakov knew the secret signals to Grushenka. He stole 1,500 rubles from Katerina Ivanovna, intending to give it to Agrafena Alexandrovna, framing it as moral compromise despite jealousy-driven motives. During interrogation, Mitya is humiliated, defiant, and refuses to explain his actions. A dream of being hunted reflects his sense of being pursued. After a crisis\u2014\u201cWhere am I going, to heaven or to hell?\u201d\u2014he accepts punishment with public shame. In prison, Kalganov collapses, questioning humanity\u2019s morality, while Kolya, after a railway accident, grows quieter and stabs Ilusha in a schoolyard fight, later regretting not reconciling. Alyosha reveals Ilusha\u2019s guilt over the lost dog Zhutchka, and Kolya brings Perezvon to comfort him. Ilusha, near death, begs to be buried by the stone where they once walked\u2014Kolya vows to keep his promise. Grushenka mocks Mitya\u2019s jealousy, suspects a conspiracy with Ivan Fyodorovitch, and fears Katerina Ivanovna\u2019s influence. Ivan is tormented by public exposure of his affair, grows despair, and suspects Smerdyakov of the murder. He confronts Smerdyakov, who claims Ivan ordered the killing, asserts Dmitri\u2019s innocence, and reveals he staged the hospital incident. Ivan becomes psychologically unraveling, sees a shabby man on the sofa, and in a moment of clarity, accepts the money, acknowledging his pride and desire for comfort. When Smerdyakov hangs himself, Ivan believes he was forewarned and vows to defy society at trial. The trial is emotionally charged: Mitya enters defiantly, Fetyukovitch undermines witnesses, and medical experts disagree\u2014some diagnose mental aberration, others assert normalcy. Alyosha testifies with moral, not factual, evidence; Katerina\u2019s testimony of her noble effort moves the court, though questioned. Mitya is convicted despite his plea of innocence. Five days later, Katerina reveals Ivan Fyodorovitch planned Mitya\u2019s escape, leaving behind a sealed letter and nearly ten thousand rubles\u2014she confesses guilt to Alyosha. Mitya, in prison, confesses love for Grushenka and anguish over Katya\u2019s possible rejection. When Katya arrives, they confess enduring love\u2014but Grushenka\u2019s sudden entrance triggers a violent confrontation. Katya reveals she sought forgiveness to punish herself, not for Grushenka. At Ilusha\u2019s funeral, Alyosha delivers a speech urging the boys to preserve their bond, and they vow to remain \u201chand in hand\u201d for life. The narrative ends in deep uncertainty about guilt, motive, and truth\u2014love, moral decay, and spiritual fracture persist, unresolved."
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 86176839031,
+          "load_duration": 4876315,
+          "prompt_eval_count": 2697,
+          "prompt_eval_cached_count": 176,
+          "prompt_eval_duration": 2514437000,
+          "eval_count": 641,
+          "eval_duration": 83106964000
+        }
+      },
+      "recorded_at_utc": "2026-12-13T13:25:37.047954+00:00"
+    },
+    {
+      "permutation_index": 4,
+      "slot_order": [
+        "reduce_L2_0005",
+        "reduce_L2_0001",
+        "reduce_L2_0002",
+        "reduce_L2_0003",
+        "reduce_L2_0004"
+      ],
+      "prompt_sha256": "101fcdcdf7f8a4a95b9ea303097f899e125bb1c19d5d6f0380b5685cfb63a13f",
+      "context_budget_check": {
+        "fits": true,
+        "formatted_prompt_tokens": 2697,
+        "reserved_output_tokens": 1024,
+        "total_required_tokens": 3721,
+        "configured_num_ctx": 4096,
+        "model_max_context_length": 262144,
+        "remaining_headroom_tokens": 375,
+        "utilization_ratio": 0.9084
+      },
+      "response": {
+        "ok": true,
+        "status": "completed",
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "content": "Ivan is haunted by guilt over Fyodor Pavlovitch\u2019s murder, oscillating between belief that Dmitri committed it and suspicion that Smerdyakov orchestrated it. After confronting Smerdyakov, Ivan grows obsessed with him, questioning whether Smerdyakov incited the crime or merely shared a motive. Smerdyakov claims Ivan ordered the killing, asserts Dmitri\u2019s innocence, and reveals he staged the hospital incident to manipulate Ivan. Ivan, initially enraged, becomes psychologically unraveling\u2014shaken by Smerdyakov\u2019s intelligence and the implication that Ivan himself may have been the true instigator. He recalls preparing Dmitri for the murder, believing he would be driven to act, yet now claims he only influenced Dmitri. Ivan later realizes Katerina Ivanovna obtained evidence from Smerdyakov without his knowledge. In a pivotal moment, Ivan strikes Smerdyakov with a paper-weight, sees no blood\u2014only a bundle of notes hidden in an apple tree\u2014and, in a moment of clarity, accepts the money, acknowledging his pride and desire for comfort.\n\nMitya\u2019s trial unfolds amid emotional tension and moral ambiguity. Fetyukovitch undermines witnesses; medical experts disagree on his mental state. Alyosha testifies with moral, not factual, evidence\u2014highlighting Mitya\u2019s emotional turmoil. Katerina\u2019s testimony of her noble effort moves the court, though questioned. Mitya cries, \u201cKatya, why have you ruined me?\u201d The verdict shocks the audience, especially women, who react with outrage. Five days later, Katerina reveals Ivan Fyodorovitch planned Mitya\u2019s escape, leaving behind a sealed letter and nearly ten thousand rubles. She confesses guilt to Alyosha, fearing confrontation. Mitya, imprisoned, confesses love for Grushenka and anguish over Katya\u2019s possible rejection. When Katya arrives, they confess enduring love\u2014but Grushenka\u2019s sudden entrance triggers a violent confrontation. Katya reveals she sought forgiveness to punish herself, not for Grushenka.\n\nAt Ilusha\u2019s funeral, Alyosha delivers a speech urging the boys to preserve their bond, and they vow to remain \u201chand in hand\u201d for life. The narrative ends with deep uncertainty about guilt, motive, and truth\u2014leaving unresolved moral and emotional fractures.",
+        "thinking": "",
+        "done": true,
+        "done_reason": "stop",
+        "prompt_eval_count": 2697,
+        "prompt_eval_duration_ns": 2616576000,
+        "eval_count": 480,
+        "eval_duration_ns": 77536444000,
+        "load_duration_ns": 10950162,
+        "total_duration_ns": 81094869906,
+        "cached_tokens": null,
+        "prompt_tokens_per_sec": 1030.7364,
+        "eval_tokens_per_sec": 6.1906,
+        "error": null,
+        "warnings": [],
+        "raw_response": {
+          "model": "qwen3:4b-instruct-2507-q4_K_M",
+          "created_at": "2026-12-13T13:27:01.921836985Z",
+          "message": {
+            "role": "assistant",
+            "content": "Ivan is haunted by guilt over Fyodor Pavlovitch\u2019s murder, oscillating between belief that Dmitri committed it and suspicion that Smerdyakov orchestrated it. After confronting Smerdyakov, Ivan grows obsessed with him, questioning whether Smerdyakov incited the crime or merely shared a motive. Smerdyakov claims Ivan ordered the killing, asserts Dmitri\u2019s innocence, and reveals he staged the hospital incident to manipulate Ivan. Ivan, initially enraged, becomes psychologically unraveling\u2014shaken by Smerdyakov\u2019s intelligence and the implication that Ivan himself may have been the true instigator. He recalls preparing Dmitri for the murder, believing he would be driven to act, yet now claims he only influenced Dmitri. Ivan later realizes Katerina Ivanovna obtained evidence from Smerdyakov without his knowledge. In a pivotal moment, Ivan strikes Smerdyakov with a paper-weight, sees no blood\u2014only a bundle of notes hidden in an apple tree\u2014and, in a moment of clarity, accepts the money, acknowledging his pride and desire for comfort.\n\nMitya\u2019s trial unfolds amid emotional tension and moral ambiguity. Fetyukovitch undermines witnesses; medical experts disagree on his mental state. Alyosha testifies with moral, not factual, evidence\u2014highlighting Mitya\u2019s emotional turmoil. Katerina\u2019s testimony of her noble effort moves the court, though questioned. Mitya cries, \u201cKatya, why have you ruined me?\u201d The verdict shocks the audience, especially women, who react with outrage. Five days later, Katerina reveals Ivan Fyodorovitch planned Mitya\u2019s escape, leaving behind a sealed letter and nearly ten thousand rubles. She confesses guilt to Alyosha, fearing confrontation. Mitya, imprisoned, confesses love for Grushenka and anguish over Katya\u2019s possible rejection. When Katya arrives, they confess enduring love\u2014but Grushenka\u2019s sudden entrance triggers a violent confrontation. Katya reveals she sought forgiveness to punish herself, not for Grushenka.\n\nAt Ilusha\u2019s funeral, Alyosha delivers a speech urging the boys to preserve their bond, and they vow to remain \u201chand in hand\u201d for life. The narrative ends with deep uncertainty about guilt, motive, and truth\u2014leaving unresolved moral and emotional fractures."
+          },
+          "done": true,
+          "done_reason": "stop",
+          "total_duration": 81094869906,
+          "load_duration": 10950162,
+          "prompt_eval_count": 2697,
+          "prompt_eval_cached_count": 176,
+          "prompt_eval_duration": 2616576000,
+          "eval_count": 480,
+          "eval_duration": 77536444000
+        }
+      },
+      "recorded_at_utc": "2026-12-13T13:27:01.924440+00:00"
+    }
+  ]
+}

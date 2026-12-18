@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0.0",
+  "experiment_id": "exp_book1_c2560_o0_20261211T213553Z_89ed2b3c",
+  "completed_at_utc": "2026-12-11T21:41:03.826377+00:00",
+  "status": "completed",
+  "dataset_name": "book1",
+  "source_path": "data/documents/the_brothers_karamazov_book1.txt",
+  "source_sha256": "132ddd42d7414d619f433483ded4b31f26d6409a204dd92c99a6c33b0a2776d2",
+  "source_token_count": 16666,
+  "config": {
+    "dataset_name": "book1",
+    "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+    "ollama_endpoint": "http://localhost:11434",
+    "num_ctx": 4096,
+    "temperature": 0.1,
+    "seed": 42,
+    "think": false,
+    "chunk_token_budget": 2560,
+    "overlap_tokens": 0,
+    "map_max_tokens": 256,
+    "intermediate_reduce_max_tokens": 512,
+    "final_reduce_max_tokens": 1536,
+    "max_reduction_depth": 10,
+    "timeout_seconds": 600.0
+  },
+  "chunk_count": 8,
+  "intermediate_reduce_levels": 0,
+  "all_source_chunks_represented": true,
+  "contributing_source_chunk_ids": [
+    "chunk_0001",
+    "chunk_0002",
+    "chunk_0003",
+    "chunk_0004",
+    "chunk_0005",
+    "chunk_0006",
+    "chunk_0007",
+    "chunk_0008"
+  ],
+  "final_reduce_request": {
+    "parent_node_ids": [
+      "map_0001",
+      "map_0002",
+      "map_0003",
+      "map_0004",
+      "map_0005",
+      "map_0006",
+      "map_0007",
+      "map_0008"
+    ],
+    "prompt_token_breakdown": {
+      "formatted_prompt_tokens": 1857,
+      "system_raw_tokens": 107,
+      "user_raw_tokens": 1737,
+      "template_and_special_overhead_tokens": 13,
+      "think": false
+    },
+    "context_budget_check": {
+      "fits": true,
+      "formatted_prompt_tokens": 1857,
+      "reserved_output_tokens": 1536,
+      "total_required_tokens": 3393,
+      "configured_num_ctx": 4096,
+      "model_max_context_length": 262144,
+      "remaining_headroom_tokens": 703,
+      "utilization_ratio": 0.8284
+    },
+    "response": {
+      "ok": true,
+      "status": "completed",
+      "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+      "content": "Fyodor Pavlovitch Karamazov, a man of apparent vulgarity and moral decay, is revealed not merely as a brute of indulgence but as a figure of profound, unacknowledged emotional complexity. His first marriage to Adela\u00efda Ivanovna, an elopement marked by mutual contempt, ends in her flight with a divinity student, leaving their son Mitya (Dmitri) in his care. Fyodor, instead of nurturing his son, indulges in orgies and drunkenness, publicly exaggerating sorrow to perform the role of a broken husband. When he learns of her death\u2014either from typhus or starvation\u2014he reacts with contradictory emotions: some say he rejoices, others that he weeps like a child. This duality suggests a deep, unexpressed humanity beneath his outward senselessness. His second marriage to Sofya Ivanovna, a meek sixteen-year-old orphan, is equally troubling: Fyodor exploits her innocence, hosting orgies in her presence, leading to her nervous breakdown and loss of reason. After her death, the general\u2019s widow, enraged by the insult, slaps Fyodor and takes the children\u2014Ivan and Alexey\u2014into her care, a moment Fyodor proudly shares, while the widow declares, \u201cIt serves her right,\u201d and Grigory, her loyal servant, bows in silent devotion. These acts reveal not only Fyodor\u2019s cruelty but also his obsession with performance and public image, masking a deeper fear of moral accountability.\n\nThe children are shaped by this environment. Mitya, neglected and abandoned during his formative years, grows up believing he inherits property, leading to a turbulent youth marked by military service, duels, and debt. Upon returning to settle with his father, he discovers the estate is empty and that he has no rightful claim\u2014only irregular payments. This revelation shatters his sense of identity and fuels a deep resentment, setting the stage for a tragic confrontation with his father. Ivan, the elder son, shows early intellectual brilliance and leaves home at thirteen to study under a renowned teacher. His sharp, original writings\u2014especially a controversial article on ecclesiastical courts\u2014draw public attention and lead to an unexpected visit to his father\u2019s home, where a strained but genuine bond forms between him and Fyodor. Ivan also mediates between his father and brother Dmitri. Alexey, the youngest, joins the family and, after a year at the monastery, appears willing to remain cloistered\u2014a detail that introduces a central mystery: the nature of his spiritual calling and his potential divergence from the family\u2019s path.\n\nAlyosha, the youngest son, emerges as a deeply compassionate and introspective figure. His childhood memory of his mother sobbing before a holy image shapes his emotional and spiritual life. Though modest and chaste, he is mocked by peers yet earns their compassion. He lives simply, shows no concern for money, and is believed to be self-sufficient. After leaving school, he visits his father not to discuss studies but to seek his mother\u2019s tomb, indicating a spiritual yearning that transcends rational explanation. When Fyodor returns to town aged and morally decayed, running taverns and drinking heavily, Alyosha\u2019s visit to his mother\u2019s grave\u2014Grigory\u2019s modest tombstone\u2014sparks a shift in Fyodor. In a drunken, sentimental outburst, Fyodor confesses guilt and fear of damnation, imagining hell without a ceiling and questioning the existence of hooks to drag souls down. He expresses a fragile hope that Alyosha, as a monk, will pray for him, claiming he is the only one who has not condemned him. This moment reveals both his wickedness and a hidden vulnerability, suggesting a man capable of remorse, even if only in fleeting, uncontrolled bursts.\n\nAlyosha, now nineteen, is deeply sincere and spiritually driven. Though he did not complete his studies, he is not intellectually deficient but a realist who, through reflection, comes to believe in God and immortality, desiring a life of complete self-sacrifice. Influenced by memories of childhood and the monastery, he seeks spiritual guidance under Elder Zossima, a sixty-five-year-old former officer with profound spiritual insight. Zossima, known for his intuitive understanding of human suffering, offers counsel to countless confidants, embodying the revered yet controversial role of the monastic elder. Alyosha is deeply moved by Zossima\u2019s gentle presence, believing him to be a custodian of divine truth and a harbinger of a future united in holiness. However, when a gathering is proposed in Zossima\u2019s cell under false pretenses\u2014intended to resolve family discord between Dmitri and Fyodor\u2014Alyosha fears it will be disrespectful, especially from Ivan and Mi\u00fcsov. He urges Dmitri to remain respectful, but Dmitri doubts the meeting\u2019s sincerity and warns against being provoked by \u201cvileness,\u201d leaving Alyosha unsettled. This tension reflects the unresolved conflict between familial pride, spiritual aspiration, and the possibility of reconciliation\u2014each character caught in a web of inherited trauma, unspoken guilt, and the fragile hope of redemption.",
+      "thinking": "",
+      "done": true,
+      "done_reason": "stop",
+      "prompt_eval_count": 1857,
+      "prompt_eval_duration_ns": 1938432000,
+      "eval_count": 1073,
+      "eval_duration_ns": 108970643000,
+      "load_duration_ns": 6083040,
+      "total_duration_ns": 111609380178,
+      "cached_tokens": null,
+      "prompt_tokens_per_sec": 957.9908,
+      "eval_tokens_per_sec": 9.8467,
+      "error": null,
+      "warnings": [],
+      "raw_response": {
+        "model": "qwen3:4b-instruct-2507-q4_K_M",
+        "created_at": "2026-12-11T21:41:03.685348195Z",
+        "message": {
+          "role": "assistant",
+          "content": "Fyodor Pavlovitch Karamazov, a man of apparent vulgarity and moral decay, is revealed not merely as a brute of indulgence but as a figure of profound, unacknowledged emotional complexity. His first marriage to Adela\u00efda Ivanovna, an elopement marked by mutual contempt, ends in her flight with a divinity student, leaving their son Mitya (Dmitri) in his care. Fyodor, instead of nurturing his son, indulges in orgies and drunkenness, publicly exaggerating sorrow to perform the role of a broken husband. When he learns of her death\u2014either from typhus or starvation\u2014he reacts with contradictory emotions: some say he rejoices, others that he weeps like a child. This duality suggests a deep, unexpressed humanity beneath his outward senselessness. His second marriage to Sofya Ivanovna, a meek sixteen-year-old orphan, is equally troubling: Fyodor exploits her innocence, hosting orgies in her presence, leading to her nervous breakdown and loss of reason. After her death, the general\u2019s widow, enraged by the insult, slaps Fyodor and takes the children\u2014Ivan and Alexey\u2014into her care, a moment Fyodor proudly shares, while the widow declares, \u201cIt serves her right,\u201d and Grigory, her loyal servant, bows in silent devotion. These acts reveal not only Fyodor\u2019s cruelty but also his obsession with performance and public image, masking a deeper fear of moral accountability.\n\nThe children are shaped by this environment. Mitya, neglected and abandoned during his formative years, grows up believing he inherits property, leading to a turbulent youth marked by military service, duels, and debt. Upon returning to settle with his father, he discovers the estate is empty and that he has no rightful claim\u2014only irregular payments. This revelation shatters his sense of identity and fuels a deep resentment, setting the stage for a tragic confrontation with his father. Ivan, the elder son, shows early intellectual brilliance and leaves home at thirteen to study under a renowned teacher. His sharp, original writings\u2014especially a controversial article on ecclesiastical courts\u2014draw public attention and lead to an unexpected visit to his father\u2019s home, where a strained but genuine bond forms between him and Fyodor. Ivan also mediates between his father and brother Dmitri. Alexey, the youngest, joins the family and, after a year at the monastery, appears willing to remain cloistered\u2014a detail that introduces a central mystery: the nature of his spiritual calling and his potential divergence from the family\u2019s path.\n\nAlyosha, the youngest son, emerges as a deeply compassionate and introspective figure. His childhood memory of his mother sobbing before a holy image shapes his emotional and spiritual life. Though modest and chaste, he is mocked by peers yet earns their compassion. He lives simply, shows no concern for money, and is believed to be self-sufficient. After leaving school, he visits his father not to discuss studies but to seek his mother\u2019s tomb, indicating a spiritual yearning that transcends rational explanation. When Fyodor returns to town aged and morally decayed, running taverns and drinking heavily, Alyosha\u2019s visit to his mother\u2019s grave\u2014Grigory\u2019s modest tombstone\u2014sparks a shift in Fyodor. In a drunken, sentimental outburst, Fyodor confesses guilt and fear of damnation, imagining hell without a ceiling and questioning the existence of hooks to drag souls down. He expresses a fragile hope that Alyosha, as a monk, will pray for him, claiming he is the only one who has not condemned him. This moment reveals both his wickedness and a hidden vulnerability, suggesting a man capable of remorse, even if only in fleeting, uncontrolled bursts.\n\nAlyosha, now nineteen, is deeply sincere and spiritually driven. Though he did not complete his studies, he is not intellectually deficient but a realist who, through reflection, comes to believe in God and immortality, desiring a life of complete self-sacrifice. Influenced by memories of childhood and the monastery, he seeks spiritual guidance under Elder Zossima, a sixty-five-year-old former officer with profound spiritual insight. Zossima, known for his intuitive understanding of human suffering, offers counsel to countless confidants, embodying the revered yet controversial role of the monastic elder. Alyosha is deeply moved by Zossima\u2019s gentle presence, believing him to be a custodian of divine truth and a harbinger of a future united in holiness. However, when a gathering is proposed in Zossima\u2019s cell under false pretenses\u2014intended to resolve family discord between Dmitri and Fyodor\u2014Alyosha fears it will be disrespectful, especially from Ivan and Mi\u00fcsov. He urges Dmitri to remain respectful, but Dmitri doubts the meeting\u2019s sincerity and warns against being provoked by \u201cvileness,\u201d leaving Alyosha unsettled. This tension reflects the unresolved conflict between familial pride, spiritual aspiration, and the possibility of reconciliation\u2014each character caught in a web of inherited trauma, unspoken guilt, and the fragile hope of redemption."
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 111609380178,
+        "load_duration": 6083040,
+        "prompt_eval_count": 1857,
+        "prompt_eval_cached_count": 11,
+        "prompt_eval_duration": 1938432000,
+        "eval_count": 1073,
+        "eval_duration": 108970643000
+      }
+    },
+    "resource_snapshot": {
+      "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+      "ollama_ps": {
+        "name": "qwen3:4b-instruct-2507-q4_K_M",
+        "size_bytes": 3211968909,
+        "size_vram_bytes": 2345297510,
+        "loaded_context_length": 4096
+      },
+      "gpu": {
+        "available": true,
+        "gpus": [
+          {
+            "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+            "driver_version": "617.14",
+            "memory_total_mib": 4096,
+            "memory_used_mib": 2351,
+            "memory_free_mib": 1615
+          }
+        ]
+      },
+      "system_memory": {
+        "mem_total_gib": 11.68,
+        "mem_available_gib": 6.2,
+        "swap_total_gib": 4.0
+      }
+    }
+  },
+  "final_summary": {
+    "text": "Fyodor Pavlovitch Karamazov, a man of apparent vulgarity and moral decay, is revealed not merely as a brute of indulgence but as a figure of profound, unacknowledged emotional complexity. His first marriage to Adela\u00efda Ivanovna, an elopement marked by mutual contempt, ends in her flight with a divinity student, leaving their son Mitya (Dmitri) in his care. Fyodor, instead of nurturing his son, indulges in orgies and drunkenness, publicly exaggerating sorrow to perform the role of a broken husband. When he learns of her death\u2014either from typhus or starvation\u2014he reacts with contradictory emotions: some say he rejoices, others that he weeps like a child. This duality suggests a deep, unexpressed humanity beneath his outward senselessness. His second marriage to Sofya Ivanovna, a meek sixteen-year-old orphan, is equally troubling: Fyodor exploits her innocence, hosting orgies in her presence, leading to her nervous breakdown and loss of reason. After her death, the general\u2019s widow, enraged by the insult, slaps Fyodor and takes the children\u2014Ivan and Alexey\u2014into her care, a moment Fyodor proudly shares, while the widow declares, \u201cIt serves her right,\u201d and Grigory, her loyal servant, bows in silent devotion. These acts reveal not only Fyodor\u2019s cruelty but also his obsession with performance and public image, masking a deeper fear of moral accountability.\n\nThe children are shaped by this environment. Mitya, neglected and abandoned during his formative years, grows up believing he inherits property, leading to a turbulent youth marked by military service, duels, and debt. Upon returning to settle with his father, he discovers the estate is empty and that he has no rightful claim\u2014only irregular payments. This revelation shatters his sense of identity and fuels a deep resentment, setting the stage for a tragic confrontation with his father. Ivan, the elder son, shows early intellectual brilliance and leaves home at thirteen to study under a renowned teacher. His sharp, original writings\u2014especially a controversial article on ecclesiastical courts\u2014draw public attention and lead to an unexpected visit to his father\u2019s home, where a strained but genuine bond forms between him and Fyodor. Ivan also mediates between his father and brother Dmitri. Alexey, the youngest, joins the family and, after a year at the monastery, appears willing to remain cloistered\u2014a detail that introduces a central mystery: the nature of his spiritual calling and his potential divergence from the family\u2019s path.\n\nAlyosha, the youngest son, emerges as a deeply compassionate and introspective figure. His childhood memory of his mother sobbing before a holy image shapes his emotional and spiritual life. Though modest and chaste, he is mocked by peers yet earns their compassion. He lives simply, shows no concern for money, and is believed to be self-sufficient. After leaving school, he visits his father not to discuss studies but to seek his mother\u2019s tomb, indicating a spiritual yearning that transcends rational explanation. When Fyodor returns to town aged and morally decayed, running taverns and drinking heavily, Alyosha\u2019s visit to his mother\u2019s grave\u2014Grigory\u2019s modest tombstone\u2014sparks a shift in Fyodor. In a drunken, sentimental outburst, Fyodor confesses guilt and fear of damnation, imagining hell without a ceiling and questioning the existence of hooks to drag souls down. He expresses a fragile hope that Alyosha, as a monk, will pray for him, claiming he is the only one who has not condemned him. This moment reveals both his wickedness and a hidden vulnerability, suggesting a man capable of remorse, even if only in fleeting, uncontrolled bursts.\n\nAlyosha, now nineteen, is deeply sincere and spiritually driven. Though he did not complete his studies, he is not intellectually deficient but a realist who, through reflection, comes to believe in God and immortality, desiring a life of complete self-sacrifice. Influenced by memories of childhood and the monastery, he seeks spiritual guidance under Elder Zossima, a sixty-five-year-old former officer with profound spiritual insight. Zossima, known for his intuitive understanding of human suffering, offers counsel to countless confidants, embodying the revered yet controversial role of the monastic elder. Alyosha is deeply moved by Zossima\u2019s gentle presence, believing him to be a custodian of divine truth and a harbinger of a future united in holiness. However, when a gathering is proposed in Zossima\u2019s cell under false pretenses\u2014intended to resolve family discord between Dmitri and Fyodor\u2014Alyosha fears it will be disrespectful, especially from Ivan and Mi\u00fcsov. He urges Dmitri to remain respectful, but Dmitri doubts the meeting\u2019s sincerity and warns against being provoked by \u201cvileness,\u201d leaving Alyosha unsettled. This tension reflects the unresolved conflict between familial pride, spiritual aspiration, and the possibility of reconciliation\u2014each character caught in a web of inherited trauma, unspoken guilt, and the fragile hope of redemption.",
+    "token_count": 1071,
+    "word_count": 766
+  },
+  "totals": {
+    "total_llm_requests": 9,
+    "map_requests": 8,
+    "intermediate_reduce_requests": 0,
+    "final_reduce_requests": 1,
+    "total_prompt_eval_tokens": 19957,
+    "total_generated_tokens": 2643,
+    "total_duration_seconds": 295.462
+  }
+}

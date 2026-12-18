@@ -1,0 +1,311 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at_utc": "2026-12-11T11:29:50.066119+00:00",
+  "models_share_identical_gguf_vocab_and_merges": false,
+  "note_on_chat_templates": "Qwen3 8B and Qwen3 4B Instruct share identical GGUF vocabulary/merges (151,936 tokens) with different chat templates (21 vs. 13 overhead tokens), whereas granite4.2:8b-q4_K_M uses a distinct Granite GGUF BPE tokenizer (100,352 tokens, granite-docling GPT-2 pre-tokenizer) and a Granite Jinja2 template (15 overhead tokens with think=false).",
+  "models": {
+    "qwen3:8b-q4_K_M": {
+      "provenance": {
+        "model_tag": "qwen3:8b-q4_K_M",
+        "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+        "ggml_model": "gpt2",
+        "ggml_pre": "qwen2",
+        "vocab_size": 151936,
+        "merges_count": 151387,
+        "non_normal_token_count": 293,
+        "add_bos_token": false,
+        "bos_token_id": 151643,
+        "eos_token_id": 151645,
+        "tokens_sha256": "0e3a5cda2f66c97f79d3d171b24a97990726063c9bddcad3aabb90ef40a48126",
+        "merges_sha256": "bbeef245f0b03a9613753068e5799c2496290005594c68f09eed68feedbe6d1f",
+        "token_types_sha256": "f6e8464e89bab5432f62051071efed442dafaa21c551aa8157667cbfb99462e9",
+        "reported_max_context_length": 40960,
+        "implementation": "pure_python_gguf_bpe_qwen2"
+      },
+      "special_token_policy": {
+        "raw_document": "allow_special_tokens=False; add_bos follows GGUF add_bos_token (False)",
+        "formatted_request": "allow_special_tokens=True; model chat template control tokens encoded as single special IDs"
+      },
+      "context_window_parameters": {
+        "model_reported_max_context": 40960,
+        "ollama_default_context": null,
+        "ollama_default_context_note": "OLLAMA_CONTEXT_LENGTH is not set in the local shell and model parameters do not declare a static num_ctx override; explicit num_ctx=4096 is always passed.",
+        "provisional_configured_num_ctx": 4096
+      },
+      "documents": {
+        "clean_full_book": {
+          "path": "data/documents/the_brothers_karamazov_clean.txt",
+          "raw_document_tokens": 487754,
+          "context_analysis": {
+            "document_tokens": 487754,
+            "configured_num_ctx": 4096,
+            "model_max_context_length": 40960,
+            "exceeds_configured_ctx": true,
+            "exceeds_model_max_ctx": true,
+            "ratio_to_configured_ctx": 119.0806,
+            "ratio_to_model_max_ctx": 11.9081
+          }
+        },
+        "pilot_book1": {
+          "path": "data/documents/the_brothers_karamazov_book1.txt",
+          "raw_document_tokens": 16666,
+          "context_analysis": {
+            "document_tokens": 16666,
+            "configured_num_ctx": 4096,
+            "model_max_context_length": 40960,
+            "exceeds_configured_ctx": true,
+            "exceeds_model_max_ctx": false,
+            "ratio_to_configured_ctx": 4.0688,
+            "ratio_to_model_max_ctx": 0.4069
+          }
+        }
+      },
+      "ollama_cross_check": {
+        "all_exact_matches": true,
+        "cases": [
+          {
+            "case_id": "short_ascii",
+            "predicted_formatted_prompt_tokens": 52,
+            "predicted_system_raw_tokens": 4,
+            "predicted_user_raw_tokens": 27,
+            "predicted_template_overhead_tokens": 21,
+            "ollama_prompt_eval_count": 52,
+            "ollama_cached_tokens": null,
+            "token_count_difference": 0,
+            "exact_match": true,
+            "status": "truncated_by_num_predict",
+            "error": null
+          },
+          {
+            "case_id": "unicode_punctuation_newlines",
+            "predicted_formatted_prompt_tokens": 66,
+            "predicted_system_raw_tokens": 5,
+            "predicted_user_raw_tokens": 40,
+            "predicted_template_overhead_tokens": 21,
+            "ollama_prompt_eval_count": 66,
+            "ollama_cached_tokens": null,
+            "token_count_difference": 0,
+            "exact_match": true,
+            "status": "truncated_by_num_predict",
+            "error": null
+          },
+          {
+            "case_id": "medium_prose",
+            "predicted_formatted_prompt_tokens": 191,
+            "predicted_system_raw_tokens": 71,
+            "predicted_user_raw_tokens": 99,
+            "predicted_template_overhead_tokens": 21,
+            "ollama_prompt_eval_count": 191,
+            "ollama_cached_tokens": null,
+            "token_count_difference": 0,
+            "exact_match": true,
+            "status": "truncated_by_num_predict",
+            "error": null
+          }
+        ]
+      }
+    },
+    "qwen3:4b-instruct-2507-q4_K_M": {
+      "provenance": {
+        "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+        "model_digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+        "ggml_model": "gpt2",
+        "ggml_pre": "qwen2",
+        "vocab_size": 151936,
+        "merges_count": 151387,
+        "non_normal_token_count": 293,
+        "add_bos_token": false,
+        "bos_token_id": 151643,
+        "eos_token_id": 151645,
+        "tokens_sha256": "0e3a5cda2f66c97f79d3d171b24a97990726063c9bddcad3aabb90ef40a48126",
+        "merges_sha256": "bbeef245f0b03a9613753068e5799c2496290005594c68f09eed68feedbe6d1f",
+        "token_types_sha256": "f6e8464e89bab5432f62051071efed442dafaa21c551aa8157667cbfb99462e9",
+        "reported_max_context_length": 262144,
+        "implementation": "pure_python_gguf_bpe_qwen2"
+      },
+      "special_token_policy": {
+        "raw_document": "allow_special_tokens=False; add_bos follows GGUF add_bos_token (False)",
+        "formatted_request": "allow_special_tokens=True; model chat template control tokens encoded as single special IDs"
+      },
+      "context_window_parameters": {
+        "model_reported_max_context": 262144,
+        "ollama_default_context": null,
+        "ollama_default_context_note": "OLLAMA_CONTEXT_LENGTH is not set in the local shell and model parameters do not declare a static num_ctx override; explicit num_ctx=4096 is always passed.",
+        "provisional_configured_num_ctx": 4096
+      },
+      "documents": {
+        "clean_full_book": {
+          "path": "data/documents/the_brothers_karamazov_clean.txt",
+          "raw_document_tokens": 487754,
+          "context_analysis": {
+            "document_tokens": 487754,
+            "configured_num_ctx": 4096,
+            "model_max_context_length": 262144,
+            "exceeds_configured_ctx": true,
+            "exceeds_model_max_ctx": true,
+            "ratio_to_configured_ctx": 119.0806,
+            "ratio_to_model_max_ctx": 1.8606
+          }
+        },
+        "pilot_book1": {
+          "path": "data/documents/the_brothers_karamazov_book1.txt",
+          "raw_document_tokens": 16666,
+          "context_analysis": {
+            "document_tokens": 16666,
+            "configured_num_ctx": 4096,
+            "model_max_context_length": 262144,
+            "exceeds_configured_ctx": true,
+            "exceeds_model_max_ctx": false,
+            "ratio_to_configured_ctx": 4.0688,
+            "ratio_to_model_max_ctx": 0.0636
+          }
+        }
+      },
+      "ollama_cross_check": {
+        "all_exact_matches": true,
+        "cases": [
+          {
+            "case_id": "short_ascii",
+            "predicted_formatted_prompt_tokens": 44,
+            "predicted_system_raw_tokens": 4,
+            "predicted_user_raw_tokens": 27,
+            "predicted_template_overhead_tokens": 13,
+            "ollama_prompt_eval_count": 44,
+            "ollama_cached_tokens": null,
+            "token_count_difference": 0,
+            "exact_match": true,
+            "status": "truncated_by_num_predict",
+            "error": null
+          },
+          {
+            "case_id": "unicode_punctuation_newlines",
+            "predicted_formatted_prompt_tokens": 58,
+            "predicted_system_raw_tokens": 5,
+            "predicted_user_raw_tokens": 40,
+            "predicted_template_overhead_tokens": 13,
+            "ollama_prompt_eval_count": 58,
+            "ollama_cached_tokens": null,
+            "token_count_difference": 0,
+            "exact_match": true,
+            "status": "truncated_by_num_predict",
+            "error": null
+          },
+          {
+            "case_id": "medium_prose",
+            "predicted_formatted_prompt_tokens": 183,
+            "predicted_system_raw_tokens": 71,
+            "predicted_user_raw_tokens": 99,
+            "predicted_template_overhead_tokens": 13,
+            "ollama_prompt_eval_count": 183,
+            "ollama_cached_tokens": null,
+            "token_count_difference": 0,
+            "exact_match": true,
+            "status": "truncated_by_num_predict",
+            "error": null
+          }
+        ]
+      }
+    },
+    "granite4.2:8b-q4_K_M": {
+      "provenance": {
+        "model_tag": "granite4.2:8b-q4_K_M",
+        "model_digest": "f586c02fdecdf151b656207c339aa003997345774a41768bac1fd6d2fb85913b",
+        "ggml_model": "gpt2",
+        "ggml_pre": "granite-docling",
+        "vocab_size": 100352,
+        "merges_count": 100000,
+        "non_normal_token_count": 96,
+        "add_bos_token": false,
+        "bos_token_id": 100283,
+        "eos_token_id": 100257,
+        "tokens_sha256": "541e9e6156873d867b0b74472d3d9dd28427d2198936eac16b7a12c11e246dd6",
+        "merges_sha256": "e1f229c309fdbf445c057a66f5e92f32ad9d9c53536bdb49de867906448141ff",
+        "token_types_sha256": "1b7f0c4384643ec3547da919c69d2101e4884ecf813be2c902ba22431db7d9bd",
+        "reported_max_context_length": 131072,
+        "implementation": "pure_python_gguf_bpe_granite-docling"
+      },
+      "special_token_policy": {
+        "raw_document": "allow_special_tokens=False; add_bos follows GGUF add_bos_token (False)",
+        "formatted_request": "allow_special_tokens=True; model chat template control tokens encoded as single special IDs"
+      },
+      "context_window_parameters": {
+        "model_reported_max_context": 131072,
+        "ollama_default_context": null,
+        "ollama_default_context_note": "OLLAMA_CONTEXT_LENGTH is not set in the local shell and model parameters do not declare a static num_ctx override; explicit num_ctx=4096 is always passed.",
+        "provisional_configured_num_ctx": 4096
+      },
+      "documents": {
+        "clean_full_book": {
+          "path": "data/documents/the_brothers_karamazov_clean.txt",
+          "raw_document_tokens": 514781,
+          "context_analysis": {
+            "document_tokens": 514781,
+            "configured_num_ctx": 4096,
+            "model_max_context_length": 131072,
+            "exceeds_configured_ctx": true,
+            "exceeds_model_max_ctx": true,
+            "ratio_to_configured_ctx": 125.679,
+            "ratio_to_model_max_ctx": 3.9275
+          }
+        },
+        "pilot_book1": {
+          "path": "data/documents/the_brothers_karamazov_book1.txt",
+          "raw_document_tokens": 17068,
+          "context_analysis": {
+            "document_tokens": 17068,
+            "configured_num_ctx": 4096,
+            "model_max_context_length": 131072,
+            "exceeds_configured_ctx": true,
+            "exceeds_model_max_ctx": false,
+            "ratio_to_configured_ctx": 4.167,
+            "ratio_to_model_max_ctx": 0.1302
+          }
+        }
+      },
+      "ollama_cross_check": {
+        "all_exact_matches": true,
+        "cases": [
+          {
+            "case_id": "short_ascii",
+            "predicted_formatted_prompt_tokens": 46,
+            "predicted_system_raw_tokens": 4,
+            "predicted_user_raw_tokens": 27,
+            "predicted_template_overhead_tokens": 15,
+            "ollama_prompt_eval_count": 46,
+            "ollama_cached_tokens": null,
+            "token_count_difference": 0,
+            "exact_match": true,
+            "status": "truncated_by_num_predict",
+            "error": null
+          },
+          {
+            "case_id": "unicode_punctuation_newlines",
+            "predicted_formatted_prompt_tokens": 62,
+            "predicted_system_raw_tokens": 5,
+            "predicted_user_raw_tokens": 42,
+            "predicted_template_overhead_tokens": 15,
+            "ollama_prompt_eval_count": 62,
+            "ollama_cached_tokens": null,
+            "token_count_difference": 0,
+            "exact_match": true,
+            "status": "truncated_by_num_predict",
+            "error": null
+          },
+          {
+            "case_id": "medium_prose",
+            "predicted_formatted_prompt_tokens": 180,
+            "predicted_system_raw_tokens": 67,
+            "predicted_user_raw_tokens": 98,
+            "predicted_template_overhead_tokens": 15,
+            "ollama_prompt_eval_count": 180,
+            "ollama_cached_tokens": null,
+            "token_count_difference": 0,
+            "exact_match": true,
+            "status": "truncated_by_num_predict",
+            "error": null
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.0.0",
+  "evaluated_at_utc": "2026-12-13T09:45:14.902189+00:00",
+  "dataset_name": "full_book",
+  "reference_metadata": {
+    "path": "data/references/the_brothers_karamazov_summary.txt",
+    "sha256": "b74560146af0c0f5f0973c2432134919f25886a45a851f4bef3b04b8098b26f6",
+    "word_count": 1598,
+    "note": "Reference text intentionally excluded from public report artifacts."
+  },
+  "frozen_summaries_manifest": "experiments/phase5_full_book_frozen_summaries.json",
+  "rouge_config": {
+    "library": "rouge-score",
+    "library_version": "0.1.2",
+    "metrics": [
+      "rouge1",
+      "rouge2",
+      "rougeL"
+    ],
+    "rouge_l_variant": "standard_rougeL_not_rougeLsum",
+    "use_stemmer": true,
+    "normalization_and_tokenization": "rouge_score default tokenizer: lowercase, non-alphanumeric stripped, Porter stemming enabled",
+    "aggregation": "single_summary_direct_no_bootstrap"
+  },
+  "notes": {},
+  "results": [
+    {
+      "method": "A_full_book_baseline",
+      "experiment_id": "exp_baseline_full_book_ctx4096_20261211T223130Z_6295f70f",
+      "experiment_dir": "experiments/exp_baseline_full_book_ctx4096_20261211T223130Z_6295f70f",
+      "dataset_name": "full_book",
+      "source_sha256": "048b6378a9bc099d87329a10b38b1066c3d211188ebb62821b647f045a04aac5",
+      "completed_at_utc": "2026-12-11T22:33:29.761279+00:00",
+      "status": "completed",
+      "source_coverage_percent": 0.4787,
+      "source_tokens_supplied": 2335,
+      "total_source_tokens": 487754,
+      "chunk_count": 1,
+      "map_requests": 0,
+      "intermediate_reduce_requests": 0,
+      "final_requests": 1,
+      "reduction_depth": 0,
+      "total_prompt_eval_tokens": 2512,
+      "total_generated_tokens": 1215,
+      "generation_duration_seconds": 92.046,
+      "total_duration_seconds": 114.121,
+      "output_truncation_count": 0,
+      "final_summary_word_count": 912,
+      "final_summary_token_count": 1214,
+      "final_summary_sha256": "96deba4635b3cf091dad3b82c0afae64766b8e4735dec7d386dc553bc574c0a3",
+      "reference_word_count": 1598,
+      "length_ratio_cand_to_ref": 0.5707,
+      "rouge": {
+        "rouge1": {
+          "precision": 0.515658,
+          "recall": 0.303067,
+          "f1": 0.381762
+        },
+        "rouge2": {
+          "precision": 0.07837,
+          "recall": 0.046041,
+          "f1": 0.058005
+        },
+        "rougeL": {
+          "precision": 0.182672,
+          "recall": 0.107362,
+          "f1": 0.13524
+        }
+      }
+    },
+    {
+      "method": "B_full_book_1024_balanced",
+      "experiment_id": "exp_full_book_c1024_o0_20261212T164157Z_2c19c3ed",
+      "experiment_dir": "experiments/exp_full_book_c1024_o0_20261212T164157Z_2c19c3ed",
+      "dataset_name": "full_book",
+      "source_sha256": "048b6378a9bc099d87329a10b38b1066c3d211188ebb62821b647f045a04aac5",
+      "completed_at_utc": "2026-12-13T09:45:13.809736+00:00",
+      "status": "completed",
+      "source_coverage_percent": 100.0,
+      "source_tokens_supplied": 487754,
+      "total_source_tokens": 487754,
+      "chunk_count": 566,
+      "map_requests": 566,
+      "intermediate_reduce_requests": 39,
+      "final_requests": 1,
+      "reduction_depth": 3,
+      "total_prompt_eval_tokens": 716401,
+      "total_generated_tokens": 112337,
+      "generation_duration_seconds": 5569.638,
+      "total_duration_seconds": 6392.495,
+      "output_truncation_count": 0,
+      "final_summary_word_count": 806,
+      "final_summary_token_count": 1120,
+      "final_summary_sha256": "6630b32d030f63a2d2c411727b2eeed73e2923220ed40780f620f2ea1e950004",
+      "reference_word_count": 1598,
+      "length_ratio_cand_to_ref": 0.5044,
+      "rouge": {
+        "rouge1": {
+          "precision": 0.532934,
+          "recall": 0.273006,
+          "f1": 0.361055
+        },
+        "rouge2": {
+          "precision": 0.092326,
+          "recall": 0.047268,
+          "f1": 0.062525
+        },
+        "rougeL": {
+          "precision": 0.210778,
+          "recall": 0.107975,
+          "f1": 0.142799
+        }
+      }
+    },
+    {
+      "method": "C_full_book_2560_balanced",
+      "experiment_id": "exp_full_book_c2560_o0_20261212T152141Z_5c6c83fe",
+      "experiment_dir": "experiments/exp_full_book_c2560_o0_20261212T152141Z_5c6c83fe",
+      "dataset_name": "full_book",
+      "source_sha256": "048b6378a9bc099d87329a10b38b1066c3d211188ebb62821b647f045a04aac5",
+      "completed_at_utc": "2026-12-12T16:41:55.748790+00:00",
+      "status": "completed",
+      "source_coverage_percent": 100.0,
+      "source_tokens_supplied": 487754,
+      "total_source_tokens": 487754,
+      "chunk_count": 246,
+      "map_requests": 246,
+      "intermediate_reduce_requests": 19,
+      "final_requests": 1,
+      "reduction_depth": 2,
+      "total_prompt_eval_tokens": 592171,
+      "total_generated_tokens": 54097,
+      "generation_duration_seconds": 3098.906,
+      "total_duration_seconds": 3770.936,
+      "output_truncation_count": 0,
+      "final_summary_word_count": 782,
+      "final_summary_token_count": 1100,
+      "final_summary_sha256": "e013f9f8b53983629bec3261b4c6e7dbf69d7e0fea7f86a21609531ee82c966f",
+      "reference_word_count": 1598,
+      "length_ratio_cand_to_ref": 0.4894,
+      "rouge": {
+        "rouge1": {
+          "precision": 0.568293,
+          "recall": 0.28589,
+          "f1": 0.380408
+        },
+        "rouge2": {
+          "precision": 0.100122,
+          "recall": 0.050338,
+          "f1": 0.066993
+        },
+        "rougeL": {
+          "precision": 0.212195,
+          "recall": 0.106748,
+          "f1": 0.142041
+        }
+      }
+    }
+  ]
+}

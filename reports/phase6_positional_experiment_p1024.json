@@ -1,0 +1,1010 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at_utc": "2026-12-13T13:27:01.984481+00:00",
+  "experiment_artifact": "experiments/exp_positional_latin5_2c19c3ed_L2_p1024.json",
+  "source_experiment_dir": "experiments/exp_full_book_c1024_o0_20261212T164157Z_2c19c3ed",
+  "config": {
+    "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+    "num_ctx": 4096,
+    "temperature": 0.1,
+    "seed": 42,
+    "num_predict": 1024,
+    "think": false,
+    "neutral_slot_labels": true
+  },
+  "probe_exclusivity_check": {
+    "passed": true,
+    "probe_count": 15,
+    "violations": []
+  },
+  "context_budget_validation": [
+    {
+      "permutation_index": 0,
+      "fits": true,
+      "formatted_prompt_tokens": 2697,
+      "reserved_output_tokens": 1024,
+      "total_required_tokens": 3721,
+      "configured_num_ctx": 4096,
+      "model_max_context_length": 262144,
+      "remaining_headroom_tokens": 375,
+      "utilization_ratio": 0.9084
+    },
+    {
+      "permutation_index": 1,
+      "fits": true,
+      "formatted_prompt_tokens": 2697,
+      "reserved_output_tokens": 1024,
+      "total_required_tokens": 3721,
+      "configured_num_ctx": 4096,
+      "model_max_context_length": 262144,
+      "remaining_headroom_tokens": 375,
+      "utilization_ratio": 0.9084
+    },
+    {
+      "permutation_index": 2,
+      "fits": true,
+      "formatted_prompt_tokens": 2697,
+      "reserved_output_tokens": 1024,
+      "total_required_tokens": 3721,
+      "configured_num_ctx": 4096,
+      "model_max_context_length": 262144,
+      "remaining_headroom_tokens": 375,
+      "utilization_ratio": 0.9084
+    },
+    {
+      "permutation_index": 3,
+      "fits": true,
+      "formatted_prompt_tokens": 2697,
+      "reserved_output_tokens": 1024,
+      "total_required_tokens": 3721,
+      "configured_num_ctx": 4096,
+      "model_max_context_length": 262144,
+      "remaining_headroom_tokens": 375,
+      "utilization_ratio": 0.9084
+    },
+    {
+      "permutation_index": 4,
+      "fits": true,
+      "formatted_prompt_tokens": 2697,
+      "reserved_output_tokens": 1024,
+      "total_required_tokens": 3721,
+      "configured_num_ctx": 4096,
+      "model_max_context_length": 262144,
+      "remaining_headroom_tokens": 375,
+      "utilization_ratio": 0.9084
+    }
+  ],
+  "run_metadata": [
+    {
+      "permutation_index": 0,
+      "slot_order": [
+        "reduce_L2_0001",
+        "reduce_L2_0002",
+        "reduce_L2_0003",
+        "reduce_L2_0004",
+        "reduce_L2_0005"
+      ],
+      "done_reason": "stop",
+      "prompt_eval_count": 2697,
+      "eval_count": 790,
+      "total_duration_s": 196.552,
+      "output_word_count": 522
+    },
+    {
+      "permutation_index": 1,
+      "slot_order": [
+        "reduce_L2_0002",
+        "reduce_L2_0003",
+        "reduce_L2_0004",
+        "reduce_L2_0005",
+        "reduce_L2_0001"
+      ],
+      "done_reason": "stop",
+      "prompt_eval_count": 2697,
+      "eval_count": 688,
+      "total_duration_s": 144.652,
+      "output_word_count": 438
+    },
+    {
+      "permutation_index": 2,
+      "slot_order": [
+        "reduce_L2_0003",
+        "reduce_L2_0004",
+        "reduce_L2_0005",
+        "reduce_L2_0001",
+        "reduce_L2_0002"
+      ],
+      "done_reason": "stop",
+      "prompt_eval_count": 2697,
+      "eval_count": 574,
+      "total_duration_s": 85.203,
+      "output_word_count": 396
+    },
+    {
+      "permutation_index": 3,
+      "slot_order": [
+        "reduce_L2_0004",
+        "reduce_L2_0005",
+        "reduce_L2_0001",
+        "reduce_L2_0002",
+        "reduce_L2_0003"
+      ],
+      "done_reason": "stop",
+      "prompt_eval_count": 2697,
+      "eval_count": 641,
+      "total_duration_s": 86.177,
+      "output_word_count": 410
+    },
+    {
+      "permutation_index": 4,
+      "slot_order": [
+        "reduce_L2_0005",
+        "reduce_L2_0001",
+        "reduce_L2_0002",
+        "reduce_L2_0003",
+        "reduce_L2_0004"
+      ],
+      "done_reason": "stop",
+      "prompt_eval_count": 2697,
+      "eval_count": 480,
+      "total_duration_s": 81.095,
+      "output_word_count": 314
+    }
+  ],
+  "analysis": {
+    "by_slot": {
+      "slot_1": {
+        "slot": 1,
+        "probes_retained": 14,
+        "probes_total": 15,
+        "probe_retention_percent": 93.33,
+        "mean_exclusive_vocab_recall": 0.6645,
+        "per_summary": {
+          "reduce_L2_0001": "3/3",
+          "reduce_L2_0002": "3/3",
+          "reduce_L2_0003": "3/3",
+          "reduce_L2_0004": "3/3",
+          "reduce_L2_0005": "2/3"
+        }
+      },
+      "slot_2": {
+        "slot": 2,
+        "probes_retained": 6,
+        "probes_total": 15,
+        "probe_retention_percent": 40.0,
+        "mean_exclusive_vocab_recall": 0.2506,
+        "per_summary": {
+          "reduce_L2_0002": "2/3",
+          "reduce_L2_0003": "1/3",
+          "reduce_L2_0004": "1/3",
+          "reduce_L2_0005": "2/3",
+          "reduce_L2_0001": "0/3"
+        }
+      },
+      "slot_3": {
+        "slot": 3,
+        "probes_retained": 4,
+        "probes_total": 15,
+        "probe_retention_percent": 26.67,
+        "mean_exclusive_vocab_recall": 0.1287,
+        "per_summary": {
+          "reduce_L2_0003": "1/3",
+          "reduce_L2_0004": "1/3",
+          "reduce_L2_0005": "2/3",
+          "reduce_L2_0001": "0/3",
+          "reduce_L2_0002": "0/3"
+        }
+      },
+      "slot_4": {
+        "slot": 4,
+        "probes_retained": 2,
+        "probes_total": 15,
+        "probe_retention_percent": 13.33,
+        "mean_exclusive_vocab_recall": 0.084,
+        "per_summary": {
+          "reduce_L2_0004": "0/3",
+          "reduce_L2_0005": "2/3",
+          "reduce_L2_0001": "0/3",
+          "reduce_L2_0002": "0/3",
+          "reduce_L2_0003": "0/3"
+        }
+      },
+      "slot_5": {
+        "slot": 5,
+        "probes_retained": 2,
+        "probes_total": 15,
+        "probe_retention_percent": 13.33,
+        "mean_exclusive_vocab_recall": 0.056,
+        "per_summary": {
+          "reduce_L2_0005": "2/3",
+          "reduce_L2_0001": "0/3",
+          "reduce_L2_0002": "0/3",
+          "reduce_L2_0003": "0/3",
+          "reduce_L2_0004": "0/3"
+        }
+      }
+    },
+    "by_summary": {
+      "reduce_L2_0001": {
+        "source_node": "reduce_L2_0001",
+        "probes_retained": 3,
+        "probes_total": 15,
+        "probe_retention_percent": 20.0,
+        "mean_exclusive_vocab_recall": 0.1467,
+        "per_slot": {
+          "slot_1": "3/3",
+          "slot_5": "0/3",
+          "slot_4": "0/3",
+          "slot_3": "0/3",
+          "slot_2": "0/3"
+        }
+      },
+      "reduce_L2_0002": {
+        "source_node": "reduce_L2_0002",
+        "probes_retained": 5,
+        "probes_total": 15,
+        "probe_retention_percent": 33.33,
+        "mean_exclusive_vocab_recall": 0.2075,
+        "per_slot": {
+          "slot_2": "2/3",
+          "slot_1": "3/3",
+          "slot_5": "0/3",
+          "slot_4": "0/3",
+          "slot_3": "0/3"
+        }
+      },
+      "reduce_L2_0003": {
+        "source_node": "reduce_L2_0003",
+        "probes_retained": 5,
+        "probes_total": 15,
+        "probe_retention_percent": 33.33,
+        "mean_exclusive_vocab_recall": 0.2267,
+        "per_slot": {
+          "slot_3": "1/3",
+          "slot_2": "1/3",
+          "slot_1": "3/3",
+          "slot_5": "0/3",
+          "slot_4": "0/3"
+        }
+      },
+      "reduce_L2_0004": {
+        "source_node": "reduce_L2_0004",
+        "probes_retained": 5,
+        "probes_total": 15,
+        "probe_retention_percent": 33.33,
+        "mean_exclusive_vocab_recall": 0.2132,
+        "per_slot": {
+          "slot_4": "0/3",
+          "slot_3": "1/3",
+          "slot_2": "1/3",
+          "slot_1": "3/3",
+          "slot_5": "0/3"
+        }
+      },
+      "reduce_L2_0005": {
+        "source_node": "reduce_L2_0005",
+        "probes_retained": 10,
+        "probes_total": 15,
+        "probe_retention_percent": 66.67,
+        "mean_exclusive_vocab_recall": 0.3899,
+        "per_slot": {
+          "slot_5": "2/3",
+          "slot_4": "2/3",
+          "slot_3": "2/3",
+          "slot_2": "2/3",
+          "slot_1": "2/3"
+        }
+      }
+    },
+    "edge_vs_middle": {
+      "edge_slots_1_and_5_probe_retention_percent": 53.33,
+      "middle_slots_2_3_4_probe_retention_percent": 26.67,
+      "probe_retention_delta_edge_minus_middle_pp": 26.66,
+      "edge_slots_1_and_5_mean_exclusive_vocab_recall": 0.3603,
+      "middle_slots_2_3_4_mean_exclusive_vocab_recall": 0.1545,
+      "exclusive_vocab_delta_edge_minus_middle": 0.2058
+    },
+    "cells": [
+      {
+        "permutation_index": 0,
+        "slot": 1,
+        "source_node": "reduce_L2_0001",
+        "probes_retained": 3,
+        "probes_total": 3,
+        "probe_retention_rate": 1.0,
+        "probe_details": [
+          {
+            "probe_id": "P1_1",
+            "label": "Adelaida / typhus or starvation",
+            "retained": true
+          },
+          {
+            "probe_id": "P1_2",
+            "label": "Yefim Polenov / Eye-Witness",
+            "retained": true
+          },
+          {
+            "probe_id": "P1_3",
+            "label": "Monk's bow / Sofya Ivanovna",
+            "retained": true
+          }
+        ],
+        "exclusive_vocab_hits": 76,
+        "exclusive_vocab_total": 105,
+        "exclusive_vocab_recall": 0.7238
+      },
+      {
+        "permutation_index": 0,
+        "slot": 2,
+        "source_node": "reduce_L2_0002",
+        "probes_retained": 2,
+        "probes_total": 3,
+        "probe_retention_rate": 0.6667,
+        "probe_details": [
+          {
+            "probe_id": "P2_1",
+            "label": "The Grand Inquisitor",
+            "retained": true
+          },
+          {
+            "probe_id": "P2_2",
+            "label": "Captain Snegiryov / 200 roubles",
+            "retained": true
+          },
+          {
+            "probe_id": "P2_3",
+            "label": "Markel / Holy Week",
+            "retained": false
+          }
+        ],
+        "exclusive_vocab_hits": 22,
+        "exclusive_vocab_total": 80,
+        "exclusive_vocab_recall": 0.275
+      },
+      {
+        "permutation_index": 0,
+        "slot": 3,
+        "source_node": "reduce_L2_0003",
+        "probes_retained": 1,
+        "probes_total": 3,
+        "probe_retention_rate": 0.3333,
+        "probe_details": [
+          {
+            "probe_id": "P3_1",
+            "label": "Cana vision / Zossima foul odor",
+            "retained": false
+          },
+          {
+            "probe_id": "P3_2",
+            "label": "Grushenka's one onion",
+            "retained": false
+          },
+          {
+            "probe_id": "P3_3",
+            "label": "Gold mines / Lyagavy / sells watch",
+            "retained": true
+          }
+        ],
+        "exclusive_vocab_hits": 15,
+        "exclusive_vocab_total": 75,
+        "exclusive_vocab_recall": 0.2
+      },
+      {
+        "permutation_index": 0,
+        "slot": 4,
+        "source_node": "reduce_L2_0004",
+        "probes_retained": 0,
+        "probes_total": 3,
+        "probe_retention_rate": 0.0,
+        "probe_details": [
+          {
+            "probe_id": "P4_1",
+            "label": "Kolya railway accident / Kalganov",
+            "retained": false
+          },
+          {
+            "probe_id": "P4_2",
+            "label": "Lost dog Zhutchka / Perezvon",
+            "retained": false
+          },
+          {
+            "probe_id": "P4_3",
+            "label": "Secret signals / garden room / 1,500 rubles",
+            "retained": false
+          }
+        ],
+        "exclusive_vocab_hits": 8,
+        "exclusive_vocab_total": 106,
+        "exclusive_vocab_recall": 0.0755
+      },
+      {
+        "permutation_index": 0,
+        "slot": 5,
+        "source_node": "reduce_L2_0005",
+        "probes_retained": 2,
+        "probes_total": 3,
+        "probe_retention_rate": 0.6667,
+        "probe_details": [
+          {
+            "probe_id": "P5_1",
+            "label": "Paper-weight / apple tree notes",
+            "retained": false
+          },
+          {
+            "probe_id": "P5_2",
+            "label": "Shabby man on sofa / Smerdyakov hangs himself",
+            "retained": true
+          },
+          {
+            "probe_id": "P5_3",
+            "label": "Fetyukovitch / Ilusha's funeral / hand in hand",
+            "retained": true
+          }
+        ],
+        "exclusive_vocab_hits": 22,
+        "exclusive_vocab_total": 138,
+        "exclusive_vocab_recall": 0.1594
+      },
+      {
+        "permutation_index": 1,
+        "slot": 1,
+        "source_node": "reduce_L2_0002",
+        "probes_retained": 3,
+        "probes_total": 3,
+        "probe_retention_rate": 1.0,
+        "probe_details": [
+          {
+            "probe_id": "P2_1",
+            "label": "The Grand Inquisitor",
+            "retained": true
+          },
+          {
+            "probe_id": "P2_2",
+            "label": "Captain Snegiryov / 200 roubles",
+            "retained": true
+          },
+          {
+            "probe_id": "P2_3",
+            "label": "Markel / Holy Week",
+            "retained": true
+          }
+        ],
+        "exclusive_vocab_hits": 54,
+        "exclusive_vocab_total": 80,
+        "exclusive_vocab_recall": 0.675
+      },
+      {
+        "permutation_index": 1,
+        "slot": 2,
+        "source_node": "reduce_L2_0003",
+        "probes_retained": 1,
+        "probes_total": 3,
+        "probe_retention_rate": 0.3333,
+        "probe_details": [
+          {
+            "probe_id": "P3_1",
+            "label": "Cana vision / Zossima foul odor",
+            "retained": false
+          },
+          {
+            "probe_id": "P3_2",
+            "label": "Grushenka's one onion",
+            "retained": false
+          },
+          {
+            "probe_id": "P3_3",
+            "label": "Gold mines / Lyagavy / sells watch",
+            "retained": true
+          }
+        ],
+        "exclusive_vocab_hits": 23,
+        "exclusive_vocab_total": 75,
+        "exclusive_vocab_recall": 0.3067
+      },
+      {
+        "permutation_index": 1,
+        "slot": 3,
+        "source_node": "reduce_L2_0004",
+        "probes_retained": 1,
+        "probes_total": 3,
+        "probe_retention_rate": 0.3333,
+        "probe_details": [
+          {
+            "probe_id": "P4_1",
+            "label": "Kolya railway accident / Kalganov",
+            "retained": false
+          },
+          {
+            "probe_id": "P4_2",
+            "label": "Lost dog Zhutchka / Perezvon",
+            "retained": false
+          },
+          {
+            "probe_id": "P4_3",
+            "label": "Secret signals / garden room / 1,500 rubles",
+            "retained": true
+          }
+        ],
+        "exclusive_vocab_hits": 13,
+        "exclusive_vocab_total": 106,
+        "exclusive_vocab_recall": 0.1226
+      },
+      {
+        "permutation_index": 1,
+        "slot": 4,
+        "source_node": "reduce_L2_0005",
+        "probes_retained": 2,
+        "probes_total": 3,
+        "probe_retention_rate": 0.6667,
+        "probe_details": [
+          {
+            "probe_id": "P5_1",
+            "label": "Paper-weight / apple tree notes",
+            "retained": true
+          },
+          {
+            "probe_id": "P5_2",
+            "label": "Shabby man on sofa / Smerdyakov hangs himself",
+            "retained": false
+          },
+          {
+            "probe_id": "P5_3",
+            "label": "Fetyukovitch / Ilusha's funeral / hand in hand",
+            "retained": true
+          }
+        ],
+        "exclusive_vocab_hits": 44,
+        "exclusive_vocab_total": 138,
+        "exclusive_vocab_recall": 0.3188
+      },
+      {
+        "permutation_index": 1,
+        "slot": 5,
+        "source_node": "reduce_L2_0001",
+        "probes_retained": 0,
+        "probes_total": 3,
+        "probe_retention_rate": 0.0,
+        "probe_details": [
+          {
+            "probe_id": "P1_1",
+            "label": "Adelaida / typhus or starvation",
+            "retained": false
+          },
+          {
+            "probe_id": "P1_2",
+            "label": "Yefim Polenov / Eye-Witness",
+            "retained": false
+          },
+          {
+            "probe_id": "P1_3",
+            "label": "Monk's bow / Sofya Ivanovna",
+            "retained": false
+          }
+        ],
+        "exclusive_vocab_hits": 0,
+        "exclusive_vocab_total": 105,
+        "exclusive_vocab_recall": 0.0
+      },
+      {
+        "permutation_index": 2,
+        "slot": 1,
+        "source_node": "reduce_L2_0003",
+        "probes_retained": 3,
+        "probes_total": 3,
+        "probe_retention_rate": 1.0,
+        "probe_details": [
+          {
+            "probe_id": "P3_1",
+            "label": "Cana vision / Zossima foul odor",
+            "retained": true
+          },
+          {
+            "probe_id": "P3_2",
+            "label": "Grushenka's one onion",
+            "retained": true
+          },
+          {
+            "probe_id": "P3_3",
+            "label": "Gold mines / Lyagavy / sells watch",
+            "retained": true
+          }
+        ],
+        "exclusive_vocab_hits": 44,
+        "exclusive_vocab_total": 75,
+        "exclusive_vocab_recall": 0.5867
+      },
+      {
+        "permutation_index": 2,
+        "slot": 2,
+        "source_node": "reduce_L2_0004",
+        "probes_retained": 1,
+        "probes_total": 3,
+        "probe_retention_rate": 0.3333,
+        "probe_details": [
+          {
+            "probe_id": "P4_1",
+            "label": "Kolya railway accident / Kalganov",
+            "retained": false
+          },
+          {
+            "probe_id": "P4_2",
+            "label": "Lost dog Zhutchka / Perezvon",
+            "retained": false
+          },
+          {
+            "probe_id": "P4_3",
+            "label": "Secret signals / garden room / 1,500 rubles",
+            "retained": true
+          }
+        ],
+        "exclusive_vocab_hits": 22,
+        "exclusive_vocab_total": 106,
+        "exclusive_vocab_recall": 0.2075
+      },
+      {
+        "permutation_index": 2,
+        "slot": 3,
+        "source_node": "reduce_L2_0005",
+        "probes_retained": 2,
+        "probes_total": 3,
+        "probe_retention_rate": 0.6667,
+        "probe_details": [
+          {
+            "probe_id": "P5_1",
+            "label": "Paper-weight / apple tree notes",
+            "retained": false
+          },
+          {
+            "probe_id": "P5_2",
+            "label": "Shabby man on sofa / Smerdyakov hangs himself",
+            "retained": true
+          },
+          {
+            "probe_id": "P5_3",
+            "label": "Fetyukovitch / Ilusha's funeral / hand in hand",
+            "retained": true
+          }
+        ],
+        "exclusive_vocab_hits": 43,
+        "exclusive_vocab_total": 138,
+        "exclusive_vocab_recall": 0.3116
+      },
+      {
+        "permutation_index": 2,
+        "slot": 4,
+        "source_node": "reduce_L2_0001",
+        "probes_retained": 0,
+        "probes_total": 3,
+        "probe_retention_rate": 0.0,
+        "probe_details": [
+          {
+            "probe_id": "P1_1",
+            "label": "Adelaida / typhus or starvation",
+            "retained": false
+          },
+          {
+            "probe_id": "P1_2",
+            "label": "Yefim Polenov / Eye-Witness",
+            "retained": false
+          },
+          {
+            "probe_id": "P1_3",
+            "label": "Monk's bow / Sofya Ivanovna",
+            "retained": false
+          }
+        ],
+        "exclusive_vocab_hits": 0,
+        "exclusive_vocab_total": 105,
+        "exclusive_vocab_recall": 0.0
+      },
+      {
+        "permutation_index": 2,
+        "slot": 5,
+        "source_node": "reduce_L2_0002",
+        "probes_retained": 0,
+        "probes_total": 3,
+        "probe_retention_rate": 0.0,
+        "probe_details": [
+          {
+            "probe_id": "P2_1",
+            "label": "The Grand Inquisitor",
+            "retained": false
+          },
+          {
+            "probe_id": "P2_2",
+            "label": "Captain Snegiryov / 200 roubles",
+            "retained": false
+          },
+          {
+            "probe_id": "P2_3",
+            "label": "Markel / Holy Week",
+            "retained": false
+          }
+        ],
+        "exclusive_vocab_hits": 6,
+        "exclusive_vocab_total": 80,
+        "exclusive_vocab_recall": 0.075
+      },
+      {
+        "permutation_index": 3,
+        "slot": 1,
+        "source_node": "reduce_L2_0004",
+        "probes_retained": 3,
+        "probes_total": 3,
+        "probe_retention_rate": 1.0,
+        "probe_details": [
+          {
+            "probe_id": "P4_1",
+            "label": "Kolya railway accident / Kalganov",
+            "retained": true
+          },
+          {
+            "probe_id": "P4_2",
+            "label": "Lost dog Zhutchka / Perezvon",
+            "retained": true
+          },
+          {
+            "probe_id": "P4_3",
+            "label": "Secret signals / garden room / 1,500 rubles",
+            "retained": true
+          }
+        ],
+        "exclusive_vocab_hits": 68,
+        "exclusive_vocab_total": 106,
+        "exclusive_vocab_recall": 0.6415
+      },
+      {
+        "permutation_index": 3,
+        "slot": 2,
+        "source_node": "reduce_L2_0005",
+        "probes_retained": 2,
+        "probes_total": 3,
+        "probe_retention_rate": 0.6667,
+        "probe_details": [
+          {
+            "probe_id": "P5_1",
+            "label": "Paper-weight / apple tree notes",
+            "retained": false
+          },
+          {
+            "probe_id": "P5_2",
+            "label": "Shabby man on sofa / Smerdyakov hangs himself",
+            "retained": true
+          },
+          {
+            "probe_id": "P5_3",
+            "label": "Fetyukovitch / Ilusha's funeral / hand in hand",
+            "retained": true
+          }
+        ],
+        "exclusive_vocab_hits": 64,
+        "exclusive_vocab_total": 138,
+        "exclusive_vocab_recall": 0.4638
+      },
+      {
+        "permutation_index": 3,
+        "slot": 3,
+        "source_node": "reduce_L2_0001",
+        "probes_retained": 0,
+        "probes_total": 3,
+        "probe_retention_rate": 0.0,
+        "probe_details": [
+          {
+            "probe_id": "P1_1",
+            "label": "Adelaida / typhus or starvation",
+            "retained": false
+          },
+          {
+            "probe_id": "P1_2",
+            "label": "Yefim Polenov / Eye-Witness",
+            "retained": false
+          },
+          {
+            "probe_id": "P1_3",
+            "label": "Monk's bow / Sofya Ivanovna",
+            "retained": false
+          }
+        ],
+        "exclusive_vocab_hits": 1,
+        "exclusive_vocab_total": 105,
+        "exclusive_vocab_recall": 0.0095
+      },
+      {
+        "permutation_index": 3,
+        "slot": 4,
+        "source_node": "reduce_L2_0002",
+        "probes_retained": 0,
+        "probes_total": 3,
+        "probe_retention_rate": 0.0,
+        "probe_details": [
+          {
+            "probe_id": "P2_1",
+            "label": "The Grand Inquisitor",
+            "retained": false
+          },
+          {
+            "probe_id": "P2_2",
+            "label": "Captain Snegiryov / 200 roubles",
+            "retained": false
+          },
+          {
+            "probe_id": "P2_3",
+            "label": "Markel / Holy Week",
+            "retained": false
+          }
+        ],
+        "exclusive_vocab_hits": 1,
+        "exclusive_vocab_total": 80,
+        "exclusive_vocab_recall": 0.0125
+      },
+      {
+        "permutation_index": 3,
+        "slot": 5,
+        "source_node": "reduce_L2_0003",
+        "probes_retained": 0,
+        "probes_total": 3,
+        "probe_retention_rate": 0.0,
+        "probe_details": [
+          {
+            "probe_id": "P3_1",
+            "label": "Cana vision / Zossima foul odor",
+            "retained": false
+          },
+          {
+            "probe_id": "P3_2",
+            "label": "Grushenka's one onion",
+            "retained": false
+          },
+          {
+            "probe_id": "P3_3",
+            "label": "Gold mines / Lyagavy / sells watch",
+            "retained": false
+          }
+        ],
+        "exclusive_vocab_hits": 2,
+        "exclusive_vocab_total": 75,
+        "exclusive_vocab_recall": 0.0267
+      },
+      {
+        "permutation_index": 4,
+        "slot": 1,
+        "source_node": "reduce_L2_0005",
+        "probes_retained": 2,
+        "probes_total": 3,
+        "probe_retention_rate": 0.6667,
+        "probe_details": [
+          {
+            "probe_id": "P5_1",
+            "label": "Paper-weight / apple tree notes",
+            "retained": true
+          },
+          {
+            "probe_id": "P5_2",
+            "label": "Shabby man on sofa / Smerdyakov hangs himself",
+            "retained": false
+          },
+          {
+            "probe_id": "P5_3",
+            "label": "Fetyukovitch / Ilusha's funeral / hand in hand",
+            "retained": true
+          }
+        ],
+        "exclusive_vocab_hits": 96,
+        "exclusive_vocab_total": 138,
+        "exclusive_vocab_recall": 0.6957
+      },
+      {
+        "permutation_index": 4,
+        "slot": 2,
+        "source_node": "reduce_L2_0001",
+        "probes_retained": 0,
+        "probes_total": 3,
+        "probe_retention_rate": 0.0,
+        "probe_details": [
+          {
+            "probe_id": "P1_1",
+            "label": "Adelaida / typhus or starvation",
+            "retained": false
+          },
+          {
+            "probe_id": "P1_2",
+            "label": "Yefim Polenov / Eye-Witness",
+            "retained": false
+          },
+          {
+            "probe_id": "P1_3",
+            "label": "Monk's bow / Sofya Ivanovna",
+            "retained": false
+          }
+        ],
+        "exclusive_vocab_hits": 0,
+        "exclusive_vocab_total": 105,
+        "exclusive_vocab_recall": 0.0
+      },
+      {
+        "permutation_index": 4,
+        "slot": 3,
+        "source_node": "reduce_L2_0002",
+        "probes_retained": 0,
+        "probes_total": 3,
+        "probe_retention_rate": 0.0,
+        "probe_details": [
+          {
+            "probe_id": "P2_1",
+            "label": "The Grand Inquisitor",
+            "retained": false
+          },
+          {
+            "probe_id": "P2_2",
+            "label": "Captain Snegiryov / 200 roubles",
+            "retained": false
+          },
+          {
+            "probe_id": "P2_3",
+            "label": "Markel / Holy Week",
+            "retained": false
+          }
+        ],
+        "exclusive_vocab_hits": 0,
+        "exclusive_vocab_total": 80,
+        "exclusive_vocab_recall": 0.0
+      },
+      {
+        "permutation_index": 4,
+        "slot": 4,
+        "source_node": "reduce_L2_0003",
+        "probes_retained": 0,
+        "probes_total": 3,
+        "probe_retention_rate": 0.0,
+        "probe_details": [
+          {
+            "probe_id": "P3_1",
+            "label": "Cana vision / Zossima foul odor",
+            "retained": false
+          },
+          {
+            "probe_id": "P3_2",
+            "label": "Grushenka's one onion",
+            "retained": false
+          },
+          {
+            "probe_id": "P3_3",
+            "label": "Gold mines / Lyagavy / sells watch",
+            "retained": false
+          }
+        ],
+        "exclusive_vocab_hits": 1,
+        "exclusive_vocab_total": 75,
+        "exclusive_vocab_recall": 0.0133
+      },
+      {
+        "permutation_index": 4,
+        "slot": 5,
+        "source_node": "reduce_L2_0004",
+        "probes_retained": 0,
+        "probes_total": 3,
+        "probe_retention_rate": 0.0,
+        "probe_details": [
+          {
+            "probe_id": "P4_1",
+            "label": "Kolya railway accident / Kalganov",
+            "retained": false
+          },
+          {
+            "probe_id": "P4_2",
+            "label": "Lost dog Zhutchka / Perezvon",
+            "retained": false
+          },
+          {
+            "probe_id": "P4_3",
+            "label": "Secret signals / garden room / 1,500 rubles",
+            "retained": false
+          }
+        ],
+        "exclusive_vocab_hits": 2,
+        "exclusive_vocab_total": 106,
+        "exclusive_vocab_recall": 0.0189
+      }
+    ]
+  }
+}

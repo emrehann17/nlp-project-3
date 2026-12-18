@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0.0",
+  "experiment_id": "exp_book1_c1024_o0_20261211T221258Z_8e13b416",
+  "completed_at_utc": "2026-12-11T22:18:56.439044+00:00",
+  "status": "completed",
+  "dataset_name": "book1",
+  "source_path": "data/documents/the_brothers_karamazov_book1.txt",
+  "source_sha256": "132ddd42d7414d619f433483ded4b31f26d6409a204dd92c99a6c33b0a2776d2",
+  "source_token_count": 16666,
+  "config": {
+    "dataset_name": "book1",
+    "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+    "ollama_endpoint": "http://localhost:11434",
+    "num_ctx": 4096,
+    "temperature": 0.1,
+    "seed": 42,
+    "think": false,
+    "chunk_token_budget": 1024,
+    "overlap_tokens": 0,
+    "map_max_tokens": 256,
+    "intermediate_reduce_max_tokens": 512,
+    "final_reduce_max_tokens": 1536,
+    "reduce_grouping_strategy": "balanced",
+    "max_reduction_depth": 10,
+    "timeout_seconds": 600.0
+  },
+  "chunk_count": 20,
+  "intermediate_reduce_levels": 1,
+  "all_source_chunks_represented": true,
+  "contributing_source_chunk_ids": [
+    "chunk_0001",
+    "chunk_0002",
+    "chunk_0003",
+    "chunk_0004",
+    "chunk_0005",
+    "chunk_0006",
+    "chunk_0007",
+    "chunk_0008",
+    "chunk_0009",
+    "chunk_0010",
+    "chunk_0011",
+    "chunk_0012",
+    "chunk_0013",
+    "chunk_0014",
+    "chunk_0015",
+    "chunk_0016",
+    "chunk_0017",
+    "chunk_0018",
+    "chunk_0019",
+    "chunk_0020"
+  ],
+  "final_reduce_request": {
+    "parent_node_ids": [
+      "reduce_L1_0001",
+      "reduce_L1_0002"
+    ],
+    "prompt_token_breakdown": {
+      "formatted_prompt_tokens": 1002,
+      "system_raw_tokens": 107,
+      "user_raw_tokens": 882,
+      "template_and_special_overhead_tokens": 13,
+      "think": false
+    },
+    "context_budget_check": {
+      "fits": true,
+      "formatted_prompt_tokens": 1002,
+      "reserved_output_tokens": 1536,
+      "total_required_tokens": 2538,
+      "configured_num_ctx": 4096,
+      "model_max_context_length": 262144,
+      "remaining_headroom_tokens": 1558,
+      "utilization_ratio": 0.6196
+    },
+    "response": {
+      "ok": true,
+      "status": "completed",
+      "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+      "content": "The Karamazov family, rooted in a legacy of emotional neglect and moral contradiction, unfolds through a series of fractured relationships and quiet redemptions. Fyodor Pavlovitch Karamazov, a man of vanity and emotional volatility, begins his life through two marriages that reflect his inner instability. His first marriage to Adela\u00efda Ivanovna Mi\u00fcsov is marked by passion and turbulence\u2014her elopement with him ignites a volatile union, which fractures when she leaves him with their son, Mitya. Fyodor, consumed by drunken sorrow, later learns of her death, a moment described with conflicting emotional tones\u2014some accounts suggest joy, others grief\u2014revealing the complexity of his inner world. Rather than accept responsibility, he abandons Mitya to a servant, Grigory, and only a cousin, Pyotr Alexandrovitch M\u00fcsov, intervenes to urge him toward paternal duty. Fyodor remains emotionally distant, appearing confused when informed of Mitya\u2019s existence, and later fabricates a legacy of wealth for his son. When Mitya discovers the truth\u2014that his father owns no real estate\u2014he is left in debt and devastated, a wound that underscores the family\u2019s pattern of deception and emotional abandonment.\n\nFyodor\u2019s second marriage is to Sofya Ivanovna, a sixteen-year-old orphan whose innocence draws him in despite her suffering. He abuses her, and after her death, their sons Ivan and Alexey are left without care. It is only through the intervention of Yefim Petrovitch Polenov that the children are preserved, both in inheritance and in education. Ivan, the elder son, becomes a brilliant writer, gaining fame through a bold critique of ecclesiastical courts, a testament to his intellectual rigor and moral clarity. Alexey, meanwhile, enters a monastery, embracing a cloistered life of devotion. The family dynamic is thus shaped by a cycle of neglect and partial redemption: each child is shaped by the absence of paternal love, yet each finds a path of personal integrity.\n\nAt twenty, Alyosha\u2014born last and the youngest\u2014enters the household. Naturally modest and deeply sincere, he is beloved not for grand gestures but for his quiet integrity. Though emotionally reserved, he is profoundly sensitive to spiritual truths. After his father\u2019s death, he lives with distant relatives, unaware of his full circumstances, yet remains unshaken by hardship. His journey begins with a visit to his mother\u2019s grave, where he discovers her tomb is forgotten\u2014a detail that speaks not only to neglect but to a deeper spiritual absence. This moment is not one of grief alone, but of an inner calling, a sense that his presence is meant to serve a higher purpose. At a pivotal point, he declares a desire to enter a monastery, a decision met with quiet acceptance by Fyodor, who, in a rare moment of vulnerability, confesses his guilt and fears of hell. Alyosha gently challenges the idea of divine torment, deepening their spiritual bond and revealing a shared moral depth.\n\nBy nineteen, Alyosha has developed a firm worldview: faith must precede miracles, and compromise is incompatible with truth. If he doubts God, he would become an atheist and a socialist\u2014a belief rooted in realism and moral conviction. He reflects on the monastic vow of obedience, a tradition rooted in Eastern spirituality, where novices surrender fully to elders. This is symbolized by a legend of a novice whose broken vow is resolved by divine intervention\u2014a story that resonates with Alyosha\u2019s own sense of spiritual duty. At Kozelski Optin, he meets Elder Zossima, a shrewd, gentle, and deeply spiritual figure who becomes a living embodiment of divine truth and the vision of a holy, equal world. Alyosha sees in Zossima not just a mentor, but a possible future of spiritual renewal.\n\nYet the family remains deeply divided. Though Alyosha is close to Dmitri, he senses a hidden contempt in Ivan\u2019s demeanor, suspecting emotional distance and possible resentment. When the family gathers at Zossima\u2019s cell, Alyosha fears insult\u2014particularly from Ivan and Mi\u00fcsov\u2014and worries about the elder\u2019s dignity. In response, he sends a letter to Dmitri, urging him to uphold his promise to attend the meeting. Dmitri, however, responds with caution, calling the gathering a potential trap. Alyosha remains unsettled, sensing that the meeting may expose him to ridicule or betrayal. This uncertainty underscores the fragility of trust within the family and the unresolved tension between personal integrity and familial expectation.\n\nThroughout the narrative, the Karamazovs\u2019 emotional fractures persist\u2014Fyodor\u2019s neglect, Mitya\u2019s disillusionment, Ivan\u2019s intellectual pride, Alexey\u2019s monastic devotion, and Alyosha\u2019s quiet spiritual quest\u2014all coexist in a web of unmet responsibilities and hidden truths. The family\u2019s legacy is not one of unity, but of quiet resistance to despair. While some members find redemption through action or faith, others remain haunted by absence. The unresolved conflict lies not in what is said, but in what is left unsaid\u2014the silence between father and son, the unspoken guilt, the unfulfilled promises. And yet, in Alyosha\u2019s quiet devotion and his growing connection to Zossima, a thread of hope persists\u2014one that suggests that even in a family built on neglect, the possibility of spiritual truth and human connection remains.",
+      "thinking": "",
+      "done": true,
+      "done_reason": "stop",
+      "prompt_eval_count": 1002,
+      "prompt_eval_duration_ns": 780931000,
+      "eval_count": 1118,
+      "eval_duration_ns": 59219443000,
+      "load_duration_ns": 3214097,
+      "total_duration_ns": 60539805951,
+      "cached_tokens": null,
+      "prompt_tokens_per_sec": 1283.0839,
+      "eval_tokens_per_sec": 18.8789,
+      "error": null,
+      "warnings": [],
+      "raw_response": {
+        "model": "qwen3:4b-instruct-2507-q4_K_M",
+        "created_at": "2026-12-11T22:18:56.29370649Z",
+        "message": {
+          "role": "assistant",
+          "content": "The Karamazov family, rooted in a legacy of emotional neglect and moral contradiction, unfolds through a series of fractured relationships and quiet redemptions. Fyodor Pavlovitch Karamazov, a man of vanity and emotional volatility, begins his life through two marriages that reflect his inner instability. His first marriage to Adela\u00efda Ivanovna Mi\u00fcsov is marked by passion and turbulence\u2014her elopement with him ignites a volatile union, which fractures when she leaves him with their son, Mitya. Fyodor, consumed by drunken sorrow, later learns of her death, a moment described with conflicting emotional tones\u2014some accounts suggest joy, others grief\u2014revealing the complexity of his inner world. Rather than accept responsibility, he abandons Mitya to a servant, Grigory, and only a cousin, Pyotr Alexandrovitch M\u00fcsov, intervenes to urge him toward paternal duty. Fyodor remains emotionally distant, appearing confused when informed of Mitya\u2019s existence, and later fabricates a legacy of wealth for his son. When Mitya discovers the truth\u2014that his father owns no real estate\u2014he is left in debt and devastated, a wound that underscores the family\u2019s pattern of deception and emotional abandonment.\n\nFyodor\u2019s second marriage is to Sofya Ivanovna, a sixteen-year-old orphan whose innocence draws him in despite her suffering. He abuses her, and after her death, their sons Ivan and Alexey are left without care. It is only through the intervention of Yefim Petrovitch Polenov that the children are preserved, both in inheritance and in education. Ivan, the elder son, becomes a brilliant writer, gaining fame through a bold critique of ecclesiastical courts, a testament to his intellectual rigor and moral clarity. Alexey, meanwhile, enters a monastery, embracing a cloistered life of devotion. The family dynamic is thus shaped by a cycle of neglect and partial redemption: each child is shaped by the absence of paternal love, yet each finds a path of personal integrity.\n\nAt twenty, Alyosha\u2014born last and the youngest\u2014enters the household. Naturally modest and deeply sincere, he is beloved not for grand gestures but for his quiet integrity. Though emotionally reserved, he is profoundly sensitive to spiritual truths. After his father\u2019s death, he lives with distant relatives, unaware of his full circumstances, yet remains unshaken by hardship. His journey begins with a visit to his mother\u2019s grave, where he discovers her tomb is forgotten\u2014a detail that speaks not only to neglect but to a deeper spiritual absence. This moment is not one of grief alone, but of an inner calling, a sense that his presence is meant to serve a higher purpose. At a pivotal point, he declares a desire to enter a monastery, a decision met with quiet acceptance by Fyodor, who, in a rare moment of vulnerability, confesses his guilt and fears of hell. Alyosha gently challenges the idea of divine torment, deepening their spiritual bond and revealing a shared moral depth.\n\nBy nineteen, Alyosha has developed a firm worldview: faith must precede miracles, and compromise is incompatible with truth. If he doubts God, he would become an atheist and a socialist\u2014a belief rooted in realism and moral conviction. He reflects on the monastic vow of obedience, a tradition rooted in Eastern spirituality, where novices surrender fully to elders. This is symbolized by a legend of a novice whose broken vow is resolved by divine intervention\u2014a story that resonates with Alyosha\u2019s own sense of spiritual duty. At Kozelski Optin, he meets Elder Zossima, a shrewd, gentle, and deeply spiritual figure who becomes a living embodiment of divine truth and the vision of a holy, equal world. Alyosha sees in Zossima not just a mentor, but a possible future of spiritual renewal.\n\nYet the family remains deeply divided. Though Alyosha is close to Dmitri, he senses a hidden contempt in Ivan\u2019s demeanor, suspecting emotional distance and possible resentment. When the family gathers at Zossima\u2019s cell, Alyosha fears insult\u2014particularly from Ivan and Mi\u00fcsov\u2014and worries about the elder\u2019s dignity. In response, he sends a letter to Dmitri, urging him to uphold his promise to attend the meeting. Dmitri, however, responds with caution, calling the gathering a potential trap. Alyosha remains unsettled, sensing that the meeting may expose him to ridicule or betrayal. This uncertainty underscores the fragility of trust within the family and the unresolved tension between personal integrity and familial expectation.\n\nThroughout the narrative, the Karamazovs\u2019 emotional fractures persist\u2014Fyodor\u2019s neglect, Mitya\u2019s disillusionment, Ivan\u2019s intellectual pride, Alexey\u2019s monastic devotion, and Alyosha\u2019s quiet spiritual quest\u2014all coexist in a web of unmet responsibilities and hidden truths. The family\u2019s legacy is not one of unity, but of quiet resistance to despair. While some members find redemption through action or faith, others remain haunted by absence. The unresolved conflict lies not in what is said, but in what is left unsaid\u2014the silence between father and son, the unspoken guilt, the unfulfilled promises. And yet, in Alyosha\u2019s quiet devotion and his growing connection to Zossima, a thread of hope persists\u2014one that suggests that even in a family built on neglect, the possibility of spiritual truth and human connection remains."
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 60539805951,
+        "load_duration": 3214097,
+        "prompt_eval_count": 1002,
+        "prompt_eval_cached_count": 11,
+        "prompt_eval_duration": 780931000,
+        "eval_count": 1118,
+        "eval_duration": 59219443000
+      }
+    },
+    "resource_snapshot": {
+      "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+      "ollama_ps": {
+        "name": "qwen3:4b-instruct-2507-q4_K_M",
+        "size_bytes": 3211968909,
+        "size_vram_bytes": 2345297510,
+        "loaded_context_length": 4096
+      },
+      "gpu": {
+        "available": true,
+        "gpus": [
+          {
+            "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+            "driver_version": "617.14",
+            "memory_total_mib": 4096,
+            "memory_used_mib": 2361,
+            "memory_free_mib": 1605
+          }
+        ]
+      },
+      "system_memory": {
+        "mem_total_gib": 11.68,
+        "mem_available_gib": 4.79,
+        "swap_total_gib": 4.0
+      }
+    }
+  },
+  "final_summary": {
+    "text": "The Karamazov family, rooted in a legacy of emotional neglect and moral contradiction, unfolds through a series of fractured relationships and quiet redemptions. Fyodor Pavlovitch Karamazov, a man of vanity and emotional volatility, begins his life through two marriages that reflect his inner instability. His first marriage to Adela\u00efda Ivanovna Mi\u00fcsov is marked by passion and turbulence\u2014her elopement with him ignites a volatile union, which fractures when she leaves him with their son, Mitya. Fyodor, consumed by drunken sorrow, later learns of her death, a moment described with conflicting emotional tones\u2014some accounts suggest joy, others grief\u2014revealing the complexity of his inner world. Rather than accept responsibility, he abandons Mitya to a servant, Grigory, and only a cousin, Pyotr Alexandrovitch M\u00fcsov, intervenes to urge him toward paternal duty. Fyodor remains emotionally distant, appearing confused when informed of Mitya\u2019s existence, and later fabricates a legacy of wealth for his son. When Mitya discovers the truth\u2014that his father owns no real estate\u2014he is left in debt and devastated, a wound that underscores the family\u2019s pattern of deception and emotional abandonment.\n\nFyodor\u2019s second marriage is to Sofya Ivanovna, a sixteen-year-old orphan whose innocence draws him in despite her suffering. He abuses her, and after her death, their sons Ivan and Alexey are left without care. It is only through the intervention of Yefim Petrovitch Polenov that the children are preserved, both in inheritance and in education. Ivan, the elder son, becomes a brilliant writer, gaining fame through a bold critique of ecclesiastical courts, a testament to his intellectual rigor and moral clarity. Alexey, meanwhile, enters a monastery, embracing a cloistered life of devotion. The family dynamic is thus shaped by a cycle of neglect and partial redemption: each child is shaped by the absence of paternal love, yet each finds a path of personal integrity.\n\nAt twenty, Alyosha\u2014born last and the youngest\u2014enters the household. Naturally modest and deeply sincere, he is beloved not for grand gestures but for his quiet integrity. Though emotionally reserved, he is profoundly sensitive to spiritual truths. After his father\u2019s death, he lives with distant relatives, unaware of his full circumstances, yet remains unshaken by hardship. His journey begins with a visit to his mother\u2019s grave, where he discovers her tomb is forgotten\u2014a detail that speaks not only to neglect but to a deeper spiritual absence. This moment is not one of grief alone, but of an inner calling, a sense that his presence is meant to serve a higher purpose. At a pivotal point, he declares a desire to enter a monastery, a decision met with quiet acceptance by Fyodor, who, in a rare moment of vulnerability, confesses his guilt and fears of hell. Alyosha gently challenges the idea of divine torment, deepening their spiritual bond and revealing a shared moral depth.\n\nBy nineteen, Alyosha has developed a firm worldview: faith must precede miracles, and compromise is incompatible with truth. If he doubts God, he would become an atheist and a socialist\u2014a belief rooted in realism and moral conviction. He reflects on the monastic vow of obedience, a tradition rooted in Eastern spirituality, where novices surrender fully to elders. This is symbolized by a legend of a novice whose broken vow is resolved by divine intervention\u2014a story that resonates with Alyosha\u2019s own sense of spiritual duty. At Kozelski Optin, he meets Elder Zossima, a shrewd, gentle, and deeply spiritual figure who becomes a living embodiment of divine truth and the vision of a holy, equal world. Alyosha sees in Zossima not just a mentor, but a possible future of spiritual renewal.\n\nYet the family remains deeply divided. Though Alyosha is close to Dmitri, he senses a hidden contempt in Ivan\u2019s demeanor, suspecting emotional distance and possible resentment. When the family gathers at Zossima\u2019s cell, Alyosha fears insult\u2014particularly from Ivan and Mi\u00fcsov\u2014and worries about the elder\u2019s dignity. In response, he sends a letter to Dmitri, urging him to uphold his promise to attend the meeting. Dmitri, however, responds with caution, calling the gathering a potential trap. Alyosha remains unsettled, sensing that the meeting may expose him to ridicule or betrayal. This uncertainty underscores the fragility of trust within the family and the unresolved tension between personal integrity and familial expectation.\n\nThroughout the narrative, the Karamazovs\u2019 emotional fractures persist\u2014Fyodor\u2019s neglect, Mitya\u2019s disillusionment, Ivan\u2019s intellectual pride, Alexey\u2019s monastic devotion, and Alyosha\u2019s quiet spiritual quest\u2014all coexist in a web of unmet responsibilities and hidden truths. The family\u2019s legacy is not one of unity, but of quiet resistance to despair. While some members find redemption through action or faith, others remain haunted by absence. The unresolved conflict lies not in what is said, but in what is left unsaid\u2014the silence between father and son, the unspoken guilt, the unfulfilled promises. And yet, in Alyosha\u2019s quiet devotion and his growing connection to Zossima, a thread of hope persists\u2014one that suggests that even in a family built on neglect, the possibility of spiritual truth and human connection remains.",
+    "token_count": 1117,
+    "word_count": 822
+  },
+  "totals": {
+    "total_llm_requests": 23,
+    "map_requests": 20,
+    "intermediate_reduce_requests": 2,
+    "final_reduce_requests": 1,
+    "total_prompt_eval_tokens": 25406,
+    "total_generated_tokens": 5433,
+    "total_duration_seconds": 339.349
+  }
+}

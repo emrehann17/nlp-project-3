@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0.0",
+  "experiment_id": "exp_book1_c1024_o0_20261211T215159Z_7b215c1b",
+  "completed_at_utc": "2026-12-11T21:57:27.830569+00:00",
+  "status": "completed",
+  "dataset_name": "book1",
+  "source_path": "data/documents/the_brothers_karamazov_book1.txt",
+  "source_sha256": "132ddd42d7414d619f433483ded4b31f26d6409a204dd92c99a6c33b0a2776d2",
+  "source_token_count": 16666,
+  "config": {
+    "dataset_name": "book1",
+    "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+    "ollama_endpoint": "http://localhost:11434",
+    "num_ctx": 4096,
+    "temperature": 0.1,
+    "seed": 42,
+    "think": false,
+    "chunk_token_budget": 1024,
+    "overlap_tokens": 0,
+    "map_max_tokens": 256,
+    "intermediate_reduce_max_tokens": 512,
+    "final_reduce_max_tokens": 1536,
+    "max_reduction_depth": 10,
+    "timeout_seconds": 600.0
+  },
+  "chunk_count": 20,
+  "intermediate_reduce_levels": 1,
+  "all_source_chunks_represented": true,
+  "contributing_source_chunk_ids": [
+    "chunk_0001",
+    "chunk_0002",
+    "chunk_0003",
+    "chunk_0004",
+    "chunk_0005",
+    "chunk_0006",
+    "chunk_0007",
+    "chunk_0008",
+    "chunk_0009",
+    "chunk_0010",
+    "chunk_0011",
+    "chunk_0012",
+    "chunk_0013",
+    "chunk_0014",
+    "chunk_0015",
+    "chunk_0016",
+    "chunk_0017",
+    "chunk_0018",
+    "chunk_0019",
+    "chunk_0020"
+  ],
+  "final_reduce_request": {
+    "parent_node_ids": [
+      "reduce_L1_0001",
+      "reduce_L1_0002"
+    ],
+    "prompt_token_breakdown": {
+      "formatted_prompt_tokens": 975,
+      "system_raw_tokens": 107,
+      "user_raw_tokens": 855,
+      "template_and_special_overhead_tokens": 13,
+      "think": false
+    },
+    "context_budget_check": {
+      "fits": true,
+      "formatted_prompt_tokens": 975,
+      "reserved_output_tokens": 1536,
+      "total_required_tokens": 2511,
+      "configured_num_ctx": 4096,
+      "model_max_context_length": 262144,
+      "remaining_headroom_tokens": 1585,
+      "utilization_ratio": 0.613
+    },
+    "response": {
+      "ok": true,
+      "status": "completed",
+      "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+      "content": "Fyodor Pavlovitch Karamazov, a man of indulgence and moral ambiguity, marries twice\u2014first to Adela\u00efda Ivanovna, whose elopement with him reflects her yearning for personal autonomy. Their marriage, marked by emotional neglect and conflict, ends with her death, which may have been due to typhus or starvation. Fyodor\u2019s reaction to her death is contradictory: he displays both vanity and sorrow, revealing a man torn between self-interest and genuine grief. Abandoning his son Mitya, Fyodor instills in him a false belief in inherited wealth, only to shatter it when Mitya discovers the estate is nonexistent\u2014this revelation triggers a profound crisis in the boy\u2019s sense of identity and value. Later, Fyodor marries Sofya Ivanovna, a sixteen-year-old orphan, with whom he abuses her, yet she bears two sons: Ivan and Alexey. These children are neglected and raised by Grigory, a loyal servant who takes on the responsibility of their upbringing. Yefim Petrovitch Polenov, a compassionate and principled man, steps in to care for the orphans, preserving their dowry and educating them\u2014especially Ivan, who grows into a renowned writer. Meanwhile, Alyosha, the third son, is deeply empathetic and chaste, drawn to monastic life through a profound spiritual bond with Elder Zossima. Though physically unrefined, Alyosha is spiritually sincere, believing in truth, immortality, and the possibility of divine grace. After visiting his mother\u2019s grave, he vows to enter a monastery, driven by a desire for moral purity and spiritual transformation.\n\nFyodor, once emotionally inert, undergoes a sudden and intense emotional awakening. He donates generously to Adela\u00efda\u2019s requiem, a gesture of remorse, and later, in a drunken fit, abuses monks\u2014actions that expose both his guilt and his inability to reconcile his actions with moral accountability. In a pivotal moment, he confesses to the structure of hell, questioning its justice and weeping at the thought of Alyosha\u2019s innocence and purity. This confession reveals a man who, despite his past, is capable of deep introspection and remorse\u2014though his actions remain inconsistent with his words. Alyosha, inspired by Zossima\u2019s wisdom and compassion, sees in him not only a spiritual guide but a symbol of divine truth and a vision of a future where universal holiness can emerge from human suffering. The family, fractured by neglect, indulgence, and emotional distance, finds a fragile path toward redemption through spiritual conviction, with Alyosha embodying a quiet, unwavering faith that challenges the moral decay surrounding him.\n\nLater, a family gathering is arranged in Father Zossima\u2019s cell\u2014an event initially conceived as a joke by Fyodor\u2014but taken seriously by Dmitri, who lives apart from his father and seeks to uphold moral and familial dignity. Pyotr Alexandrovitch, a freethinker, joins the gathering under the pretext of settling a legal matter, using it as a means to avoid deeper engagement with the family\u2019s spiritual tensions. Father Zossima, though initially reserved, agrees to receive the visitors, responding to Alyosha\u2019s question about who has made him a judge with a quiet smile\u2014an expression that underscores his detached yet authoritative presence, suggesting that his authority is not derived from power, but from a deep, internal sense of moral truth.\n\nAlyosha is deeply unsettled by the prospect of the gathering. He fears that Ivan and Dmitri\u2014especially Ivan\u2014might insult him with crude or superior remarks, given Ivan\u2019s emotional distance and Dmitri\u2019s guarded demeanor. Though he understands his father\u2019s motives, he worries most about the elder\u2019s dignity and the potential for humiliation. He considers warning Father Zossima, but ultimately decides against it, believing that confrontation would only deepen the rift. The day before, he sends a message to Dmitri, expressing his love and urging him to uphold his promise. Dmitri, uncertain of what he promised, replies that he will not be provoked by \u201cvileness,\u201d respects both the elder and Ivan, and believes the meeting may be a trap or a disgrace. He vows to show respect, yet Alyosha remains unconvinced, sensing a deeper tension beneath the surface\u2014between familial loyalty and personal integrity, between public performance and private truth.\n\nThe narrative traces a family torn by emotional neglect, moral failure, and conflicting values. Yet, through the quiet resilience of Alyosha and the spiritual guidance of Zossima, a vision of moral and spiritual renewal emerges. While Ivan remains emotionally distant and Dmitri navigates a complex web of loyalty and suspicion, Alyosha\u2019s faith remains unshaken. The unresolved conflict\u2014between familial pride and spiritual humility, between inherited sin and personal redemption\u2014lingers, not as a flaw in the story, but as a testament to the enduring struggle between human weakness and divine possibility. The uncertainty of whether Ivan\u2019s emotional detachment stems from inner turmoil or contempt for Alyosha\u2019s innocence remains unexplained, adding to the psychological depth of the family dynamic. Ultimately, the story does not offer easy answers, but instead presents a world where moral decay persists, yet hope\u2014quiet, persistent, and deeply human\u2014endures.",
+      "thinking": "",
+      "done": true,
+      "done_reason": "stop",
+      "prompt_eval_count": 975,
+      "prompt_eval_duration_ns": 812716000,
+      "eval_count": 1089,
+      "eval_duration_ns": 61640294000,
+      "load_duration_ns": 3796816,
+      "total_duration_ns": 62661540972,
+      "cached_tokens": null,
+      "prompt_tokens_per_sec": 1199.6811,
+      "eval_tokens_per_sec": 17.667,
+      "error": null,
+      "warnings": [],
+      "raw_response": {
+        "model": "qwen3:4b-instruct-2507-q4_K_M",
+        "created_at": "2026-12-11T21:57:27.737768164Z",
+        "message": {
+          "role": "assistant",
+          "content": "Fyodor Pavlovitch Karamazov, a man of indulgence and moral ambiguity, marries twice\u2014first to Adela\u00efda Ivanovna, whose elopement with him reflects her yearning for personal autonomy. Their marriage, marked by emotional neglect and conflict, ends with her death, which may have been due to typhus or starvation. Fyodor\u2019s reaction to her death is contradictory: he displays both vanity and sorrow, revealing a man torn between self-interest and genuine grief. Abandoning his son Mitya, Fyodor instills in him a false belief in inherited wealth, only to shatter it when Mitya discovers the estate is nonexistent\u2014this revelation triggers a profound crisis in the boy\u2019s sense of identity and value. Later, Fyodor marries Sofya Ivanovna, a sixteen-year-old orphan, with whom he abuses her, yet she bears two sons: Ivan and Alexey. These children are neglected and raised by Grigory, a loyal servant who takes on the responsibility of their upbringing. Yefim Petrovitch Polenov, a compassionate and principled man, steps in to care for the orphans, preserving their dowry and educating them\u2014especially Ivan, who grows into a renowned writer. Meanwhile, Alyosha, the third son, is deeply empathetic and chaste, drawn to monastic life through a profound spiritual bond with Elder Zossima. Though physically unrefined, Alyosha is spiritually sincere, believing in truth, immortality, and the possibility of divine grace. After visiting his mother\u2019s grave, he vows to enter a monastery, driven by a desire for moral purity and spiritual transformation.\n\nFyodor, once emotionally inert, undergoes a sudden and intense emotional awakening. He donates generously to Adela\u00efda\u2019s requiem, a gesture of remorse, and later, in a drunken fit, abuses monks\u2014actions that expose both his guilt and his inability to reconcile his actions with moral accountability. In a pivotal moment, he confesses to the structure of hell, questioning its justice and weeping at the thought of Alyosha\u2019s innocence and purity. This confession reveals a man who, despite his past, is capable of deep introspection and remorse\u2014though his actions remain inconsistent with his words. Alyosha, inspired by Zossima\u2019s wisdom and compassion, sees in him not only a spiritual guide but a symbol of divine truth and a vision of a future where universal holiness can emerge from human suffering. The family, fractured by neglect, indulgence, and emotional distance, finds a fragile path toward redemption through spiritual conviction, with Alyosha embodying a quiet, unwavering faith that challenges the moral decay surrounding him.\n\nLater, a family gathering is arranged in Father Zossima\u2019s cell\u2014an event initially conceived as a joke by Fyodor\u2014but taken seriously by Dmitri, who lives apart from his father and seeks to uphold moral and familial dignity. Pyotr Alexandrovitch, a freethinker, joins the gathering under the pretext of settling a legal matter, using it as a means to avoid deeper engagement with the family\u2019s spiritual tensions. Father Zossima, though initially reserved, agrees to receive the visitors, responding to Alyosha\u2019s question about who has made him a judge with a quiet smile\u2014an expression that underscores his detached yet authoritative presence, suggesting that his authority is not derived from power, but from a deep, internal sense of moral truth.\n\nAlyosha is deeply unsettled by the prospect of the gathering. He fears that Ivan and Dmitri\u2014especially Ivan\u2014might insult him with crude or superior remarks, given Ivan\u2019s emotional distance and Dmitri\u2019s guarded demeanor. Though he understands his father\u2019s motives, he worries most about the elder\u2019s dignity and the potential for humiliation. He considers warning Father Zossima, but ultimately decides against it, believing that confrontation would only deepen the rift. The day before, he sends a message to Dmitri, expressing his love and urging him to uphold his promise. Dmitri, uncertain of what he promised, replies that he will not be provoked by \u201cvileness,\u201d respects both the elder and Ivan, and believes the meeting may be a trap or a disgrace. He vows to show respect, yet Alyosha remains unconvinced, sensing a deeper tension beneath the surface\u2014between familial loyalty and personal integrity, between public performance and private truth.\n\nThe narrative traces a family torn by emotional neglect, moral failure, and conflicting values. Yet, through the quiet resilience of Alyosha and the spiritual guidance of Zossima, a vision of moral and spiritual renewal emerges. While Ivan remains emotionally distant and Dmitri navigates a complex web of loyalty and suspicion, Alyosha\u2019s faith remains unshaken. The unresolved conflict\u2014between familial pride and spiritual humility, between inherited sin and personal redemption\u2014lingers, not as a flaw in the story, but as a testament to the enduring struggle between human weakness and divine possibility. The uncertainty of whether Ivan\u2019s emotional detachment stems from inner turmoil or contempt for Alyosha\u2019s innocence remains unexplained, adding to the psychological depth of the family dynamic. Ultimately, the story does not offer easy answers, but instead presents a world where moral decay persists, yet hope\u2014quiet, persistent, and deeply human\u2014endures."
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 62661540972,
+        "load_duration": 3796816,
+        "prompt_eval_count": 975,
+        "prompt_eval_cached_count": 11,
+        "prompt_eval_duration": 812716000,
+        "eval_count": 1089,
+        "eval_duration": 61640294000
+      }
+    },
+    "resource_snapshot": {
+      "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+      "ollama_ps": {
+        "name": "qwen3:4b-instruct-2507-q4_K_M",
+        "size_bytes": 3211968909,
+        "size_vram_bytes": 2345297510,
+        "loaded_context_length": 4096
+      },
+      "gpu": {
+        "available": true,
+        "gpus": [
+          {
+            "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+            "driver_version": "617.14",
+            "memory_total_mib": 4096,
+            "memory_used_mib": 2361,
+            "memory_free_mib": 1605
+          }
+        ]
+      },
+      "system_memory": {
+        "mem_total_gib": 11.68,
+        "mem_available_gib": 4.17,
+        "swap_total_gib": 4.0
+      }
+    }
+  },
+  "final_summary": {
+    "text": "Fyodor Pavlovitch Karamazov, a man of indulgence and moral ambiguity, marries twice\u2014first to Adela\u00efda Ivanovna, whose elopement with him reflects her yearning for personal autonomy. Their marriage, marked by emotional neglect and conflict, ends with her death, which may have been due to typhus or starvation. Fyodor\u2019s reaction to her death is contradictory: he displays both vanity and sorrow, revealing a man torn between self-interest and genuine grief. Abandoning his son Mitya, Fyodor instills in him a false belief in inherited wealth, only to shatter it when Mitya discovers the estate is nonexistent\u2014this revelation triggers a profound crisis in the boy\u2019s sense of identity and value. Later, Fyodor marries Sofya Ivanovna, a sixteen-year-old orphan, with whom he abuses her, yet she bears two sons: Ivan and Alexey. These children are neglected and raised by Grigory, a loyal servant who takes on the responsibility of their upbringing. Yefim Petrovitch Polenov, a compassionate and principled man, steps in to care for the orphans, preserving their dowry and educating them\u2014especially Ivan, who grows into a renowned writer. Meanwhile, Alyosha, the third son, is deeply empathetic and chaste, drawn to monastic life through a profound spiritual bond with Elder Zossima. Though physically unrefined, Alyosha is spiritually sincere, believing in truth, immortality, and the possibility of divine grace. After visiting his mother\u2019s grave, he vows to enter a monastery, driven by a desire for moral purity and spiritual transformation.\n\nFyodor, once emotionally inert, undergoes a sudden and intense emotional awakening. He donates generously to Adela\u00efda\u2019s requiem, a gesture of remorse, and later, in a drunken fit, abuses monks\u2014actions that expose both his guilt and his inability to reconcile his actions with moral accountability. In a pivotal moment, he confesses to the structure of hell, questioning its justice and weeping at the thought of Alyosha\u2019s innocence and purity. This confession reveals a man who, despite his past, is capable of deep introspection and remorse\u2014though his actions remain inconsistent with his words. Alyosha, inspired by Zossima\u2019s wisdom and compassion, sees in him not only a spiritual guide but a symbol of divine truth and a vision of a future where universal holiness can emerge from human suffering. The family, fractured by neglect, indulgence, and emotional distance, finds a fragile path toward redemption through spiritual conviction, with Alyosha embodying a quiet, unwavering faith that challenges the moral decay surrounding him.\n\nLater, a family gathering is arranged in Father Zossima\u2019s cell\u2014an event initially conceived as a joke by Fyodor\u2014but taken seriously by Dmitri, who lives apart from his father and seeks to uphold moral and familial dignity. Pyotr Alexandrovitch, a freethinker, joins the gathering under the pretext of settling a legal matter, using it as a means to avoid deeper engagement with the family\u2019s spiritual tensions. Father Zossima, though initially reserved, agrees to receive the visitors, responding to Alyosha\u2019s question about who has made him a judge with a quiet smile\u2014an expression that underscores his detached yet authoritative presence, suggesting that his authority is not derived from power, but from a deep, internal sense of moral truth.\n\nAlyosha is deeply unsettled by the prospect of the gathering. He fears that Ivan and Dmitri\u2014especially Ivan\u2014might insult him with crude or superior remarks, given Ivan\u2019s emotional distance and Dmitri\u2019s guarded demeanor. Though he understands his father\u2019s motives, he worries most about the elder\u2019s dignity and the potential for humiliation. He considers warning Father Zossima, but ultimately decides against it, believing that confrontation would only deepen the rift. The day before, he sends a message to Dmitri, expressing his love and urging him to uphold his promise. Dmitri, uncertain of what he promised, replies that he will not be provoked by \u201cvileness,\u201d respects both the elder and Ivan, and believes the meeting may be a trap or a disgrace. He vows to show respect, yet Alyosha remains unconvinced, sensing a deeper tension beneath the surface\u2014between familial loyalty and personal integrity, between public performance and private truth.\n\nThe narrative traces a family torn by emotional neglect, moral failure, and conflicting values. Yet, through the quiet resilience of Alyosha and the spiritual guidance of Zossima, a vision of moral and spiritual renewal emerges. While Ivan remains emotionally distant and Dmitri navigates a complex web of loyalty and suspicion, Alyosha\u2019s faith remains unshaken. The unresolved conflict\u2014between familial pride and spiritual humility, between inherited sin and personal redemption\u2014lingers, not as a flaw in the story, but as a testament to the enduring struggle between human weakness and divine possibility. The uncertainty of whether Ivan\u2019s emotional detachment stems from inner turmoil or contempt for Alyosha\u2019s innocence remains unexplained, adding to the psychological depth of the family dynamic. Ultimately, the story does not offer easy answers, but instead presents a world where moral decay persists, yet hope\u2014quiet, persistent, and deeply human\u2014endures.",
+    "token_count": 1088,
+    "word_count": 793
+  },
+  "totals": {
+    "total_llm_requests": 23,
+    "map_requests": 20,
+    "intermediate_reduce_requests": 2,
+    "final_reduce_requests": 1,
+    "total_prompt_eval_tokens": 25363,
+    "total_generated_tokens": 5354,
+    "total_duration_seconds": 311.021
+  }
+}

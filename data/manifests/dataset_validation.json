@@ -1,0 +1,250 @@
+{
+  "schema_version": "1.0.0",
+  "validated_at_utc": "2026-12-11T08:44:58.392928+00:00",
+  "overall_passed": false,
+  "all_expected_files_readable": true,
+  "missing_or_unreadable_roles": [],
+  "tokenization_notice": "Whitespace-delimited word counts and character counts are reported for structural verification only and are NOT model token counts. Model-specific tokenization will be implemented in Phase 2.",
+  "verification_scope": {
+    "verified_structural_properties": [
+      "Expected file existence and UTF-8 readability",
+      "Deterministic SHA-256 checksums, byte sizes, character/word/line counts",
+      "Cleaned document boundary alignment (PART I to THE END) and contiguous extraction from raw Gutenberg source",
+      "Absence of detected Gutenberg headers, table of contents, footnotes, and license sections in cleaned text",
+      "Pilot Book I contiguous extraction from cleaned text and strict ordering of Chapters I-V",
+      "Reference summary non-emptiness and absence of obvious markup/error/placeholder anomalies"
+    ],
+    "unverified_properties": [
+      "Semantic accuracy or factual fidelity of reference summaries",
+      "Human authorship verification of reference summaries",
+      "Copyright or redistribution permissions for reference summaries",
+      "Model-specific token counts (deferred to Phase 2)"
+    ]
+  },
+  "files": {
+    "raw_full_book": {
+      "role": "raw_full_book",
+      "expected_path": "data/raw/the_brothers_karamazov_full_book.txt",
+      "exists": true,
+      "readable_utf8": true,
+      "sha256": "2e75c187cb750df3f7c910fa90970b264b9a4fee212be2a73c6bb507d9ad22fe",
+      "size_bytes": 2039141,
+      "char_count": 1992151,
+      "whitespace_word_count": 353722,
+      "line_count": 37636,
+      "has_utf8_bom": false,
+      "line_endings": "CRLF",
+      "error": null
+    },
+    "clean_full_book": {
+      "role": "clean_full_book",
+      "expected_path": "data/documents/the_brothers_karamazov_clean.txt",
+      "exists": true,
+      "readable_utf8": true,
+      "sha256": "048b6378a9bc099d87329a10b38b1066c3d211188ebb62821b647f045a04aac5",
+      "size_bytes": 2014225,
+      "char_count": 1967411,
+      "whitespace_word_count": 349896,
+      "line_count": 37082,
+      "has_utf8_bom": false,
+      "line_endings": "CRLF",
+      "error": null
+    },
+    "pilot_book1": {
+      "role": "pilot_book1",
+      "expected_path": "data/documents/the_brothers_karamazov_book1.txt",
+      "exists": true,
+      "readable_utf8": true,
+      "sha256": "132ddd42d7414d619f433483ded4b31f26d6409a204dd92c99a6c33b0a2776d2",
+      "size_bytes": 71131,
+      "char_count": 70523,
+      "whitespace_word_count": 12385,
+      "line_count": 1110,
+      "has_utf8_bom": false,
+      "line_endings": "CRLF",
+      "error": null
+    },
+    "full_book_reference": {
+      "role": "full_book_reference",
+      "expected_path": "data/references/the_brothers_karamazov_summary.txt",
+      "exists": true,
+      "readable_utf8": true,
+      "sha256": "b74560146af0c0f5f0973c2432134919f25886a45a851f4bef3b04b8098b26f6",
+      "size_bytes": 9455,
+      "char_count": 9400,
+      "whitespace_word_count": 1598,
+      "line_count": 25,
+      "has_utf8_bom": false,
+      "line_endings": "CRLF",
+      "error": null
+    },
+    "pilot_book1_reference": {
+      "role": "pilot_book1_reference",
+      "expected_path": "data/references/the_brothers_karamazov_book1_summary.txt",
+      "exists": true,
+      "readable_utf8": true,
+      "sha256": "054d4818aea75e637e335ce48daa6d8f9b430898fec9858fff4f4adc42ad6dfa",
+      "size_bytes": 6861,
+      "char_count": 6794,
+      "whitespace_word_count": 1103,
+      "line_count": 16,
+      "has_utf8_bom": false,
+      "line_endings": "CRLF",
+      "error": null
+    }
+  },
+  "checks": {
+    "clean_vs_raw_alignment": {
+      "passed": true,
+      "starts_at_standalone_part_i": true,
+      "first_nonempty_line": "PART I",
+      "ends_at_standalone_the_end": true,
+      "last_nonempty_line": "THE END",
+      "exact_contiguous_match": true,
+      "contiguous_match_allowing_boundary_whitespace": true,
+      "clean_leading_whitespace_chars": 0,
+      "clean_trailing_whitespace_chars": 2,
+      "boundary_whitespace_note": "Exact byte/character match with zero boundary differences.",
+      "raw_match_start_char": 5180,
+      "raw_match_end_char": 1972591,
+      "raw_match_start_line": 170,
+      "raw_match_end_line": 37252,
+      "excludes_table_of_contents": true,
+      "raw_standalone_part_i_count": 1,
+      "raw_standalone_the_end_count": 1
+    },
+    "clean_unwanted_artifacts": {
+      "passed": false,
+      "total_artifact_matches": 9,
+      "categories": {
+        "gutenberg_metadata": {
+          "count": 0,
+          "samples": []
+        },
+        "table_of_contents": {
+          "count": 0,
+          "samples": []
+        },
+        "footnotes": {
+          "count": 9,
+          "samples": [
+            {
+              "line": 4500,
+              "char_offset": 254487,
+              "matched_text": "[1]"
+            },
+            {
+              "line": 5404,
+              "char_offset": 301351,
+              "matched_text": "[2]"
+            },
+            {
+              "line": 9288,
+              "char_offset": 497637,
+              "matched_text": "[3]"
+            },
+            {
+              "line": 12704,
+              "char_offset": 689304,
+              "matched_text": "[4]"
+            },
+            {
+              "line": 13554,
+              "char_offset": 738650,
+              "matched_text": "[5]"
+            }
+          ]
+        },
+        "license_section": {
+          "count": 0,
+          "samples": []
+        }
+      }
+    },
+    "pilot_vs_clean_alignment": {
+      "passed": true,
+      "exact_contiguous_match_in_clean": true,
+      "contiguous_match_allowing_boundary_whitespace": true,
+      "clean_match_start_char": 16,
+      "clean_match_end_char": 70539,
+      "clean_match_start_line": 6,
+      "clean_match_end_line": 1115,
+      "starts_with_book_i_heading": true,
+      "first_nonempty_line": "Book I. The History Of A Family",
+      "followed_immediately_by_book_ii": true,
+      "following_line_in_clean": "Book II. An Unfortunate Gathering",
+      "all_five_chapters_present": true,
+      "chapters_in_strict_order": true,
+      "chapters": [
+        {
+          "chapter": "Chapter I",
+          "found": true,
+          "occurrence_count": 1,
+          "char_offset": 41,
+          "line": 6,
+          "heading_preview": "Chapter I. — Fyodor Pavlovitch Karamazov"
+        },
+        {
+          "chapter": "Chapter II",
+          "found": true,
+          "occurrence_count": 1,
+          "char_offset": 7861,
+          "line": 130,
+          "heading_preview": "Chapter II. — He Gets Rid Of His Eldest Son"
+        },
+        {
+          "chapter": "Chapter III",
+          "found": true,
+          "occurrence_count": 1,
+          "char_offset": 15260,
+          "line": 247,
+          "heading_preview": "Chapter III. — The Second Marriage And The Second Family"
+        },
+        {
+          "chapter": "Chapter IV",
+          "found": true,
+          "occurrence_count": 1,
+          "char_offset": 30135,
+          "line": 482,
+          "heading_preview": "Chapter IV. — The Third Son, Alyosha"
+        },
+        {
+          "chapter": "Chapter V",
+          "found": true,
+          "occurrence_count": 1,
+          "char_offset": 49826,
+          "line": 790,
+          "heading_preview": "Chapter V. — Elders"
+        }
+      ]
+    },
+    "full_book_reference_structure": {
+      "role": "full_book_reference",
+      "passed": true,
+      "is_non_empty": true,
+      "paragraph_count": 13,
+      "whitespace_word_count": 1598,
+      "structural_anomalies": {},
+      "expected_chapter_markers_1_to_5": null,
+      "chapter_markers_found": null,
+      "note": "Structural inspection only. Semantic accuracy, factual completeness, and human authorship are NOT verified by this script."
+    },
+    "pilot_book1_reference_structure": {
+      "role": "pilot_book1_reference",
+      "passed": true,
+      "is_non_empty": true,
+      "paragraph_count": 6,
+      "whitespace_word_count": 1103,
+      "structural_anomalies": {},
+      "expected_chapter_markers_1_to_5": true,
+      "chapter_markers_found": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "note": "Structural inspection only. Semantic accuracy, factual completeness, and human authorship are NOT verified by this script."
+    }
+  }
+}

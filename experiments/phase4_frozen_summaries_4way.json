@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "frozen_at_utc": "2026-12-11T22:19:14.199740+00:00",
+  "dataset_name": "book1",
+  "note": "Summaries frozen and SHA-256 hashed prior to reading evaluation reference.",
+  "summaries": [
+    {
+      "method": "A_naive_truncated_baseline",
+      "experiment_id": "exp_baseline_book1_ctx4096_20261211T215009Z_3d553621",
+      "completed_at_utc": "2026-12-11T21:51:59.089892+00:00",
+      "final_summary_word_count": 945,
+      "final_summary_token_count": 1288,
+      "final_summary_sha256": "bd1a3380a9c2e8ba9a1fe068a43fee9431c72855e667c70ca5848a92597a627c"
+    },
+    {
+      "method": "B1_map_reduce_1024_greedy",
+      "experiment_id": "exp_book1_c1024_o0_20261211T215159Z_7b215c1b",
+      "completed_at_utc": "2026-12-11T21:57:27.830569+00:00",
+      "final_summary_word_count": 793,
+      "final_summary_token_count": 1088,
+      "final_summary_sha256": "0868fe0e323fc6d74643994ef58d8d71165cb549986708fec87596adabb4283b"
+    },
+    {
+      "method": "B2_map_reduce_1024_balanced",
+      "experiment_id": "exp_book1_c1024_o0_20261211T221258Z_8e13b416",
+      "completed_at_utc": "2026-12-11T22:18:56.439044+00:00",
+      "final_summary_word_count": 822,
+      "final_summary_token_count": 1117,
+      "final_summary_sha256": "b56b1f29d2a650dd2de4c7c1f7be050f1eb7d989630642f822147092343cbbf1"
+    },
+    {
+      "method": "C_map_reduce_2560",
+      "experiment_id": "exp_book1_c2560_o0_20261211T213553Z_89ed2b3c",
+      "completed_at_utc": "2026-12-11T21:41:03.826377+00:00",
+      "final_summary_word_count": 766,
+      "final_summary_token_count": 1071,
+      "final_summary_sha256": "e424dffdf34f1844d10ce90af4de9629f2b9547144ea1eee0d8a51b7ac7bc18e"
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "levels": [
+    {
+      "level": 1,
+      "input_node_count": 20,
+      "output_node_count": 2,
+      "input_total_tokens": 3506,
+      "output_total_tokens": 787,
+      "completed_all_groups": true,
+      "groups": [
+        {
+          "node_id": "reduce_L1_0001",
+          "level": 1,
+          "group_index": 0,
+          "parent_node_ids": [
+            "map_0001",
+            "map_0002",
+            "map_0003",
+            "map_0004",
+            "map_0005",
+            "map_0006",
+            "map_0007",
+            "map_0008",
+            "map_0009"
+          ],
+          "source_chunk_ids": [
+            "chunk_0001",
+            "chunk_0002",
+            "chunk_0003",
+            "chunk_0004",
+            "chunk_0005",
+            "chunk_0006",
+            "chunk_0007",
+            "chunk_0008",
+            "chunk_0009"
+          ],
+          "source_token_weight": 8053,
+          "prompt_token_breakdown": {
+            "formatted_prompt_tokens": 1943,
+            "system_raw_tokens": 97,
+            "user_raw_tokens": 1833,
+            "template_and_special_overhead_tokens": 13,
+            "think": false
+          },
+          "context_budget_check": {
+            "fits": true,
+            "formatted_prompt_tokens": 1943,
+            "reserved_output_tokens": 512,
+            "total_required_tokens": 2455,
+            "configured_num_ctx": 4096,
+            "model_max_context_length": 262144,
+            "remaining_headroom_tokens": 1641,
+            "utilization_ratio": 0.5994
+          },
+          "response": {
+            "ok": true,
+            "status": "completed",
+            "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+            "thinking": "",
+            "done": true,
+            "done_reason": "stop",
+            "prompt_eval_count": 1943,
+            "prompt_eval_duration_ns": 1448446000,
+            "eval_count": 403,
+            "eval_duration_ns": 28167683000,
+            "load_duration_ns": 2640582,
+            "total_duration_ns": 29774041276,
+            "cached_tokens": null,
+            "prompt_tokens_per_sec": 1341.4377,
+            "eval_tokens_per_sec": 14.3072,
+            "error": null,
+            "warnings": [],
+            "raw_response": {
+              "model": "qwen3:4b-instruct-2507-q4_K_M",
+              "created_at": "2026-12-11T22:17:26.805534849Z",
+              "message": {
+                "role": "assistant"
+              },
+              "done": true,
+              "done_reason": "stop",
+              "total_duration": 29774041276,
+              "load_duration": 2640582,
+              "prompt_eval_count": 1943,
+              "prompt_eval_cached_count": 11,
+              "prompt_eval_duration": 1448446000,
+              "eval_count": 403,
+              "eval_duration": 28167683000
+            }
+          },
+          "resource_snapshot": {
+            "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+            "ollama_ps": {
+              "name": "qwen3:4b-instruct-2507-q4_K_M",
+              "size_bytes": 3211968909,
+              "size_vram_bytes": 2345297510,
+              "loaded_context_length": 4096
+            },
+            "gpu": {
+              "available": true,
+              "gpus": [
+                {
+                  "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+                  "driver_version": "617.14",
+                  "memory_total_mib": 4096,
+                  "memory_used_mib": 2361,
+                  "memory_free_mib": 1605
+                }
+              ]
+            },
+            "system_memory": {
+              "mem_total_gib": 11.68,
+              "mem_available_gib": 5.47,
+              "swap_total_gib": 4.0
+            }
+          },
+          "complete": true,
+          "summary_token_count": 402,
+          "recorded_at_utc": "2026-12-11T22:17:26.879459+00:00"
+        },
+        {
+          "node_id": "reduce_L1_0002",
+          "level": 1,
+          "group_index": 1,
+          "parent_node_ids": [
+            "map_0010",
+            "map_0011",
+            "map_0012",
+            "map_0013",
+            "map_0014",
+            "map_0015",
+            "map_0016",
+            "map_0017",
+            "map_0018",
+            "map_0019",
+            "map_0020"
+          ],
+          "source_chunk_ids": [
+            "chunk_0010",
+            "chunk_0011",
+            "chunk_0012",
+            "chunk_0013",
+            "chunk_0014",
+            "chunk_0015",
+            "chunk_0016",
+            "chunk_0017",
+            "chunk_0018",
+            "chunk_0019",
+            "chunk_0020"
+          ],
+          "source_token_weight": 8615,
+          "prompt_token_breakdown": {
+            "formatted_prompt_tokens": 2184,
+            "system_raw_tokens": 97,
+            "user_raw_tokens": 2074,
+            "template_and_special_overhead_tokens": 13,
+            "think": false
+          },
+          "context_budget_check": {
+            "fits": true,
+            "formatted_prompt_tokens": 2184,
+            "reserved_output_tokens": 512,
+            "total_required_tokens": 2696,
+            "configured_num_ctx": 4096,
+            "model_max_context_length": 262144,
+            "remaining_headroom_tokens": 1400,
+            "utilization_ratio": 0.6582
+          },
+          "response": {
+            "ok": true,
+            "status": "completed",
+            "model_tag": "qwen3:4b-instruct-2507-q4_K_M",
+            "thinking": "",
+            "done": true,
+            "done_reason": "stop",
+            "prompt_eval_count": 2184,
+            "prompt_eval_duration_ns": 1889773000,
+            "eval_count": 386,
+            "eval_duration_ns": 22900019000,
+            "load_duration_ns": 3491124,
+            "total_duration_ns": 25450867965,
+            "cached_tokens": null,
+            "prompt_tokens_per_sec": 1155.6944,
+            "eval_tokens_per_sec": 16.8559,
+            "error": null,
+            "warnings": [],
+            "raw_response": {
+              "model": "qwen3:4b-instruct-2507-q4_K_M",
+              "created_at": "2026-12-11T22:17:54.010351008Z",
+              "message": {
+                "role": "assistant"
+              },
+              "done": true,
+              "done_reason": "stop",
+              "total_duration": 25450867965,
+              "load_duration": 3491124,
+              "prompt_eval_count": 2184,
+              "prompt_eval_cached_count": 114,
+              "prompt_eval_duration": 1889773000,
+              "eval_count": 386,
+              "eval_duration": 22900019000
+            }
+          },
+          "resource_snapshot": {
+            "snapshot_type": "post_request_point_in_time_snapshot_not_peak",
+            "ollama_ps": {
+              "name": "qwen3:4b-instruct-2507-q4_K_M",
+              "size_bytes": 3211968909,
+              "size_vram_bytes": 2345297510,
+              "loaded_context_length": 4096
+            },
+            "gpu": {
+              "available": true,
+              "gpus": [
+                {
+                  "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+                  "driver_version": "617.14",
+                  "memory_total_mib": 4096,
+                  "memory_used_mib": 2361,
+                  "memory_free_mib": 1605
+                }
+              ]
+            },
+            "system_memory": {
+              "mem_total_gib": 11.68,
+              "mem_available_gib": 5.15,
+              "swap_total_gib": 4.0
+            }
+          },
+          "complete": true,
+          "summary_token_count": 385,
+          "recorded_at_utc": "2026-12-11T22:17:54.078905+00:00"
+        }
+      ],
+      "output_nodes": [
+        {
+          "node_id": "reduce_L1_0001",
+          "level": 1,
+          "token_count": 402,
+          "source_token_weight": 8053,
+          "word_count": 255,
+          "source_chunk_ids": [
+            "chunk_0001",
+            "chunk_0002",
+            "chunk_0003",
+            "chunk_0004",
+            "chunk_0005",
+            "chunk_0006",
+            "chunk_0007",
+            "chunk_0008",
+            "chunk_0009"
+          ],
+          "parent_node_ids": [
+            "map_0001",
+            "map_0002",
+            "map_0003",
+            "map_0004",
+            "map_0005",
+            "map_0006",
+            "map_0007",
+            "map_0008",
+            "map_0009"
+          ]
+        },
+        {
+          "node_id": "reduce_L1_0002",
+          "level": 1,
+          "token_count": 385,
+          "source_token_weight": 8615,
+          "word_count": 271,
+          "source_chunk_ids": [
+            "chunk_0010",
+            "chunk_0011",
+            "chunk_0012",
+            "chunk_0013",
+            "chunk_0014",
+            "chunk_0015",
+            "chunk_0016",
+            "chunk_0017",
+            "chunk_0018",
+            "chunk_0019",
+            "chunk_0020"
+          ],
+          "parent_node_ids": [
+            "map_0010",
+            "map_0011",
+            "map_0012",
+            "map_0013",
+            "map_0014",
+            "map_0015",
+            "map_0016",
+            "map_0017",
+            "map_0018",
+            "map_0019",
+            "map_0020"
+          ]
+        }
+      ]
+    }
+  ],
+  "failed_attempts": []
+}
